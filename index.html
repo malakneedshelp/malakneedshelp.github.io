@@ -6,1652 +6,86 @@
 <title>Mezigheche Malak Yasmine — AI & Software Systems Engineer</title>
 <meta name="description" content="AI Engineering Student at ENSIA. Specializing in machine learning pipelines, constraint satisfaction, and full-stack systems engineering.">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --pink: #f472b6;
-    --pink-light: #fce7f3;
-    --pink-pale: #fdf2f8;
-    --pink-deep: #db2777;
-    --win-teal: #008080;
-    --win-blue: #000080;
-    --win-blue-light: #1084d0;
-    --win-bg: #d4d0c8;
-    --win-border-light: #ffffff;
-    --win-border-dark: #808080;
-    --win-border-shadow: #404040;
-    --text-dark: #1a1a2e;
-    --text-muted: #6b7280;
-    --accent-indigo: #db2777;
-    --accent-teal: #008080;
-    --xp-green: #22c55e;
-    --canvas-bg: #ffffff;
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--pink-pale);
-    color: var(--text-dark);
-    overflow-x: hidden;
-  }
-
-  /* Focus Indicator for Accessibility */
-  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
-    outline: 2px solid var(--accent-indigo);
-    outline-offset: 2px;
-  }
-
-  /* ─── RETRO WINDOWS XP STYLING UTILITIES ─── */
-  .xp-window {
-    background: var(--win-bg);
-    border: 2px solid;
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-    box-shadow: 1px 1px 0 var(--win-border-shadow);
-    display: flex;
-    flex-direction: column;
-  }
-  
-  .xp-window-inset {
-    border: 2px solid;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    background: var(--canvas-bg);
-  }
-
-  .xp-titlebar {
-    background: linear-gradient(90deg, var(--win-blue), var(--win-blue-light));
-    padding: 3px 6px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    color: #ffffff;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    user-select: none;
-  }
-
-  .xp-titlebar-text {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-
-  .xp-controls {
-    display: flex;
-    gap: 2px;
-  }
-
-  .xp-btn {
-    width: 16px;
-    height: 14px;
-    background: var(--win-bg);
-    border: 1px solid;
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 9px;
-    color: #000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-weight: 700;
-    user-select: none;
-  }
-
-  .xp-btn:active {
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    padding: 1px 0 0 1px;
-  }
-
-  .xp-btn.close-btn:hover {
-    background: #e81123;
-    color: #fff;
-  }
-
-  .xp-menubar {
-    background: var(--win-bg);
-    padding: 2px 6px;
-    display: flex;
-    gap: 2px;
-    border-bottom: 1px solid var(--win-border-dark);
-    font-size: 11px;
-    font-family: Tahoma, Arial, sans-serif;
-    user-select: none;
-  }
-
-  .xp-menu-item {
-    padding: 2px 6px;
-    cursor: pointer;
-    border: 1px solid transparent;
-  }
-
-  .xp-menu-item:hover {
-    background: #0a246a;
-    color: #fff;
-    border-color: #0a246a;
-  }
-
-  /* ─── NAVIGATION ─── */
-  nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 100;
-    background: var(--win-teal);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 1.5rem;
-    height: 38px;
-    border-bottom: 2px solid #004040;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-  }
-
-  .nav-logo {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: #fff;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .nav-logo::before {
-    content: '💻';
-  }
-
-  .nav-links {
-    display: flex;
-    gap: 1.5rem;
-  }
-
-  .nav-links a {
-    color: #fff;
-    text-decoration: none;
-    font-size: 0.8rem;
-    font-weight: 500;
-    letter-spacing: 0.3px;
-    opacity: 0.9;
-    padding: 4px 8px;
-    border-radius: 3px;
-    transition: all 0.2s ease;
-  }
-
-  .nav-links a:hover, .nav-links a.active {
-    opacity: 1;
-    background: rgba(255, 255, 255, 0.15);
-    text-decoration: none;
-  }
-
-  .nav-icons {
-    display: flex;
-    gap: 4px;
-  }
-
-  /* ─── HERO ─── */
-  .hero {
-    min-height: 100vh;
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 60px 1.5rem 40px;
-  }
-
-  .hero-sky {
-    position: absolute;
-    inset: 0;
-    background:
-      linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 40%, rgba(0, 0, 0, 0.3) 100%),
-      url("Microsoft Xp.jpg") center/cover no-repeat;
-    filter: brightness(0.95) saturate(1.05);
-  }
-
-  .hero-clouds {
-    position: absolute;
-    top: 5%;
-    left: 0;
-    right: 0;
-    height: 40%;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='200'%3E%3Cellipse cx='150' cy='80' rx='120' ry='55' fill='white' opacity='0.85'/%3E%3Cellipse cx='250' cy='70' rx='80' ry='40' fill='white' opacity='0.9'/%3E%3Cellipse cx='500' cy='60' rx='140' ry='60' fill='white' opacity='0.8'/%3E%3Cellipse cx='620' cy='75' rx='90' ry='45' fill='white' opacity='0.85'/%3E%3Cellipse cx='700' cy='65' rx='60' ry='30' fill='white' opacity='0.75'/%3E%3C/svg%3E") center/cover repeat-x;
-    animation: clouds 55s linear infinite;
-    pointer-events: none;
-  }
-
-  @keyframes clouds {
-    from { background-position: 0 0; }
-    to { background-position: 800px 0; }
-  }
-
-  .paint-window {
-    position: relative;
-    z-index: 10;
-    width: min(650px, 95vw);
-    animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-
-  @keyframes fadeSlideUp {
-    from { opacity: 0; transform: translateY(30px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .paint-body {
-    display: flex;
-    background: var(--win-bg);
-  }
-
-  .paint-toolbar {
-    width: 44px;
-    background: var(--win-bg);
-    border-right: 1px solid var(--win-border-dark);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 6px 2px;
-    gap: 4px;
-    flex-shrink: 0;
-  }
-
-  .paint-tool {
-    width: 32px;
-    height: 30px;
-    background: var(--win-bg);
-    border: 1.5px solid;
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 14px;
-  }
-
-  .paint-tool:hover {
-    background: #e2e8f0;
-  }
-
-  .paint-tool.active {
-    background: #cbd5e1;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-  }
-
-  .paint-canvas-container {
-    flex: 1;
-    background: var(--win-border-dark);
-    padding: 4px;
-    overflow: hidden;
-    position: relative;
-  }
-
-  .paint-canvas-wrapper {
-    width: 100%;
-    height: 280px;
-    background: #fff;
-    position: relative;
-    cursor: crosshair;
-  }
-
-  #paint-canvas {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    touch-action: none;
-  }
-
-  .paint-canvas-placeholder {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none;
-    user-select: none;
-    text-align: center;
-    padding: 1rem;
-    z-index: 1;
-    transition: opacity 0.3s;
-  }
-
-  .paint-name {
-    font-size: 2.1rem;
-    font-weight: 800;
-    color: var(--win-blue);
-    line-height: 1.2;
-    letter-spacing: -0.5px;
-  }
-
-  .paint-tagline {
-    font-size: 0.72rem;
-    letter-spacing: 0.5px;
-    color: var(--text-muted);
-    margin-top: 8px;
-    font-weight: 600;
-    text-transform: uppercase;
-  }
-
-  .paint-palette {
-    background: var(--win-bg);
-    border-top: 1px solid var(--win-border-dark);
-    padding: 6px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .palette-swatches {
-    display: grid;
-    grid-template-columns: repeat(14, 1fr);
-    gap: 2px;
-    background: var(--win-border-dark);
-    padding: 2px;
-    border: 1px solid var(--win-border-light);
-  }
-
-  .palette-color {
-    width: 14px;
-    height: 14px;
-    cursor: pointer;
-    border: 1px solid #000;
-  }
-
-  .palette-color.selected {
-    outline: 2px solid #fff;
-    z-index: 2;
-  }
-
-  .paint-statusbar {
-    background: var(--win-bg);
-    padding: 3px 8px;
-    border-top: 1px solid var(--win-border-dark);
-    font-size: 10px;
-    font-family: Tahoma, Arial, sans-serif;
-    display: flex;
-    justify-content: space-between;
-    color: #404040;
-  }
-
-  /* Dialog Info Window */
-  .dialog-window {
-    position: absolute;
-    right: -25px;
-    bottom: -65px;
-    width: 270px;
-    z-index: 20;
-    animation: fadeSlideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both 0.3s;
-  }
-
-  .dialog-body {
-    padding: 12px;
-    font-size: 11px;
-    line-height: 1.5;
-    background: var(--win-bg);
-  }
-
-  .dialog-body p {
-    margin-bottom: 12px;
-  }
-
-  .dialog-footer {
-    display: flex;
-    justify-content: flex-end;
-    gap: 6px;
-    padding: 0 12px 12px;
-  }
-
-  .dialog-btn {
-    background: var(--win-bg);
-    border: 2px solid;
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-    padding: 3px 14px;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 11px;
-    font-weight: bold;
-    cursor: pointer;
-    min-width: 60px;
-  }
-
-  .dialog-btn:active {
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    padding: 4px 13px 2px 15px;
-  }
-
-  /* ─── SECTION COMMON STYLES ─── */
-  section {
-    padding: 80px 1.5rem;
-    position: relative;
-  }
-
-  .section-title {
-    font-family: 'Caveat', cursive;
-    font-size: 2.2rem;
-    color: var(--pink-deep);
-    text-align: center;
-    margin-bottom: 3rem;
-    position: relative;
-    letter-spacing: 0.5px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-  }
-
-  .section-title::after {
-    content: '';
-    position: absolute;
-    bottom: -8px;
-    width: 50px;
-    height: 3px;
-    background: var(--pink);
-  }
-
-  .container {
-    max-width: 960px;
-    margin: 0 auto;
-  }
-
-  /* ─── ABOUT SECTION ─── */
-  #about {
-    background: #ffffff;
-  }
-
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 3rem;
-    align-items: start;
-  }
-
-  .about-window {
-    width: 100%;
-  }
-
-  .about-window-body {
-    background: #fff;
-    margin: 3px;
-    padding: 20px;
-  }
-
-  .about-avatar-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-bottom: 16px;
-  }
-
-  .about-avatar-frame {
-    width: 90px;
-    height: 90px;
-    border: 3px double var(--pink);
-    background: linear-gradient(135deg, var(--pink-light), var(--pink));
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Caveat', cursive;
-    font-size: 2.2rem;
-    font-weight: bold;
-    color: var(--pink-deep);
-    margin-bottom: 10px;
-    box-shadow: inset 1px 1px 3px rgba(0,0,0,0.15);
-    border-radius: 50%;
-  }
-
-  .about-name-tag {
-    font-family: 'Caveat', cursive;
-    font-size: 1.4rem;
-    color: var(--pink-deep);
-    text-align: center;
-  }
-
-  .about-role-tag {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.72rem;
-    color: var(--pink-deep);
-    margin-top: 4px;
-    text-align: center;
-    font-weight: 600;
-  }
-
-  .about-links {
-    display: flex;
-    gap: 6px;
-    justify-content: center;
-    margin-top: 14px;
-    flex-wrap: wrap;
-  }
-
-  .tag-pill {
-    background: var(--pink-light);
-    color: var(--pink-deep);
-    font-size: 0.7rem;
-    padding: 3px 10px;
-    border-radius: 4px;
-    border: 1px solid var(--pink);
-    font-weight: 500;
-    font-family: 'JetBrains Mono', monospace;
-  }
-
-  .about-text p {
-    font-size: 0.95rem;
-    line-height: 1.75;
-    color: var(--text-muted);
-    margin-bottom: 1.25rem;
-  }
-
-  .about-text strong {
-    color: var(--pink-deep);
-    font-weight: 600;
-  }
-
-  .tech-badge-container {
-    display: inline-flex;
-    align-items: flex-start;
-    gap: 12px;
-    background: #fff0f6;
-    border: 1.5px solid var(--pink);
-    padding: 12px 16px;
-    margin-top: 10px;
-    box-shadow: 1px 1px 0 #fff;
-  }
-
-  .tech-badge-icon {
-    font-size: 1.5rem;
-    line-height: 1;
-    padding: 4px;
-    background: #fff;
-    border: 1px solid var(--pink);
-  }
-
-  .tech-badge-text {
-    font-size: 0.8rem;
-    color: var(--text-muted);
-    line-height: 1.45;
-  }
-
-  .tech-badge-text strong {
-    color: var(--pink-deep);
-    display: block;
-    font-size: 0.85rem;
-    margin-bottom: 2px;
-  }
-
-  /* ─── SKILLS SECTION (WAFER & XP BARS) ─── */
-  #skills {
-    background: var(--pink-pale);
-    border-top: 1px solid var(--pink-light);
-    border-bottom: 1px solid var(--pink-light);
-  }
-
-  .skills-layout {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: 3.5rem;
-    align-items: center;
-  }
-
-  .wafer-wrapper {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-  }
-
-  /* Basket Container and Unpacking Styles */
-  .basket-wrapper {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    width: 100%;
-    height: 380px;
-  }
-
-  .basket-container {
-    position: relative;
-    width: 280px;
-    height: 280px;
-    cursor: pointer;
-    user-select: none;
-    perspective: 1000px;
-  }
-
-  .basket-side, .basket-top {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
-
-  .basket-side {
-    z-index: 5;
-    opacity: 1;
-    transform: scale(1) rotate(0deg);
-  }
-
-  .basket-top {
-    z-index: 4;
-    opacity: 0;
-    transform: scale(0.4) rotate(-45deg);
-    pointer-events: none;
-  }
-
-  .basket-img {
-    width: 240px;
-    height: 240px;
-    object-fit: contain;
-    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.15));
-  }
-
-  /* When unpacked classes are active */
-  .basket-container.unpacked .basket-side {
-    opacity: 0;
-    transform: scale(0.4) rotate(45deg);
-    pointer-events: none;
-  }
-
-  .basket-container.unpacked .basket-top {
-    opacity: 1;
-    transform: scale(1) rotate(0deg);
-    pointer-events: auto;
-    z-index: 6;
-  }
-
-  /* Hint bubble for basket click */
-  .basket-hint-bubble {
-    position: absolute;
-    top: -15px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: var(--pink-deep);
-    color: #fff;
-    font-size: 11px;
-    font-family: Tahoma, Arial, sans-serif;
-    padding: 5px 12px;
-    border-radius: 999px;
-    border: 1.5px solid #fff;
-    white-space: nowrap;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    animation: basketFloat 2s ease-in-out infinite;
-    pointer-events: none;
-  }
-
-  @keyframes basketFloat {
-    0%, 100% { transform: translate(-50%, 0); }
-    50% { transform: translate(-50%, -6px); }
-  }
-
-  /* Skills inner layout arranged like a plate */
-  .plate-inner {
-    position: absolute;
-    width: 170px;
-    height: 170px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 6px;
-    padding: 10px;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-  }
-
-  .basket-container.unpacked .plate-inner {
-    pointer-events: auto;
-  }
-
-  /* Tech icon in the basket */
-  .tech-icon {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    background: #fff;
-    border: 1px solid var(--pink);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 11px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
-    position: relative;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    opacity: 0;
-    transform: scale(0);
-  }
-
-  .tech-icon:hover {
-    transform: scale(1.2) rotate(-5deg) !important;
-    box-shadow: 0 4px 8px rgba(219, 39, 119, 0.25);
-    z-index: 10;
-  }
-
-  .basket-container.unpacked .tech-icon {
-    opacity: 1;
-    transform: scale(1);
-    animation: iconPop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
-  }
-
-  @keyframes iconPop {
-    from { opacity: 0; transform: scale(0) rotate(-45deg); }
-    to { opacity: 1; transform: scale(1) rotate(0deg); }
-  }
-
-  /* Tooltip logic */
-  .tech-icon .tooltip {
-    position: absolute;
-    bottom: -22px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #0f172a;
-    color: #fff;
-    font-size: 9px;
-    padding: 2px 6px;
-    border-radius: 4px;
-    white-space: nowrap;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 0.2s;
-    font-family: Tahoma, sans-serif;
-    z-index: 100;
-  }
-
-  .tech-icon:hover .tooltip {
-    opacity: 1;
-  }
-
-  /* Receipt print out styling */
-  .receipt-print {
-    position: absolute;
-    top: 5%;
-    right: -130px;
-    width: 170px;
-    height: 250px;
-    background: url('components/receipt_done.png') no-repeat center/contain;
-    z-index: 3;
-    padding: 22px 14px 14px 14px;
-    display: flex;
-    flex-direction: column;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 8px;
-    color: #0f172a;
-    opacity: 0;
-    transform: scale(0.6) translateY(20px) rotate(15deg);
-    pointer-events: none;
-    transition: all 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.2s;
-    filter: drop-shadow(0 6px 12px rgba(0,0,0,0.15));
-  }
-
-  .basket-container.unpacked .receipt-print {
-    opacity: 1;
-    transform: scale(1) translateY(0) rotate(-4deg);
-    pointer-events: auto;
-    z-index: 7;
-  }
-
-  .receipt-content {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    justify-content: flex-start;
-  }
-
-  .receipt-header {
-    text-align: center;
-    margin-bottom: 2px;
-  }
-
-  .receipt-title {
-    font-weight: 700;
-    font-size: 9px;
-    color: var(--pink-deep);
-    letter-spacing: 0.5px;
-  }
-
-  .receipt-sub {
-    font-size: 7px;
-    color: #475569;
-  }
-
-  .receipt-divider {
-    color: #64748b;
-    text-align: center;
-    margin: 1px 0;
-    font-size: 8px;
-    letter-spacing: -0.5px;
-  }
-
-  .receipt-item {
-    display: flex;
-    justify-content: space-between;
-    font-size: 7.5px;
-    margin-bottom: 1px;
-    line-height: 1.2;
-  }
-
-  .receipt-total {
-    display: flex;
-    justify-content: space-between;
-    font-weight: 700;
-    font-size: 8px;
-    margin-top: 3px;
-  }
-
-  .receipt-barcode {
-    text-align: center;
-    font-size: 11px;
-    letter-spacing: 1px;
-    margin-top: auto;
-    padding-top: 6px;
-    color: #000;
-    font-weight: bold;
-    user-select: none;
-  }
-
-  /* Skills display details board */
-  .skills-details-board {
-    margin-top: 15px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    padding: 8px 12px;
-    background: #fff;
-    color: var(--pink-deep);
-    border: 2px solid;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    width: 280px;
-    min-height: 48px;
-    text-align: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .skills-bars-container {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-
-  .skills-group-title {
-    font-size: 0.9rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    color: var(--text-dark);
-    margin-bottom: 0.8rem;
-    border-bottom: 2px solid #cbd5e1;
-    padding-bottom: 4px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .skills-group {
-    background: var(--win-bg);
-    padding: 12px;
-    border: 2px solid;
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-  }
-
-  .skill-bar-row {
-    display: flex;
-    align-items: center;
-    margin-bottom: 8px;
-  }
-
-  .skill-bar-row:last-child {
-    margin-bottom: 0;
-  }
-
-  .skill-label {
-    width: 140px;
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: var(--text-dark);
-    flex-shrink: 0;
-  }
-
-  /* Segmented Windows XP Progress Bar */
-  .xp-progress {
-    flex: 1;
-    height: 14px;
-    background: #ffffff;
-    border: 1px solid;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    padding: 1px;
-    display: flex;
-    gap: 2px;
-    overflow: hidden;
-  }
-
-  .xp-progress-block {
-    width: 8px;
-    height: 100%;
-    background: linear-gradient(180deg, #22c55e, #15803d);
-    flex-shrink: 0;
-    opacity: 0;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: opacity 0.4s ease, transform 0.4s ease;
-  }
-
-  .xp-progress-block.filled {
-    opacity: 1;
-    transform: scaleX(1);
-  }
-
-  /* ─── PROJECTS ARCHIVE (WINDOWS EXPLORER) ─── */
-  #projects {
-    background: #ffffff;
-  }
-
-  .explorer-window {
-    width: 100%;
-    min-height: 480px;
-  }
-
-  .explorer-toolbar {
-    background: var(--win-bg);
-    border-bottom: 1px solid var(--win-border-dark);
-    padding: 4px 8px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 11px;
-    font-family: Tahoma, Arial, sans-serif;
-  }
-
-  .explorer-nav-btn {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    cursor: pointer;
-    padding: 2px 6px;
-    border: 1px solid transparent;
-  }
-
-  .explorer-nav-btn:hover {
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-  }
-
-  .explorer-address {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    background: var(--win-bg);
-    border-bottom: 1px solid var(--win-border-dark);
-    padding: 3px 8px;
-    font-size: 11px;
-    font-family: Tahoma, Arial, sans-serif;
-  }
-
-  .address-input {
-    flex: 1;
-    background: #fff;
-    border: 1px solid;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    padding: 2px 6px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    color: var(--text-dark);
-    outline: none;
-  }
-
-  .explorer-body {
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    flex: 1;
-    background: #fff;
-    min-height: 380px;
-  }
-
-  .explorer-sidebar {
-    background: #7ca8d9;
-    border-right: 1px solid var(--win-border-dark);
-    padding: 12px 8px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .sidebar-section {
-    background: #fff;
-    border-radius: 4px 4px 0 0;
-    overflow: hidden;
-    border: 1px solid var(--win-border-light);
-    box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
-  }
-
-  .sidebar-section-header {
-    background: linear-gradient(90deg, #1d4ed8, #3b82f6);
-    color: #fff;
-    padding: 4px 8px;
-    font-size: 10.5px;
-    font-weight: 700;
-    font-family: Tahoma, Arial, sans-serif;
-  }
-
-  .sidebar-links {
-    list-style: none;
-    padding: 6px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .sidebar-link {
-    font-size: 10.5px;
-    color: #1e3a8a;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    padding: 3px;
-    cursor: pointer;
-    border-radius: 2px;
-  }
-
-  .sidebar-link:hover {
-    background: #eff6ff;
-    text-decoration: underline;
-  }
-
-  .sidebar-link.active {
-    background: #dbeafe;
-    font-weight: 700;
-  }
-
-  .explorer-main {
-    background: #ffffff;
-    padding: 16px;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
-    grid-auto-rows: max-content;
-    gap: 16px;
-    overflow-y: auto;
-  }
-
-  .file-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    cursor: pointer;
-    padding: 8px;
-    border: 1px solid transparent;
-    border-radius: 3px;
-    transition: all 0.15s;
-    user-select: none;
-  }
-
-  .file-item:hover {
-    background: #e0f2fe;
-    border-color: #bae6fd;
-  }
-
-  .file-item.selected {
-    background: #bae6fd;
-    border-color: #7dd3fc;
-  }
-
-  .file-icon-svg {
-    width: 36px;
-    height: 36px;
-    margin-bottom: 6px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .file-name {
-    font-size: 11px;
-    color: var(--text-dark);
-    word-break: break-word;
-    font-family: Tahoma, Arial, sans-serif;
-  }
-
-  /* Explorer Detail Pane Modal */
-  .project-modal {
-    display: none;
-    position: fixed;
-    top: 55%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: min(540px, 90vw);
-    z-index: 200;
-    animation: zoomIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-
-  @keyframes zoomIn {
-    from { opacity: 0; transform: translate(-50%, -50%) scale(0.95); }
-    to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-  }
-
-  .modal-backdrop {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.45);
-    z-index: 199;
-  }
-
-  .project-detail-body {
-    padding: 16px;
-    background: var(--win-bg);
-  }
-
-  .project-detail-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1.5px solid var(--win-border-dark);
-    padding-bottom: 8px;
-    margin-bottom: 12px;
-  }
-
-  .project-detail-role {
-    font-weight: 700;
-    color: var(--win-blue);
-    font-size: 0.85rem;
-  }
-
-  .project-detail-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px;
-    margin-bottom: 12px;
-  }
-
-  .project-detail-desc {
-    font-size: 0.85rem;
-    line-height: 1.6;
-    color: var(--text-dark);
-    margin-bottom: 12px;
-    background: #fff;
-    padding: 10px;
-    border: 1px solid var(--win-border-dark);
-  }
-
-  .project-code-header {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 9px;
-    background: #1e293b;
-    color: #94a3b8;
-    padding: 4px 8px;
-    border-radius: 4px 4px 0 0;
-    border: 1px solid #334155;
-    border-bottom: none;
-    margin-top: 12px;
-    display: flex;
-    justify-content: space-between;
-  }
-
-  .project-code-block {
-    background: #0f172a;
-    color: #cbd5e1;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    padding: 10px;
-    overflow-x: auto;
-    border: 1px solid #334155;
-    max-height: 180px;
-    margin-bottom: 16px;
-    border-radius: 0 0 4px 4px;
-  }
-
-  .project-modal-footer {
-    display: flex;
-    justify-content: flex-end;
-    gap: 8px;
-  }
-
-  /* ─── EXPERIENCE SECTION (REGISTRY EDITOR) ─── */
-  #experience {
-    background: #f8fafc;
-    border-top: 1px solid #e2e8f0;
-    border-bottom: 1px solid #e2e8f0;
-  }
-
-  .regedit-window {
-    width: 100%;
-    min-height: 400px;
-  }
-
-  .regedit-body {
-    display: grid;
-    grid-template-columns: 220px 1fr;
-    flex: 1;
-    background: #ffffff;
-    min-height: 320px;
-  }
-
-  .regedit-tree {
-    background: #fff;
-    border-right: 1px solid var(--win-border-dark);
-    padding: 8px;
-    overflow-y: auto;
-    font-size: 11px;
-    font-family: Tahoma, Arial, sans-serif;
-  }
-
-  .tree-node {
-    margin-left: 12px;
-  }
-
-  .tree-node-title {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    padding: 2px 4px;
-    cursor: pointer;
-    user-select: none;
-    border-radius: 2px;
-  }
-
-  .tree-node-title:hover {
-    background: #f1f5f9;
-  }
-
-  .tree-node-title.selected {
-    background: #0a246a;
-    color: #fff;
-  }
-
-  .tree-node-arrow {
-    width: 10px;
-    height: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 8px;
-    transition: transform 0.15s;
-  }
-
-  .tree-node-arrow.expanded {
-    transform: rotate(90deg);
-  }
-
-  .tree-children {
-    display: none;
-  }
-
-  .tree-children.visible {
-    display: block;
-  }
-
-  .regedit-table-container {
-    background: #fff;
-    overflow-y: auto;
-    padding: 4px;
-  }
-
-  .regedit-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 11px;
-    text-align: left;
-  }
-
-  .regedit-table th {
-    background: #f1f5f9;
-    font-weight: normal;
-    padding: 4px 8px;
-    border-right: 1px solid var(--win-border-dark);
-    border-bottom: 1px solid var(--win-border-dark);
-    user-select: none;
-  }
-
-  .regedit-table td {
-    padding: 4px 8px;
-    border-right: 1px solid #f1f5f9;
-    border-bottom: 1px solid #f1f5f9;
-    vertical-align: top;
-    white-space: pre-wrap;
-    word-break: break-word;
-  }
-
-  .regedit-table tr:hover td {
-    background: #eff6ff;
-  }
-
-  .reg-icon {
-    font-size: 12px;
-    color: #eab308;
-  }
-
-  /* ─── CONTACT SECTION (OUTLOOK EXPRESS) ─── */
-  #contact {
-    background: #ffffff;
-  }
-
-  .outlook-window {
-    width: min(650px, 95vw);
-    margin: 0 auto;
-  }
-
-  .outlook-toolbar {
-    background: var(--win-bg);
-    border-bottom: 1px solid var(--win-border-dark);
-    padding: 6px 8px;
-    display: flex;
-    gap: 8px;
-  }
-
-  .outlook-toolbar-btn {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 9px;
-    cursor: pointer;
-    padding: 4px 8px;
-    border: 1px solid transparent;
-    min-width: 48px;
-    user-select: none;
-  }
-
-  .outlook-toolbar-btn:hover {
-    border-color: var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light);
-  }
-
-  .outlook-toolbar-btn:active {
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-  }
-
-  .outlook-btn-icon {
-    font-size: 18px;
-    margin-bottom: 2px;
-  }
-
-  .outlook-btn-text {
-    font-weight: 500;
-  }
-
-  .outlook-form {
-    background: var(--win-bg);
-    padding: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .outlook-row {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .outlook-label {
-    width: 60px;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 11px;
-    text-align: right;
-    color: var(--text-muted);
-  }
-
-  .outlook-input {
-    flex: 1;
-    background: #fff;
-    border: 1px solid;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    padding: 4px 8px;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 12px;
-    outline: none;
-    color: var(--text-dark);
-  }
-
-  .outlook-body-inset {
-    border: 1px solid;
-    border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
-    background: #fff;
-    margin-top: 6px;
-  }
-
-  .outlook-body-area {
-    width: 100%;
-    height: 180px;
-    padding: 12px;
-    border: none;
-    resize: none;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 12px;
-    line-height: 1.6;
-    outline: none;
-    color: var(--text-dark);
-  }
-
-  /* Sending Animation Modal */
-  .sending-modal {
-    display: none;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 320px;
-    z-index: 300;
-  }
-
-  .sending-body {
-    padding: 16px;
-    background: var(--win-bg);
-    text-align: center;
-  }
-
-  .sending-text {
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 11px;
-    margin-bottom: 12px;
-  }
-
-  /* ─── FOOTER & SYSTEM TASKBAR ─── */
-  footer {
-    background: var(--win-teal);
-    height: 38px;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-top: 2px solid #004040;
-    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
-    padding: 0 8px;
-    user-select: none;
-  }
-
-  .taskbar-left {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .start-btn-xp {
-    background: linear-gradient(180deg, #22c55e 0%, #15803d 100%);
-    border: 1px solid #166534;
-    border-radius: 0 8px 8px 0;
-    color: #fff;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 12px;
-    font-weight: bold;
-    font-style: italic;
-    padding: 4px 14px 4px 10px;
-    cursor: pointer;
-    box-shadow: 1px 1px 3px rgba(0,0,0,0.3);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-
-  .start-btn-xp:hover {
-    background: linear-gradient(180deg, #4ade80 0%, #166534 100%);
-  }
-
-  .taskbar-tabs {
-    display: flex;
-    gap: 4px;
-  }
-
-  .taskbar-tab {
-    background: #3b82f6;
-    color: #fff;
-    font-family: Tahoma, Arial, sans-serif;
-    font-size: 10px;
-    padding: 4px 10px;
-    border: 1px solid #1e3a8a;
-    border-radius: 4px;
-    cursor: pointer;
-    max-width: 110px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  }
-
-  .taskbar-tab:hover {
-    background: #60a5fa;
-  }
-
-  .taskbar-tab.active {
-    background: #1e3a8a;
-    border-color: #1d4ed8;
-  }
-
-  .taskbar-right {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background: #0ea5e9;
-    border: 1px inset rgba(255,255,255,0.3);
-    padding: 4px 12px;
-    color: #fff;
-    font-size: 11px;
-    font-family: Tahoma, Arial, sans-serif;
-  }
-
-  .systray-links {
-    display: flex;
-    gap: 8px;
-  }
-
-  .systray-link {
-    color: #fff;
-    text-decoration: none;
-    cursor: pointer;
-  }
-
-  .systray-link:hover {
-    text-decoration: underline;
-  }
-
-  /* ─── SCROLL REVEAL ─── */
-  .reveal {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-
-  /* Spacer for bottom taskbar */
-  .body-spacer {
-    height: 38px;
-  }
-
-  /* ─── RESPONSIVENESS ─── */
-  @media (max-width: 768px) {
-    .about-grid {
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-    }
-    .skills-layout {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-    .explorer-body {
-      grid-template-columns: 1fr;
-    }
-    .explorer-sidebar {
-      display: none;
-    }
-    .regedit-body {
-      grid-template-columns: 1fr;
-    }
-    .regedit-tree {
-      border-right: none;
-      border-bottom: 1px solid var(--win-border-dark);
-      max-height: 150px;
-    }
-    .dialog-window {
-      position: static;
-      margin: 15px auto 0;
-      width: 100%;
-    }
-  }
-
-  @media (max-width: 640px) {
-    section {
-      padding: 60px 1rem;
-    }
-    .nav-links {
-      display: none; /* simple drawer can be configured if needed, but keeping it simple and clean */
-    }
-  }
-</style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">M. Malak Yasmine</div>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
+<!-- Windows 7 Login Screen -->
+<div id="win7-login-screen">
+  <div class="win7-user-container">
+    <div class="win7-avatar-frame">
+      <div class="win7-avatar">MY</div>
+    </div>
+    <div class="win7-username">Mezigheche Malak Yasmine</div>
+    <div class="win7-input-row">
+      <input type="password" id="win7-password" class="win7-password-input" placeholder="Type password or click arrow..." autofocus onkeydown="if(event.key === 'Enter') loginWin7()">
+      <button class="win7-submit-btn" onclick="loginWin7()">➔</button>
+    </div>
   </div>
-  <div class="nav-icons">
-    <span style="font-size:10px; color:#fff; opacity:0.8; font-family:monospace; margin-right:8px;">v1.2.0</span>
+  <div class="win7-footer">
+    <div class="win7-logo-text">Windows 7</div>
+    <div class="win7-logo-sub">Professional</div>
   </div>
-</nav>
+  <div class="win7-power-container" onclick="shutdownWin7()">
+    <span class="win7-power-icon">⏻</span>
+    <span class="win7-power-text">Shut down</span>
+  </div>
+</div>
 
-<!-- HERO -->
-<section class="hero">
+<!-- DESKTOP CONTAINER -->
+<div class="desktop" id="desktop">
   <div class="hero-sky"></div>
-  <div class="hero-clouds"></div>
 
-  <div style="position:relative; z-index:10;">
-    <!-- MS Paint Window -->
-    <div class="xp-window paint-window" id="paint-win">
+  <!-- Desktop Shortcut Icons -->
+  <div class="desktop-icon-grid">
+    <button class="desktop-icon" onclick="openFolder('about')">
+      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
+      <div class="desktop-icon-text">About Me.fld</div>
+    </button>
+    <button class="desktop-icon" onclick="openFolder('skills')">
+      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
+      <div class="desktop-icon-text">Capabilities.fld</div>
+    </button>
+    <button class="desktop-icon" onclick="openFolder('projects')">
+      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
+      <div class="desktop-icon-text">Projects.fld</div>
+    </button>
+    <button class="desktop-icon" onclick="openFolder('experience')">
+      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
+      <div class="desktop-icon-text">Experience.fld</div>
+    </button>
+    <button class="desktop-icon" onclick="openFolder('contact')">
+      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
+      <div class="desktop-icon-text">Outlook.fld</div>
+    </button>
+    <button class="desktop-icon" onclick="openResources()">
+      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
+      <div class="desktop-icon-text">Shared Docs.fld</div>
+    </button>
+    <button class="desktop-icon" onclick="openPaint()">
+      <div class="desktop-icon-img">🎨</div>
+      <div class="desktop-icon-text">MS Paint.exe</div>
+    </button>
+  </div>
+
+
+
+  <!-- Floating Apps Container -->
+  <div style="position:relative; z-index:10; width:100%; height:100%; display:flex; align-items:center; justify-content:center; pointer-events:none;">
+    
+    <!-- MS Paint Window Wrapper -->
+    <div id="paint-win-wrapper" style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index:110; pointer-events:none; display:flex; align-items:center; justify-content:center;">
+      <!-- MS Paint Window -->
+      <div class="xp-window paint-window" id="paint-win" style="pointer-events: auto;">
       <div class="xp-titlebar">
         <div class="xp-titlebar-text">
           <span>🎨</span>
           <span>untitled — MS Paint</span>
         </div>
         <div class="xp-controls">
-          <div class="xp-btn">_</div>
-          <div class="xp-btn">□</div>
-          <div class="xp-btn close-btn" onclick="document.getElementById('paint-win').style.display='none'">✕</div>
+          <div class="xp-btn" onclick="closePaint()">_</div>
+          <div class="xp-btn" onclick="openPaint()">□</div>
+          <div class="xp-btn close-btn" onclick="closePaint()">✕</div>
         </div>
       </div>
       <div class="xp-menubar">
@@ -1660,7 +94,7 @@
         <span class="xp-menu-item">View</span>
         <span class="xp-menu-item">Image</span>
         <span class="xp-menu-item">Colors</span>
-        <span class="xp-menu-item" onclick="alert('✏️ Click and drag to draw on the canvas!\n🎨 Choose colors below.\n🧽 Use Eraser to clean.')">Help</span>
+        <span class="xp-menu-item" onclick="if(window.desktopAgent) { window.desktopAgent.speak('To personalize this layout, just left-click and drag on the blank canvas space!'); window.desktopAgent.play('Explain'); }">Help</span>
       </div>
       <div class="paint-body">
         <div class="paint-toolbar">
@@ -1712,342 +146,566 @@
           <p>AI Engineering Student at ENSIA. Specialized in machine learning models, optimization search heuristics, and full-stack systems engineering.</p>
         </div>
         <div class="dialog-footer">
-          <button class="dialog-btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Explore</button>
+          <button class="dialog-btn" onclick="openFolder('about')">Explore</button>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </div> <!-- closes paint-win-wrapper -->
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-grid reveal">
-      <div>
-        <div class="xp-window about-window">
-          <div class="xp-titlebar">
-            <div class="xp-titlebar-text">
-              <span>👤</span>
-              <span>System_Profile.exe</span>
-            </div>
-            <div class="xp-controls">
-              <div class="xp-btn">_</div>
-              <div class="xp-btn close-btn" onclick="this.closest('.xp-window').style.display='none'">✕</div>
-            </div>
-          </div>
-          <div class="about-window-body">
-            <div class="about-avatar-container">
-              <div class="about-avatar-frame">MY</div>
-              <div class="about-name-tag">M. Malak Yasmine</div>
-              <div class="about-role-tag">AI Engineering @ ENSIA</div>
-            </div>
-            <div class="about-links">
-              <span class="tag-pill">ENSIA 2027</span>
-              <span class="tag-pill">Algiers, DZ</span>
-              <span class="tag-pill">Git / PyTorch</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="about-text">
-        <p>I am a graduate engineering student at the <strong>École Nationale Supérieure d'Intelligence Artificielle (ENSIA)</strong>, Algeria's premier AI institution. My core focus lies in the intersection of advanced machine learning systems, algorithmic optimization, and reliable backend engineering.</p>
-        <p>I design and build software that is both technically rigorous and highly performant. Whether implementing constraint satisfaction search heuristics for complex timetabling engines, constructing BERT-based explainable security tools, or optimizing chunk-indexing algorithms for RAG systems, I focus on clean architecture and computational efficiency.</p>
-        <p>I aim to contribute to high-impact software systems, AI platforms, and research initiatives that demand strong analytical and technical engineering skills.</p>
-        
-        <div class="tech-badge-container">
-          <div class="tech-badge-icon">🏅</div>
-          <div class="tech-badge-text">
-            <strong>Rise Up Graduate Program</strong>
-            Intensive cohort training in systems engineering, scaling technical workflows, and deploying architectures for growth within complex startup environments.
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS / WAFER & PROGRESS BARS -->
-<section id="skills">
-  <div class="container">
-    <h2 class="section-title">Technical Capabilities</h2>
-    <div class="skills-layout reveal">
-      <div class="wafer-wrapper">
-        <div style="display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; position:relative;">
-          <!-- Basket Container -->
-          <div class="basket-container" id="basket-container" onclick="toggleBasket()">
-            <!-- Side View -->
-            <div class="basket-side" id="basket-side">
-              <img src="components/basket_sideview.png" alt="Skills Basket Side" class="basket-img">
-              <div class="basket-hint-bubble">🛒 Click to unpack skills!</div>
-            </div>
-            
-            <!-- Top View -->
-            <div class="basket-top" id="basket-top">
-              <img src="components/basket_topview.png" alt="Skills Basket Top" class="basket-img">
-              <div class="plate-inner">
-                <div class="tech-icon" style="background:#f7df1e;" data-skill="javascript">JS<div class="tooltip">JavaScript</div></div>
-                <div class="tech-icon" style="background:#3776ab;color:#fff;" data-skill="python">Py<div class="tooltip">Python</div></div>
-                <div class="tech-icon" style="background:#61dafb;" data-skill="react">⚛<div class="tooltip">React</div></div>
-                <div class="tech-icon" style="background:#02569b;color:#fff;" data-skill="flutter">Fl<div class="tooltip">Flutter</div></div>
-                <div class="tech-icon" style="background:#e34f26;color:#fff;" data-skill="html5">H5<div class="tooltip">HTML5</div></div>
-                <div class="tech-icon" style="background:#1572b6;color:#fff;" data-skill="css">CS<div class="tooltip">CSS</div></div>
-                <div class="tech-icon" style="background:#336791;color:#fff;" data-skill="sql">🗄<div class="tooltip">SQL</div></div>
-                <div class="tech-icon" style="background:#ff6b6b;color:#fff;" data-skill="figma">♥<div class="tooltip">Figma</div></div>
-                <div class="tech-icon" style="background:#00c4cc;color:#fff;" data-skill="canva">C<div class="tooltip">Canva</div></div>
-                <div class="tech-icon" style="background:#ffd700;" data-skill="huggingface">🤗<div class="tooltip">HuggingFace</div></div>
-                <div class="tech-icon" style="background:#ee4444;color:#fff;" data-skill="cpp">C+<div class="tooltip">C++</div></div>
-                <div class="tech-icon" style="background:#e76f00;color:#fff;" data-skill="java">☕<div class="tooltip">Java</div></div>
-              </div>
-            </div>
-            
-            <!-- Receipt -->
-            <div class="receipt-print" id="receipt-print">
-              <div class="receipt-content">
-                <div class="receipt-header">
-                  <div class="receipt-title">TECHNICAL LOG</div>
-                  <div class="receipt-sub">ENSIA AI SYSTEMS</div>
-                </div>
-                <div class="receipt-divider">------------------------</div>
-                <div class="receipt-item"><span>Python/ML Engine</span><span>90%</span></div>
-                <div class="receipt-item"><span>Deep Learning</span><span>88%</span></div>
-                <div class="receipt-item"><span>RAG/NLP Pipeline</span><span>82%</span></div>
-                <div class="receipt-item"><span>Software Architect</span><span>85%</span></div>
-                <div class="receipt-item"><span>Database Systems</span><span>80%</span></div>
-                <div class="receipt-item"><span>CSP Optimization</span><span>90%</span></div>
-                <div class="receipt-divider">------------------------</div>
-                <div class="receipt-total"><span>POWER LEVEL</span><span>READY</span></div>
-                <div class="receipt-barcode">|||||| | |||| ||| ||</div>
-              </div>
-            </div>
-          </div>
-          <!-- Details Board -->
-          <div class="skills-details-board" id="wafer-desc">
-            Click the basket to unpack technical capabilities.
-          </div>
-        </div>
-      </div>
-
-      <div class="skills-bars-container">
-        <!-- Group 1 -->
-        <div class="skills-group" id="group-se">
-          <div class="skills-group-title">
-            <span>⚙️</span>
-            <span>Core Software Engineering</span>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Algorithms &amp; Data Structures</span>
-            <div class="xp-progress" data-value="90"><div class="xp-progress-block"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Backend Architecture</span>
-            <div class="xp-progress" data-value="85"><div class="xp-progress-block"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Systems &amp; Network Dev</span>
-            <div class="xp-progress" data-value="75"><div class="xp-progress-block"></div></div>
-          </div>
-        </div>
-
-        <!-- Group 2 -->
-        <div class="skills-group" id="group-ai">
-          <div class="skills-group-title">
-            <span>🧠</span>
-            <span>Artificial Intelligence &amp; ML</span>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Deep Learning (PyTorch)</span>
-            <div class="xp-progress" data-value="88"><div class="xp-progress-block"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">NLP &amp; Multimodal RAG</span>
-            <div class="xp-progress" data-value="82"><div class="xp-progress-block"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Explainable AI (XAI)</span>
-            <div class="xp-progress" data-value="80"><div class="xp-progress-block"></div></div>
-          </div>
-        </div>
-
-        <!-- Group 3 -->
-        <div class="skills-group" id="group-ft">
-          <div class="skills-group-title">
-            <span>🗂️</span>
-            <span>Frameworks, Databases &amp; Ops</span>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Flutter / React (Frontend)</span>
-            <div class="xp-progress" data-value="85"><div class="xp-progress-block"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">PostgreSQL / MongoDB</span>
-            <div class="xp-progress" data-value="80"><div class="xp-progress-block"></div></div>
-          </div>
-          <div class="skill-bar-row">
-            <span class="skill-label">Docker &amp; Version Control</span>
-            <div class="xp-progress" data-value="78"><div class="xp-progress-block"></div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS (WINDOWS EXPLORER) -->
-<section id="projects">
-  <div class="container">
-    <h2 class="section-title">Projects Archive</h2>
-    
-    <!-- Explorer Window -->
-    <div class="xp-window explorer-window reveal">
+  <!-- Shared Documents Window Wrapper -->
+  <div id="resources-win-wrapper" style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index:115; pointer-events:none; display:none; align-items:center; justify-content:center;">
+    <!-- Shared Documents Window -->
+    <div class="xp-window resources-window" id="resources-win" style="pointer-events: auto; width:min(600px, 95vw); box-shadow: 2px 2px 12px rgba(0,0,0,0.3);">
       <div class="xp-titlebar">
         <div class="xp-titlebar-text">
-          <span>📁</span>
-          <span>C:\Projects\Archive</span>
+          <span>💾</span>
+          <span>Shared_Documents — Network Neighborhood</span>
         </div>
         <div class="xp-controls">
-          <div class="xp-btn">_</div>
-          <div class="xp-btn">□</div>
-          <div class="xp-btn close-btn" onclick="this.closest('.xp-window').style.display='none'">✕</div>
+          <div class="xp-btn close-btn" onclick="closeResources()">✕</div>
         </div>
       </div>
       <div class="xp-menubar">
         <span class="xp-menu-item">File</span>
         <span class="xp-menu-item">Edit</span>
         <span class="xp-menu-item">View</span>
-        <span class="xp-menu-item">Favorites</span>
-        <span class="xp-menu-item">Tools</span>
         <span class="xp-menu-item">Help</span>
       </div>
-      
-      <!-- Toolbar -->
-      <div class="explorer-toolbar">
-        <div class="explorer-nav-btn" onclick="alert('Already at root folder.')">
-          <span>⬅️</span> <span>Back</span>
+      <div style="display: grid; grid-template-columns: 180px 1fr; background: #fff; min-height: 150px;">
+        <div style="background: #7ca8d9; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border-right: 1px solid var(--win-border-dark);">
+          <div style="width: 70px; height: 70px; border-radius: 50%; background: #fff; border: 2px solid var(--win-border-dark); display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: inset 1px 1px 3px rgba(0,0,0,0.15)">
+            💾
+          </div>
+          <div style="color:#1e3a8a; font-size:11px; font-weight:700; text-align:center; font-family:Tahoma,sans-serif;">Technical Assets</div>
         </div>
-        <div class="explorer-nav-btn" onclick="alert('Already at root folder.')">
-          <span>➡️</span>
-        </div>
-        <div class="explorer-nav-btn" onclick="location.reload()">
-          <span>🔄</span>
-        </div>
-        <div style="width: 1px; height: 16px; background: var(--win-border-dark); margin: 0 4px;"></div>
-        <div class="explorer-nav-btn" onclick="setExplorerView('all')">
-          <span>📂</span> <span>Show All</span>
-        </div>
-      </div>
-
-      <!-- Address Bar -->
-      <div class="explorer-address">
-        <span>Address</span>
-        <input class="address-input" value="C:\Projects\Archive" readonly />
-      </div>
-
-      <!-- Explorer Body -->
-      <div class="explorer-body">
-        <!-- Sidebar -->
-        <div class="explorer-sidebar">
-          <div class="sidebar-section">
-            <div class="sidebar-section-header">Filter by Category</div>
-            <ul class="sidebar-links">
-              <li class="sidebar-link active" id="filter-all" onclick="filterProjects('all')">📄 Local Disk (C:)</li>
-              <li class="sidebar-link" id="filter-ai" onclick="filterProjects('ai')">🧠 Machine Learning / AI</li>
-              <li class="sidebar-link" id="filter-se" onclick="filterProjects('se')">⚙️ Software Engineering</li>
-              <li class="sidebar-link" id="filter-opt" onclick="filterProjects('opt')">🔀 Algorithms &amp; Optim</li>
-            </ul>
+        <div style="padding: 8px; background: #fff;" class="xp-window-inset">
+          <a class="file-item" href="Mezigheche_Malak_Yasmine_CV.pdf" download style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;">
+            <span>📄</span>
+            <span class="file-name" style="font-weight:600; text-decoration: underline;">Mezigheche_Malak_Yasmine_CV.pdf</span>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">[Download PDF]</span>
+          </a>
+          <div class="file-item" style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;" onclick="if(window.desktopAgent) { window.desktopAgent.speak('Loading system file... Navigui Technical Schema is embedded in project view.'); window.desktopAgent.play('CheckingSomething'); } else { alert('Loading system file... Navigui Technical Schema is embedded in project view.'); }">
+            <span>📊</span>
+            <span class="file-name">Navigui_DB_Schema.sql</span>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">5.4 KB</span>
           </div>
-
-          <div class="sidebar-section" style="margin-top: 10px;">
-            <div class="sidebar-section-header">System Details</div>
-            <div style="font-size: 9.5px; padding: 6px; color: #1e3a8a; line-height: 1.45;">
-              Select a file and click to inspect project details, technical architecture, and codebase snapshots.
-            </div>
+          <div class="file-item" style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;" onclick="if(window.desktopAgent) { window.desktopAgent.speak('Loading model architecture... IntelliCanteen forecast weights are in python workspace.'); window.desktopAgent.play('CheckingSomething'); } else { alert('Loading model architecture... IntelliCanteen forecast weights are in python workspace.'); }">
+            <span>🐍</span>
+            <span class="file-name">IntelliCanteen_Forecast_LSTM.py</span>
+            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">12.2 KB</span>
           </div>
-        </div>
-
-        <!-- Main Workspace -->
-        <div class="explorer-main" id="explorer-main">
-          
-          <!-- Navigui -->
-          <div class="file-item" data-category="se" onclick="openProject('navigui')">
-            <div class="file-icon-svg">
-              <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                <rect x="6" y="10" width="36" height="28" rx="3" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>
-                <path d="M6 16h36" stroke="#1d4ed8" stroke-width="2"/>
-                <circle cx="24" cy="26" r="5" fill="#fff"/>
-                <polygon points="24,23 27,27 21,27" fill="#3b82f6"/>
-              </svg>
-            </div>
-            <span class="file-name">Navigui_Platform.exe</span>
-          </div>
-
-          <!-- IntelliCanteen -->
-          <div class="file-item" data-category="ai" onclick="openProject('canteen')">
-            <div class="file-icon-svg">
-              <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                <rect x="6" y="10" width="36" height="28" rx="3" fill="#10b981" stroke="#047857" stroke-width="2"/>
-                <path d="M12 28h24v4H12z" fill="#fff"/>
-                <line x1="24" y1="16" x2="24" y2="24" stroke="#fff" stroke-width="3"/>
-                <line x1="18" y1="20" x2="30" y2="20" stroke="#fff" stroke-width="3"/>
-              </svg>
-            </div>
-            <span class="file-name">IntelliCanteen_Forecasting.bin</span>
-          </div>
-
-          <!-- Atidal Travel Agency -->
-          <div class="file-item" data-category="se" onclick="openProject('atidal')">
-            <div class="file-icon-svg">
-              <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                <rect x="6" y="10" width="36" height="28" rx="3" fill="#6366f1" stroke="#4338ca" stroke-width="2"/>
-                <circle cx="16" cy="24" r="4" fill="#f8fafc"/>
-                <circle cx="32" cy="24" r="4" fill="#f8fafc"/>
-                <line x1="20" y1="24" x2="28" y2="24" stroke="#f8fafc" stroke-width="2"/>
-              </svg>
-            </div>
-            <span class="file-name">Atidal_Booking_System.dll</span>
-          </div>
-
-          <!-- Phishing Email Detector -->
-          <div class="file-item" data-category="ai" onclick="openProject('phishing')">
-            <div class="file-icon-svg">
-              <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                <rect x="6" y="10" width="36" height="28" rx="3" fill="#ef4444" stroke="#b91c1c" stroke-width="2"/>
-                <path d="M14 20l10 8 10-8" stroke="#fff" stroke-width="2" fill="none"/>
-                <circle cx="24" cy="24" r="10" stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="4"/>
-              </svg>
-            </div>
-            <span class="file-name">Phishing_Classifier_XAI.exe</span>
-          </div>
-
-          <!-- Qantra & Traffic Prediction -->
-          <div class="file-item" data-category="ai" onclick="openProject('qantra')">
-            <div class="file-icon-svg">
-              <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                <rect x="6" y="10" width="36" height="28" rx="3" fill="#eab308" stroke="#a16207" stroke-width="2"/>
-                <path d="M12 18h24M12 24h24M12 30h16" stroke="#fff" stroke-width="2"/>
-              </svg>
-            </div>
-            <span class="file-name">Qantra_RAG_Traffic_GNN.dat</span>
-          </div>
-
-          <!-- ENSIA Timetabling System -->
-          <div class="file-item" data-category="opt" onclick="openProject('timetable')">
-            <div class="file-icon-svg">
-              <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                <rect x="6" y="10" width="36" height="28" rx="3" fill="#a855f7" stroke="#6b21a8" stroke-width="2"/>
-                <line x1="18" y1="14" x2="18" y2="34" stroke="#fff" stroke-width="1.5"/>
-                <line x1="30" y1="14" x2="30" y2="34" stroke="#fff" stroke-width="1.5"/>
-                <line x1="8" y1="22" x2="40" y2="22" stroke="#fff" stroke-width="1.5"/>
-              </svg>
-            </div>
-            <span class="file-name">ENSIA_Scheduler_CSP.sys</span>
-          </div>
-
         </div>
       </div>
     </div>
+  </div> <!-- closes resources-win-wrapper -->
 
   </div>
+</div> <!-- closes #desktop -->
+
+<!-- Scrollable Folder Binder Section -->
+<section id="folder-binder-section" style="padding: 60px 1.5rem 100px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--pink-pale); min-height: 80vh; position: relative;">
+  <!-- Compressed Stack of Folders (Image 2) -->
+  <div class="compressed-binder-pile" id="compressed-binder-pile" onclick="openFolder('about')">
+    <div class="compressed-tab pink" style="top: 0px; left: 0px; transform: rotate(-3deg);">About</div>
+    <div class="compressed-tab blue" style="top: 15px; left: 10px; transform: rotate(2deg);">Skills</div>
+    <div class="compressed-tab purple" style="top: 30px; left: 5px; transform: rotate(-1deg);">Projects</div>
+    <div class="compressed-tab lavender" style="top: 45px; left: 15px; transform: rotate(3deg);">Experience</div>
+    <div class="compressed-tab mint" style="top: 60px; left: 8px; transform: rotate(-2deg);">Contact</div>
+  </div>
+
+  <!-- Stacked Folder Binder Component (Image 3) -->
+  <div class="folder-binder" id="folder-binder" style="pointer-events: auto;">
+      <div class="folder-header-row">
+        <div class="folder-tab-top" id="folder-tab-top">About Me</div>
+        <div class="folder-window-controls">
+          <span class="xp-btn" onclick="toggleSearchWindow()" style="font-size:10px; width:18px; height:16px; margin-right:2px;" title="Ask Clippy">🔍</span>
+          <span class="xp-btn" onclick="minimizeFolderBinder()" style="font-size:10px; width:18px; height:16px; margin-right:2px;" title="Minimize">_</span>
+          <span class="xp-btn close-btn" onclick="closeFolderBinder()" style="font-size:10px; width:18px; height:16px;" title="Close">✕</span>
+        </div>
+      </div>
+      <div class="folder-body" id="folder-body-content">
+        <div class="folder-body-scroll">
+          
+          <!-- ABOUT SHEET -->
+          <div class="folder-sheet active" id="sheet-about">
+            <div class="folder-sheet-content">
+              <div class="container" style="padding: 10px 0;">
+                <div class="about-grid reveal visible">
+                  <div>
+                    <div class="xp-window about-window">
+                      <div class="xp-titlebar">
+                        <div class="xp-titlebar-text">
+                          <span>👤</span>
+                          <span>System_Profile.exe</span>
+                        </div>
+                        <div class="xp-controls">
+                          <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
+                        </div>
+                      </div>
+                      <div class="about-window-body">
+                        <div class="about-avatar-container">
+                          <div class="about-avatar-frame">MY</div>
+                          <div class="about-name-tag">M. Malak Yasmine</div>
+                          <div class="about-role-tag">AI Engineering @ ENSIA</div>
+                        </div>
+                        <div class="about-links">
+                          <span class="tag-pill">ENSIA 2027</span>
+                          <span class="tag-pill">Algiers, DZ</span>
+                          <span class="tag-pill">Git / PyTorch</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="about-text">
+                    <p>I am a graduate engineering student at the <strong>École Nationale Supérieure d'Intelligence Artificielle (ENSIA)</strong>, Algeria's premier AI institution. My core focus lies in the intersection of advanced machine learning systems, algorithmic optimization, and reliable backend engineering.</p>
+                    <p>I design and build software that is both technically rigorous and highly performant. Whether implementing constraint satisfaction search heuristics for complex timetabling engines, constructing BERT-based explainable security tools, or optimizing chunk-indexing algorithms for RAG systems, I focus on clean architecture and computational efficiency.</p>
+                    <p>I aim to contribute to high-impact software systems, AI platforms, and research initiatives that demand strong analytical and technical engineering skills.</p>
+                    
+                    <div class="tech-badge-container">
+                      <div class="tech-badge-icon">🏅</div>
+                      <div class="tech-badge-text">
+                        <strong>Rise Up Graduate Program</strong>
+                        Intensive cohort training in systems engineering, scaling technical workflows, and deploying architectures for growth within complex startup environments.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SKILLS SHEET -->
+          <div class="folder-sheet" id="sheet-skills">
+            <div class="folder-sheet-content">
+              <div class="container" style="padding: 10px 0;">
+                <div class="skills-layout reveal visible">
+                  <div class="wafer-wrapper">
+                    <div style="display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; position:relative;">
+                      <!-- Basket Container -->
+                      <div class="basket-container" id="basket-container" onclick="toggleBasket()">
+                        <!-- Side View -->
+                        <div class="basket-side" id="basket-side">
+                          <img src="components/basket_sideview.png" alt="Skills Basket Side" class="basket-img">
+                          <div class="basket-hint-bubble">🛒 Click to unpack skills!</div>
+                        </div>
+                        
+                        <!-- Top View -->
+                        <div class="basket-top" id="basket-top">
+                          <img src="components/basket_topview.png" alt="Skills Basket Top" class="basket-img">
+                          <div class="plate-inner">
+                            <div class="tech-icon" style="background:#f7df1e;" data-skill="javascript">JS<div class="tooltip">JavaScript</div></div>
+                            <div class="tech-icon" style="background:#3776ab;color:#fff;" data-skill="python">Py<div class="tooltip">Python</div></div>
+                            <div class="tech-icon" style="background:#61dafb;" data-skill="react">⚛<div class="tooltip">React</div></div>
+                            <div class="tech-icon" style="background:#02569b;color:#fff;" data-skill="flutter">Fl<div class="tooltip">Flutter</div></div>
+                            <div class="tech-icon" style="background:#e34f26;color:#fff;" data-skill="html5">H5<div class="tooltip">HTML5</div></div>
+                            <div class="tech-icon" style="background:#1572b6;color:#fff;" data-skill="css">CS<div class="tooltip">CSS</div></div>
+                            <div class="tech-icon" style="background:#336791;color:#fff;" data-skill="sql">🗄<div class="tooltip">SQL</div></div>
+                            <div class="tech-icon" style="background:#ff6b6b;color:#fff;" data-skill="figma">♥<div class="tooltip">Figma</div></div>
+                            <div class="tech-icon" style="background:#00c4cc;color:#fff;" data-skill="canva">C<div class="tooltip">Canva</div></div>
+                            <div class="tech-icon" style="background:#ffd700;" data-skill="huggingface">🤗<div class="tooltip">HuggingFace</div></div>
+                            <div class="tech-icon" style="background:#ee4444;color:#fff;" data-skill="cpp">C+<div class="tooltip">C++</div></div>
+                            <div class="tech-icon" style="background:#e76f00;color:#fff;" data-skill="java">☕<div class="tooltip">Java</div></div>
+                          </div>
+                        </div>
+                        
+                        <!-- Receipt Machine -->
+                        <div class="receipt-machine" id="receipt-machine" onclick="event.stopPropagation()"></div>
+                        
+                        <!-- Receipt -->
+                        <div class="receipt-print" id="receipt-print" onclick="event.stopPropagation()">
+                          <div class="receipt-content">
+                            <div class="receipt-header">
+                              <div class="receipt-title">TECHNICAL LOG</div>
+                              <div class="receipt-sub">ENSIA AI SYSTEMS</div>
+                            </div>
+                            <div class="receipt-divider">------------------------</div>
+                            <div class="receipt-item"><span>Python/ML Engine</span><span>90%</span></div>
+                            <div class="receipt-item"><span>Deep Learning</span><span>88%</span></div>
+                            <div class="receipt-item"><span>RAG/NLP Pipeline</span><span>82%</span></div>
+                            <div class="receipt-item"><span>Software Architect</span><span>85%</span></div>
+                            <div class="receipt-item"><span>Database Systems</span><span>80%</span></div>
+                            <div class="receipt-item"><span>CSP Optimization</span><span>90%</span></div>
+                            <div class="receipt-divider">------------------------</div>
+                            <div class="receipt-total"><span>POWER LEVEL</span><span>READY</span></div>
+                            <div class="receipt-barcode">|||||| | |||| ||</div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- Details Board -->
+                      <div class="skills-details-board" id="wafer-desc">
+                        Click the basket to unpack technical capabilities.
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="skills-bars-container">
+                    <!-- Group 1 -->
+                    <div class="skills-group" id="group-se">
+                      <div class="skills-group-title">
+                        <span>⚙️</span>
+                        <span>Core Software Engineering</span>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Algorithms &amp; Data Structures</span>
+                        <div class="xp-progress" data-value="90"><div class="xp-progress-block"></div></div>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Backend Architecture</span>
+                        <div class="xp-progress" data-value="85"><div class="xp-progress-block"></div></div>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Systems &amp; Network Dev</span>
+                        <div class="xp-progress" data-value="75"><div class="xp-progress-block"></div></div>
+                      </div>
+                    </div>
+
+                    <!-- Group 2 -->
+                    <div class="skills-group" id="group-ai">
+                      <div class="skills-group-title">
+                        <span>🧠</span>
+                        <span>Artificial Intelligence &amp; ML</span>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Deep Learning (PyTorch)</span>
+                        <div class="xp-progress" data-value="88"><div class="xp-progress-block"></div></div>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">NLP &amp; Multimodal RAG</span>
+                        <div class="xp-progress" data-value="82"><div class="xp-progress-block"></div></div>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Explainable AI (XAI)</span>
+                        <div class="xp-progress" data-value="80"><div class="xp-progress-block"></div></div>
+                      </div>
+                    </div>
+
+                    <!-- Group 3 -->
+                    <div class="skills-group" id="group-ft">
+                      <div class="skills-group-title">
+                        <span>🗂️</span>
+                        <span>Frameworks, Databases &amp; Ops</span>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Flutter / React (Frontend)</span>
+                        <div class="xp-progress" data-value="85"><div class="xp-progress-block"></div></div>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">PostgreSQL / MongoDB</span>
+                        <div class="xp-progress" data-value="80"><div class="xp-progress-block"></div></div>
+                      </div>
+                      <div class="skill-bar-row">
+                        <span class="skill-label">Docker &amp; Version Control</span>
+                        <div class="xp-progress" data-value="78"><div class="xp-progress-block"></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECTS SHEET -->
+          <div class="folder-sheet" id="sheet-projects">
+            <div class="folder-sheet-content">
+              <div class="container" style="padding: 10px 0;">
+                <!-- Explorer Window -->
+                <div class="xp-window explorer-window reveal visible">
+                  <div class="xp-titlebar">
+                    <div class="xp-titlebar-text">
+                      <img src="components/folder_icon.png" class="titlebar-folder-icon" alt="Folder">
+                      <span>C:\Projects\Archive</span>
+                    </div>
+                    <div class="xp-controls">
+                      <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
+                    </div>
+                  </div>
+                  <div class="xp-menubar">
+                    <span class="xp-menu-item">File</span>
+                    <span class="xp-menu-item">Edit</span>
+                    <span class="xp-menu-item">View</span>
+                    <span class="xp-menu-item">Help</span>
+                  </div>
+                  
+                  <div class="explorer-body">
+                    <!-- Left Sidebar (XP style panel) -->
+                    <div class="explorer-sidebar">
+                      <div class="sidebar-section">
+                        <div class="sidebar-section-header">Folder Tasks</div>
+                        <ul class="sidebar-links">
+                          <li class="sidebar-link active" id="filter-all" onclick="filterProjects('all')">📄 Local Disk (C:)</li>
+                          <li class="sidebar-link" id="filter-ai" onclick="filterProjects('ai')">🧠 Machine Learning / AI</li>
+                          <li class="sidebar-link" id="filter-se" onclick="filterProjects('se')">⚙️ Software Engineering</li>
+                          <li class="sidebar-link" id="filter-opt" onclick="filterProjects('opt')">🔀 Algorithms &amp; Optim</li>
+                        </ul>
+                      </div>
+
+                      <div class="sidebar-section" style="margin-top: 10px;">
+                        <div class="sidebar-section-header">System Details</div>
+                        <div style="font-size: 9.5px; padding: 6px; color: #1e3a8a; line-height: 1.45;">
+                          Select a file and click to inspect project details, technical architecture, and codebase snapshots.
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Main Workspace -->
+                    <div class="explorer-main" id="explorer-main">
+                      
+                      <!-- Navigui -->
+                      <div class="file-item" data-category="se" onclick="openProject('navigui')">
+                        <div class="file-icon-svg">
+                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>
+                            <path d="M6 16h36" stroke="#1d4ed8" stroke-width="2"/>
+                            <circle cx="24" cy="26" r="5" fill="#fff"/>
+                            <polygon points="24,23 27,27 21,27" fill="#3b82f6"/>
+                          </svg>
+                        </div>
+                        <span class="file-name">Navigui_Platform.exe</span>
+                      </div>
+
+                      <!-- IntelliCanteen -->
+                      <div class="file-item" data-category="ai" onclick="openProject('canteen')">
+                        <div class="file-icon-svg">
+                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#10b981" stroke="#047857" stroke-width="2"/>
+                            <path d="M12 28h24v4H12z" fill="#fff"/>
+                            <line x1="24" y1="16" x2="24" y2="24" stroke="#fff" stroke-width="3"/>
+                            <line x1="18" y1="20" x2="30" y2="20" stroke="#fff" stroke-width="3"/>
+                          </svg>
+                        </div>
+                        <span class="file-name">IntelliCanteen_Forecasting.bin</span>
+                      </div>
+
+                      <!-- Atidal Travel Agency -->
+                      <div class="file-item" data-category="se" onclick="openProject('atidal')">
+                        <div class="file-icon-svg">
+                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#6366f1" stroke="#4338ca" stroke-width="2"/>
+                            <circle cx="16" cy="24" r="4" fill="#f8fafc"/>
+                            <circle cx="32" cy="24" r="4" fill="#f8fafc"/>
+                            <line x1="20" y1="24" x2="28" y2="24" stroke="#f8fafc" stroke-width="2"/>
+                          </svg>
+                        </div>
+                        <span class="file-name">Atidal_Booking_System.dll</span>
+                      </div>
+
+                      <!-- Phishing Email Detector -->
+                      <div class="file-item" data-category="ai" onclick="openProject('phishing')">
+                        <div class="file-icon-svg">
+                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#ef4444" stroke="#b91c1c" stroke-width="2"/>
+                            <path d="M14 20l10 8 10-8" stroke="#fff" stroke-width="2" fill="none"/>
+                            <circle cx="24" cy="24" r="10" stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="4"/>
+                          </svg>
+                        </div>
+                        <span class="file-name">Phishing_Classifier_XAI.exe</span>
+                      </div>
+
+                      <!-- Qantra & Traffic Prediction -->
+                      <div class="file-item" data-category="ai" onclick="openProject('qantra')">
+                        <div class="file-icon-svg">
+                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#eab308" stroke="#a16207" stroke-width="2"/>
+                            <path d="M12 18h24M12 24h24M12 30h16" stroke="#fff" stroke-width="2"/>
+                          </svg>
+                        </div>
+                        <span class="file-name">Qantra_RAG_Traffic_GNN.dat</span>
+                      </div>
+
+                      <!-- ENSIA Timetabling System -->
+                      <div class="file-item" data-category="opt" onclick="openProject('timetable')">
+                        <div class="file-icon-svg">
+                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#a855f7" stroke="#6b21a8" stroke-width="2"/>
+                            <line x1="18" y1="14" x2="18" y2="34" stroke="#fff" stroke-width="1.5"/>
+                            <line x1="30" y1="14" x2="30" y2="34" stroke="#fff" stroke-width="1.5"/>
+                            <line x1="8" y1="22" x2="40" y2="22" stroke="#fff" stroke-width="1.5"/>
+                          </svg>
+                        </div>
+                        <span class="file-name">ENSIA_Scheduler_CSP.sys</span>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EXPERIENCE SHEET -->
+          <div class="folder-sheet" id="sheet-experience">
+            <div class="folder-sheet-content">
+              <div class="container" style="padding: 10px 0;">
+                <!-- Regedit Window -->
+                <div class="xp-window regedit-window reveal visible">
+                  <div class="xp-titlebar">
+                    <div class="xp-titlebar-text">
+                      <span>💻</span>
+                      <span>Registry Editor</span>
+                    </div>
+                    <div class="xp-controls">
+                      <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
+                    </div>
+                  </div>
+                  <div class="xp-menubar">
+                    <span class="xp-menu-item">File</span>
+                    <span class="xp-menu-item">Edit</span>
+                    <span class="xp-menu-item">View</span>
+                    <span class="xp-menu-item">Favorites</span>
+                    <span class="xp-menu-item">Help</span>
+                  </div>
+
+                  <div class="regedit-body">
+                    <!-- Tree View -->
+                    <div class="regedit-tree">
+                      <div class="tree-node">
+                        <div class="tree-node-title" onclick="toggleTreeNode('root')">
+                          <span class="tree-node-arrow expanded" id="arrow-root">▶</span>
+                          <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">Computer</span>
+                        </div>
+                        
+                        <div class="tree-children visible" id="children-root">
+                          <div class="tree-node">
+                            <div class="tree-node-title" onclick="toggleTreeNode('hkey')">
+                              <span class="tree-node-arrow expanded" id="arrow-hkey">▶</span>
+                              <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">HKEY_LOCAL_MACHINE</span>
+                            </div>
+                            
+                            <div class="tree-children visible" id="children-hkey">
+                              <!-- Experience Node -->
+                              <div class="tree-node">
+                                <div class="tree-node-title" onclick="toggleTreeNode('exp')">
+                                  <span class="tree-node-arrow expanded" id="arrow-exp">▶</span>
+                                  <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">Software\Experience</span>
+                                </div>
+                                <div class="tree-children visible" id="children-exp">
+                                  <div class="tree-node-title selected" id="node-navigui" onclick="selectRegistry('navigui')" style="margin-left:16px;">
+                                    <span>📄 Navigui</span>
+                                  </div>
+                                  <div class="tree-node-title" id="node-canteen" onclick="selectRegistry('canteen')" style="margin-left:16px;">
+                                    <span>📄 IntelliCanteen</span>
+                                  </div>
+                                  <div class="tree-node-title" id="node-riseup" onclick="selectRegistry('riseup')" style="margin-left:16px;">
+                                    <span>📄 RiseUp_Program</span>
+                                  </div>
+                                </div>
+                              </div>
+ 
+                              <!-- Education Node -->
+                              <div class="tree-node">
+                                <div class="tree-node-title" onclick="toggleTreeNode('edu')">
+                                  <span class="tree-node-arrow expanded" id="arrow-edu">▶</span>
+                                  <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">Software\Education</span>
+                                </div>
+                                <div class="tree-children visible" id="children-edu">
+                                  <div class="tree-node-title" id="node-ensia" onclick="selectRegistry('ensia')" style="margin-left:16px;">
+                                    <span>📄 ENSIA_AI_Engineering</span>
+                                  </div>
+                                </div>
+                              </div>
+ 
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Table View -->
+                    <div class="regedit-table-container">
+                      <table class="regedit-table" id="regedit-table">
+                        <thead>
+                          <tr>
+                            <th style="width: 140px;">Name</th>
+                            <th style="width: 80px;">Type</th>
+                            <th>Data</th>
+                          </tr>
+                        </thead>
+                        <tbody id="registry-rows">
+                          <!-- Injected by JS -->
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                  
+                  <!-- Statusbar -->
+                  <div class="paint-statusbar">
+                    <span id="regedit-path">My Computer\HKEY_LOCAL_MACHINE\Software\Experience\Navigui</span>
+                    <span>Registry Editor v5.1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACT SHEET -->
+          <div class="folder-sheet" id="sheet-contact">
+            <div class="folder-sheet-content">
+              <div class="container" style="padding: 10px 0;">
+                <!-- Outlook Express Window -->
+                <div class="xp-window outlook-window reveal visible">
+                  <div class="xp-titlebar">
+                    <div class="xp-titlebar-text">
+                      <span>✉️</span>
+                      <span>New Message — Outlook Express</span>
+                    </div>
+                    <div class="xp-controls">
+                      <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
+                    </div>
+                  </div>
+                  
+                  <!-- Outlook Express Toolbar -->
+                  <div class="outlook-toolbar">
+                    <div class="outlook-toolbar-btn" onclick="sendMail()">
+                      <span class="outlook-btn-icon">🔵</span>
+                      <span class="outlook-btn-text">Send</span>
+                    </div>
+                    <div class="outlook-toolbar-btn" onclick="if(window.desktopAgent) { window.desktopAgent.speak('File attached: Mezigheche_Malak_Yasmine_CV.pdf'); window.desktopAgent.play('Acknowledge'); } else { alert('File attached: Mezigheche_Malak_Yasmine_CV.pdf'); }">
+                      <span class="outlook-btn-icon">📎</span>
+                      <span class="outlook-btn-text">Attach</span>
+                    </div>
+                    <div class="outlook-toolbar-btn" onclick="clearMail()">
+                      <span class="outlook-btn-icon">❌</span>
+                      <span class="outlook-btn-text">Clear</span>
+                    </div>
+                    <div style="width: 1px; height: 28px; background: var(--win-border-dark); margin: 0 4px;"></div>
+                    <div class="outlook-toolbar-btn" onclick="if(window.desktopAgent) { window.desktopAgent.speak('Scanning vocabulary... Structural text matches high engineering reliability. No syntax errors detected!'); window.desktopAgent.play('Congratulate'); }">
+                      <span class="outlook-btn-icon">✔️</span>
+                      <span class="outlook-btn-text">Spelling</span>
+                    </div>
+                  </div>
+
+                  <!-- Form Area -->
+                  <form class="outlook-form" id="mail-form" onsubmit="event.preventDefault(); sendMail();">
+                    <div class="outlook-row">
+                      <label class="outlook-label" for="mail-to">To:</label>
+                      <input class="outlook-input" id="mail-to" type="text" value="malak.yasmine.mezigheche@ensia.edu.dz" readonly />
+                    </div>
+                    <div class="outlook-row">
+                      <label class="outlook-label" for="mail-from">From:</label>
+                      <input class="outlook-input" id="mail-from" type="email" placeholder="your.email@example.com" required />
+                    </div>
+                    <div class="outlook-row">
+                      <label class="outlook-label" for="mail-subject">Subject:</label>
+                      <input class="outlook-input" id="mail-subject" type="text" placeholder="Internship / Engineering Collaboration Inquiry" required />
+                    </div>
+                    
+                    <div class="outlook-body-inset">
+                      <textarea class="outlook-body-area" id="mail-body" placeholder="Write your professional message here...&#10;Include project specifics or collaboration objectives." required></textarea>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Inactive Tabs (Image 3) -->
+        <div class="folder-bottom-tabs" id="folder-bottom-tabs">
+          <!-- Populated dynamically by renderFolder() -->
+        </div>
+      </div>
+    </div>
 </section>
 
 <!-- PROJECT DETAIL MODALS (WINDOWS XP DIALOGS) -->
@@ -2091,224 +749,6 @@
   </div>
 </div>
 
-<!-- EXPERIENCE (REGISTRY EDITOR) -->
-<section id="experience">
-  <div class="container">
-    <h2 class="section-title">Professional Experience</h2>
-
-    <!-- Regedit Window -->
-    <div class="xp-window regedit-window reveal">
-      <div class="xp-titlebar">
-        <div class="xp-titlebar-text">
-          <span>💻</span>
-          <span>Registry Editor</span>
-        </div>
-        <div class="xp-controls">
-          <div class="xp-btn">_</div>
-          <div class="xp-btn">□</div>
-          <div class="xp-btn close-btn" onclick="this.closest('.xp-window').style.display='none'">✕</div>
-        </div>
-      </div>
-      <div class="xp-menubar">
-        <span class="xp-menu-item">File</span>
-        <span class="xp-menu-item">Edit</span>
-        <span class="xp-menu-item">View</span>
-        <span class="xp-menu-item">Favorites</span>
-        <span class="xp-menu-item">Help</span>
-      </div>
-
-      <div class="regedit-body">
-        <!-- Tree View -->
-        <div class="regedit-tree">
-          <div class="tree-node">
-            <div class="tree-node-title" onclick="toggleTreeNode('root')">
-              <span class="tree-node-arrow expanded" id="arrow-root">▶</span>
-              <span>📁 Computer</span>
-            </div>
-            
-            <div class="tree-children visible" id="children-root">
-              <div class="tree-node">
-                <div class="tree-node-title" onclick="toggleTreeNode('hkey')">
-                  <span class="tree-node-arrow expanded" id="arrow-hkey">▶</span>
-                  <span>📁 HKEY_LOCAL_MACHINE</span>
-                </div>
-                
-                <div class="tree-children visible" id="children-hkey">
-                  <!-- Experience Node -->
-                  <div class="tree-node">
-                    <div class="tree-node-title" onclick="toggleTreeNode('exp')">
-                      <span class="tree-node-arrow expanded" id="arrow-exp">▶</span>
-                      <span>📁 Software\Experience</span>
-                    </div>
-                    <div class="tree-children visible" id="children-exp">
-                      <div class="tree-node-title selected" id="node-navigui" onclick="selectRegistry('navigui')" style="margin-left:16px;">
-                        <span>📄 Navigui</span>
-                      </div>
-                      <div class="tree-node-title" id="node-canteen" onclick="selectRegistry('canteen')" style="margin-left:16px;">
-                        <span>📄 IntelliCanteen</span>
-                      </div>
-                      <div class="tree-node-title" id="node-riseup" onclick="selectRegistry('riseup')" style="margin-left:16px;">
-                        <span>📄 RiseUp_Program</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Education Node -->
-                  <div class="tree-node">
-                    <div class="tree-node-title" onclick="toggleTreeNode('edu')">
-                      <span class="tree-node-arrow expanded" id="arrow-edu">▶</span>
-                      <span>📁 Software\Education</span>
-                    </div>
-                    <div class="tree-children visible" id="children-edu">
-                      <div class="tree-node-title" id="node-ensia" onclick="selectRegistry('ensia')" style="margin-left:16px;">
-                        <span>📄 ENSIA_AI_Engineering</span>
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Table View -->
-        <div class="regedit-table-container">
-          <table class="regedit-table" id="regedit-table">
-            <thead>
-              <tr>
-                <th style="width: 140px;">Name</th>
-                <th style="width: 80px;">Type</th>
-                <th>Data</th>
-              </tr>
-            </thead>
-            <tbody id="registry-rows">
-              <!-- Injected by JS -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-      
-      <!-- Statusbar -->
-      <div class="paint-statusbar">
-        <span id="regedit-path">My Computer\HKEY_LOCAL_MACHINE\Software\Experience\Navigui</span>
-        <span>Registry Editor v5.1</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- RESOURCE LIBRARY (FILES EXTRAS) -->
-<section id="resources" style="padding: 40px 1.5rem 60px;">
-  <div class="container">
-    <div class="xp-window reveal" style="max-width: 650px; margin: 0 auto;">
-      <div class="xp-titlebar">
-        <div class="xp-titlebar-text">
-          <span>💾</span>
-          <span>Shared_Documents — Network Neighborhood</span>
-        </div>
-        <div class="xp-controls">
-          <div class="xp-btn">_</div>
-          <div class="xp-btn close-btn" onclick="this.closest('.xp-window').style.display='none'">✕</div>
-        </div>
-      </div>
-      <div class="xp-menubar">
-        <span class="xp-menu-item">File</span>
-        <span class="xp-menu-item">Edit</span>
-        <span class="xp-menu-item">View</span>
-        <span class="xp-menu-item">Help</span>
-      </div>
-      <div style="display: grid; grid-template-columns: 180px 1fr; background: #fff; min-height: 150px;">
-        <div style="background: #7ca8d9; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border-right: 1px solid var(--win-border-dark);">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: #fff; border: 2px solid var(--win-border-dark); display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: inset 1px 1px 3px rgba(0,0,0,0.15)">
-            💾
-          </div>
-          <div style="color:#1e3a8a; font-size:11px; font-weight:700; text-align:center; font-family:Tahoma,sans-serif;">Technical Assets</div>
-        </div>
-        <div style="padding: 8px; background: #fff;" class="xp-window-inset">
-          <a class="file-item" href="Mezigheche_Malak_Yasmine_CV.pdf" download style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;">
-            <span>📄</span>
-            <span class="file-name" style="font-weight:600; text-decoration: underline;">Mezigheche_Malak_Yasmine_CV.pdf</span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">[Download PDF]</span>
-          </a>
-          <div class="file-item" style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;" onclick="alert('Loading system file... Navigui Technical Schema is embedded in project view.')">
-            <span>📊</span>
-            <span class="file-name">Navigui_DB_Schema.sql</span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">5.4 KB</span>
-          </div>
-          <div class="file-item" style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;" onclick="alert('Loading model architecture... IntelliCanteen forecast weights are in python workspace.')">
-            <span>🐍</span>
-            <span class="file-name">IntelliCanteen_Forecast_LSTM.py</span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">12.2 KB</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT (OUTLOOK EXPRESS) -->
-<section id="contact">
-  <div class="container">
-    <h2 class="section-title">Get In Touch</h2>
-    
-    <!-- Outlook Express Window -->
-    <div class="xp-window outlook-window reveal">
-      <div class="xp-titlebar">
-        <div class="xp-titlebar-text">
-          <span>✉️</span>
-          <span>New Message — Outlook Express</span>
-        </div>
-        <div class="xp-controls">
-          <div class="xp-btn">_</div>
-          <div class="xp-btn">□</div>
-          <div class="xp-btn close-btn" onclick="this.closest('.xp-window').style.display='none'">✕</div>
-        </div>
-      </div>
-      
-      <!-- Outlook Express Toolbar -->
-      <div class="outlook-toolbar">
-        <div class="outlook-toolbar-btn" onclick="sendMail()">
-          <span class="outlook-btn-icon">🔵</span>
-          <span class="outlook-btn-text">Send</span>
-        </div>
-        <div class="outlook-toolbar-btn" onclick="alert('File attached: Mezigheche_Malak_Yasmine_CV.pdf')">
-          <span class="outlook-btn-icon">📎</span>
-          <span class="outlook-btn-text">Attach</span>
-        </div>
-        <div class="outlook-toolbar-btn" onclick="clearMail()">
-          <span class="outlook-btn-icon">❌</span>
-          <span class="outlook-btn-text">Clear</span>
-        </div>
-        <div style="width: 1px; height: 28px; background: var(--win-border-dark); margin: 0 4px;"></div>
-        <div class="outlook-toolbar-btn" onclick="alert('Spell check completed. No errors found.')">
-          <span class="outlook-btn-icon">✔️</span>
-          <span class="outlook-btn-text">Spelling</span>
-        </div>
-      </div>
-
-      <!-- Form Area -->
-      <form class="outlook-form" id="mail-form" onsubmit="event.preventDefault(); sendMail();">
-        <div class="outlook-row">
-          <label class="outlook-label" for="mail-to">To:</label>
-          <input class="outlook-input" id="mail-to" type="text" value="malak.yasmine.mezigheche@ensia.edu.dz" readonly />
-        </div>
-        <div class="outlook-row">
-          <label class="outlook-label" for="mail-from">From:</label>
-          <input class="outlook-input" id="mail-from" type="email" placeholder="your.email@example.com" required />
-        </div>
-        <div class="outlook-row">
-          <label class="outlook-label" for="mail-subject">Subject:</label>
-          <input class="outlook-input" id="mail-subject" type="text" placeholder="Internship / Engineering Collaboration Inquiry" required />
-        </div>
-        
-        <div class="outlook-body-inset">
-          <textarea class="outlook-body-area" id="mail-body" placeholder="Write your professional message here...&#10;Include project specifics or collaboration objectives." required></textarea>
-        </div>
-      </form>
-    </div>
-  </div>
-</section>
 
 <!-- Sending Animation Dialog Box -->
 <div class="xp-window sending-modal" id="sending-win">
@@ -2331,6 +771,46 @@
   </div>
 </div>
 
+<!-- Clippy Search Companion Window -->
+<div class="xp-window search-window" id="search-win">
+  <div class="xp-titlebar">
+    <div class="xp-titlebar-text">
+      <span>🔍</span>
+      <span>Clippy's Search Companion</span>
+    </div>
+    <div class="xp-controls">
+      <div class="xp-btn close-btn" onclick="toggleSearchWindow()">✕</div>
+    </div>
+  </div>
+  <div class="xp-menubar">
+    <span class="xp-menu-item" onclick="clearSearchHistory()">Clear History</span>
+    <span class="xp-menu-item" onclick="showSearchTips()">Search Tips</span>
+  </div>
+  
+  <div class="search-body">
+    <!-- Chat Log (XP window inset) -->
+    <div class="chat-log" id="search-chat-log">
+      <div class="chat-bubble system">
+        Hello! I'm Clippy's search assistant. Ask me anything about Malak's skills, projects, education, or contact details!
+      </div>
+    </div>
+    
+    <!-- Input area -->
+    <div class="search-input-container">
+      <input type="text" id="search-query" class="search-input" placeholder="Ask Clippy a question..." onkeydown="if(event.key === 'Enter') performSearch()" />
+      <button class="dialog-btn" onclick="performSearch()" id="search-btn" style="min-width: 50px;">Ask</button>
+    </div>
+    
+    <!-- Quick buttons -->
+    <div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px;">
+      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('Where does Malak study?')">🎓 Education</span>
+      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('What projects did she work on?')">📁 Projects</span>
+      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('What are her technical skills?')">⚙️ Skills</span>
+      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('How can I contact her?')">✉️ Contact</span>
+    </div>
+  </div>
+</div>
+
 <div class="body-spacer"></div>
 
 <!-- SYSTEM TASKBAR FOOTER -->
@@ -2345,6 +825,7 @@
       <div class="taskbar-tab active" id="tab-paint" onclick="restoreWindow('paint-win')">🎨 MS Paint</div>
       <div class="taskbar-tab" id="tab-regedit" onclick="restoreWindow('experience')">💻 regedit</div>
       <div class="taskbar-tab" id="tab-outlook" onclick="restoreWindow('contact')">✉️ Outlook</div>
+      <div class="taskbar-tab" id="tab-search" onclick="toggleSearchWindow()">🔍 Ask Clippy</div>
     </div>
   </div>
 
@@ -2358,608 +839,82 @@
   </div>
 </footer>
 
-<script>
-  // ─── CLOCK ───
-  function updateClock() {
-    const now = new Date();
-    document.getElementById('taskbar-clock').textContent =
-      now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
-  }
-  updateClock();
-  setInterval(updateClock, 1000);
+  <script src="script.js" defer></script>
+  <!-- Retro Assistant Engine Injection -->
+  <script type="module">
+    import { initAgent } from "https://unpkg.com/clippyjs/dist/index.mjs";
+    import { Rover, Clippy } from "https://unpkg.com/clippyjs/dist/agents/index.mjs";
 
-  // ─── SCROLL REVEAL ───
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        if (e.target.id === 'skills') {
-          triggerSkillBarsAnimation();
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        // Choose your desktop helper (Clippy provides a classic, professional retro look)
+        const agent = await initAgent(Clippy);
+
+        // Bind the agent globally so your other UI windows can control it
+        window.desktopAgent = agent;
+        
+        // Only show clippy immediately if the user is already logged in (handles any script load delays)
+        if (window.isLoggedIn) {
+          agent.show();
+          agent.moveTo(window.innerWidth - 220, window.innerHeight - 200);
+          agent.speak("Hello! I'm Clippy. Welcome to Malak's AI & Systems Engine! Need help unpacking her capabilities? Click on me to ask questions!");
+          agent.play("Greeting");
         }
-      }
-    });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  // ─── MS PAINT CANVAS IMPLEMENTATION ───
-  const canvas = document.getElementById('paint-canvas');
-  const ctx = canvas.getContext('2d');
-  const hint = document.getElementById('canvas-hint');
-  const coordDisplay = document.getElementById('canvas-coords');
+        // Bind clippy click toggle by intercepting mousedown & mouseup (to bypass preventDefault inside clippyjs drag handlers)
+        let clippyClickTime = 0;
+        let clippyStartX = 0;
+        let clippyStartY = 0;
 
-  let drawing = false;
-  let currentTool = 'pencil';
-  let currentColor = '#000000';
-  let lastX = 0;
-  let lastY = 0;
-
-  function resizeCanvas() {
-    const rect = canvas.parentElement.getBoundingClientRect();
-    canvas.width = rect.width;
-    canvas.height = rect.height;
-    ctx.lineCap = 'round';
-    ctx.lineJoin = 'round';
-  }
-  
-  // Set up event listeners for drawing
-  canvas.addEventListener('mousedown', startDrawing);
-  canvas.addEventListener('mousemove', draw);
-  canvas.addEventListener('mouseup', stopDrawing);
-  canvas.addEventListener('mouseout', stopDrawing);
-
-  canvas.addEventListener('touchstart', (e) => {
-    e.preventDefault();
-    const touch = e.touches[0];
-    const mouseEvent = new MouseEvent('mousedown', {
-      clientX: touch.clientX,
-      clientY: touch.clientY
-    });
-    canvas.dispatchEvent(mouseEvent);
-  });
-  canvas.addEventListener('touchmove', (e) => {
-    e.preventDefault();
-    const touch = e.touches[0];
-    const mouseEvent = new MouseEvent('mousemove', {
-      clientX: touch.clientX,
-      clientY: touch.clientY
-    });
-    canvas.dispatchEvent(mouseEvent);
-  });
-  canvas.addEventListener('touchend', (e) => {
-    e.preventDefault();
-    const mouseEvent = new MouseEvent('mouseup', {});
-    canvas.dispatchEvent(mouseEvent);
-  });
-
-  window.addEventListener('resize', resizeCanvas);
-  setTimeout(resizeCanvas, 100);
-
-  function startDrawing(e) {
-    drawing = true;
-    hint.style.opacity = '0';
-    setTimeout(() => {
-      if(hint.style.opacity === '0') hint.style.display = 'none';
-    }, 300);
-    
-    const rect = canvas.getBoundingClientRect();
-    lastX = e.clientX - rect.left;
-    lastY = e.clientY - rect.top;
-  }
-
-  function draw(e) {
-    const rect = canvas.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    
-    // Update coordinates
-    coordDisplay.textContent = `${Math.round(x)}, ${Math.round(y)} px`;
-
-    if (!drawing) return;
-
-    ctx.beginPath();
-    ctx.moveTo(lastX, lastY);
-    ctx.lineTo(x, y);
-
-    if (currentTool === 'pencil') {
-      ctx.strokeStyle = currentColor;
-      ctx.lineWidth = 2;
-      ctx.stroke();
-    } else if (currentTool === 'brush') {
-      ctx.strokeStyle = currentColor;
-      ctx.lineWidth = 8;
-      ctx.stroke();
-    } else if (currentTool === 'eraser') {
-      ctx.strokeStyle = '#ffffff';
-      ctx.lineWidth = 16;
-      ctx.stroke();
-    } else if (currentTool === 'spray') {
-      ctx.fillStyle = currentColor;
-      // spray simulation
-      for (let i = 0; i < 20; i++) {
-        const offset = getRandomOffset(10);
-        ctx.fillRect(x + offset.x, y + offset.y, 1, 1);
-      }
-    }
-
-    lastX = x;
-    lastY = y;
-  }
-
-  function getRandomOffset(radius) {
-    const r = Math.random() * radius;
-    const angle = Math.random() * Math.PI * 2;
-    return {
-      x: Math.cos(angle) * r,
-      y: Math.sin(angle) * r
-    };
-  }
-
-  function stopDrawing() {
-    drawing = false;
-  }
-
-  function setTool(tool) {
-    currentTool = tool;
-    document.querySelectorAll('.paint-tool').forEach(t => t.classList.remove('active'));
-    document.getElementById(`tool-${tool}`).classList.add('active');
-  }
-
-  function clearCanvas() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    hint.style.display = 'flex';
-    hint.style.opacity = '1';
-  }
-
-  // Populate Palette Colors
-  const colors = [
-    '#000000', '#808080', '#800000', '#808000', '#008000', '#008080', '#000080', '#800080', '#808040', '#004040', '#0080ff', '#004080', '#400080', '#804000',
-    '#ffffff', '#c0c0c0', '#ff0000', '#ffff00', '#00ff00', '#00ffff', '#0000ff', '#ff00ff', '#ffff80', '#00ff80', '#80ffff', '#8080ff', '#ff8000', '#ff80ff'
-  ];
-  const swatchesGrid = document.getElementById('swatches-grid');
-  colors.forEach((color, idx) => {
-    const swatch = document.createElement('div');
-    swatch.className = `palette-color${idx === 0 ? ' selected' : ''}`;
-    swatch.style.backgroundColor = color;
-    swatch.onclick = function() {
-      document.querySelectorAll('.palette-color').forEach(s => s.classList.remove('selected'));
-      swatch.classList.add('selected');
-      currentColor = color;
-    };
-    swatchesGrid.appendChild(swatch);
-  });
-
-  // ─── BASKET SKILLS INTERACTION ───
-  const skillInfo = {
-    javascript: "JavaScript: Client-side logic, interactive DOM components, and lightweight dynamic web animations.",
-    python: "Python: Scientific computing, data mining pipelines, PyTorch training, and general ML prototyping.",
-    react: "React: Component-based modular frontends, state orchestration, and responsive interfaces.",
-    flutter: "Flutter: Native-compiled cross-platform mobile apps, custom animations, and clean state management.",
-    html5: "HTML5: Semantic web structure, clean document hierarchy, and accessible DOM elements.",
-    css: "CSS: Pixel-perfect system styling, responsive layouts, and smooth transition properties.",
-    sql: "SQL: Relational database design, query optimization, indexing, and transactional isolation.",
-    figma: "Figma: High-fidelity user interface design prototypes, vector asset layout, and system specs.",
-    canva: "Canva: Asset layouts, technical presentation media, and project visual collateral.",
-    huggingface: "HuggingFace: Local transformer models loading, NLP classification pipelines, and tokenizers.",
-    cpp: "C++: Object-oriented programming, data structures, and optimized algorithm execution.",
-    java: "Java: Concurrent object-oriented architectures, algorithmic problem solving, and standard APIs."
-  };
-
-  function toggleBasket() {
-    const container = document.getElementById('basket-container');
-    const isUnpacked = container.classList.toggle('unpacked');
-    
-    const descBoard = document.getElementById('wafer-desc');
-    if (isUnpacked) {
-      descBoard.textContent = "Basket unpacked! Hover over individual icons to inspect skill details.";
-      triggerSkillBarsAnimation();
-    } else {
-      descBoard.textContent = "Click the basket to unpack technical capabilities.";
-      // Reset progress bars back to zero block display
-      document.querySelectorAll('.xp-progress').forEach(bar => bar.innerHTML = '');
-    }
-  }
-
-  // Hover details for tech icons in the top basket
-  document.querySelectorAll('.tech-icon').forEach(icon => {
-    icon.addEventListener('mouseenter', (e) => {
-      e.stopPropagation(); // Avoid triggering container clicks
-      const skillKey = icon.getAttribute('data-skill');
-      if (skillInfo[skillKey]) {
-        document.getElementById('wafer-desc').textContent = skillInfo[skillKey];
-      }
-    });
-
-    icon.addEventListener('mouseleave', (e) => {
-      e.stopPropagation();
-      const container = document.getElementById('basket-container');
-      if (container.classList.contains('unpacked')) {
-        document.getElementById('wafer-desc').textContent = "Hover over icons to inspect skill details.";
-      }
-    });
-
-    icon.addEventListener('click', (e) => {
-      e.stopPropagation(); // Avoid collapsing/toggling basket on icon click
-      const skillKey = icon.getAttribute('data-skill');
-      if (skillKey) {
-        // Highlight corresponding skill group bar if relevant
-        let groupId = 'se';
-        if (['python', 'huggingface'].includes(skillKey)) groupId = 'ai';
-        else if (['flutter', 'react', 'sql'].includes(skillKey)) groupId = 'ft';
-        
-        highlightSkillGroup(groupId);
-      }
-    });
-  });
-
-  function highlightSkillGroup(groupId) {
-    // Highlight progress bars
-    document.querySelectorAll('.skills-group').forEach(g => {
-      g.style.border = '2px solid';
-      g.style.borderColor = 'var(--win-border-light) var(--win-border-dark) var(--win-border-dark) var(--win-border-light)';
-    });
-    
-    const activeGroup = document.getElementById(`group-${groupId}`);
-    if (activeGroup) {
-      activeGroup.style.border = '2.5px solid var(--pink)';
-      activeGroup.style.transform = 'scale(1.02)';
-      setTimeout(() => { activeGroup.style.transform = 'scale(1)'; }, 200);
-    }
-  }
-
-  // Trigger segmented progress bars filled states
-  function triggerSkillBarsAnimation() {
-    document.querySelectorAll('.xp-progress').forEach(bar => {
-      const val = parseInt(bar.getAttribute('data-value'));
-      const blockCount = Math.floor(val / 10);
-      bar.innerHTML = ''; // reset
-      for(let i = 0; i < 10; i++) {
-        const block = document.createElement('div');
-        block.className = 'xp-progress-block';
-        bar.appendChild(block);
-        if (i < blockCount) {
-          setTimeout(() => {
-            block.classList.add('filled');
-          }, i * 80);
-        }
-      }
-    });
-  }
-
-  // ─── WINDOWS EXPLORER (PROJECT DETAILS & MODALS) ───
-  const projectDatabase = {
-    navigui: {
-      title: "Navigui Platform",
-      role: "Lead Systems & Backend Developer",
-      date: "2025",
-      tags: ["Flutter", "Node.js", "Express", "PostgreSQL", "Firebase"],
-      desc: "Designed and implemented the core system architecture for a student gig economy application. Configured real-time matching query loops in Node.js, mapping student locations against business jobs with optimized indexing. Spearheaded schema normalization in PostgreSQL, minimizing query overhead by 35% during concurrency testing.",
-      lang: "PostgreSQL (Query Optimization)",
-      code: `-- Optimize spatial index matching for gig searches
-CREATE INDEX idx_jobs_location_status 
-ON jobs USING gist (coordinates) 
-WHERE status = 'OPEN';
-
--- Fast query fetching closest available jobs
-SELECT id, title, pay_rate, 
-       (coordinates <-> ST_SetSRID(ST_Point($1, $2), 4326)) AS distance
-FROM jobs
-WHERE status = 'OPEN'
-ORDER BY distance
-LIMIT 10;`
-    },
-    canteen: {
-      title: "IntelliCanteen demand forecaster",
-      role: "ML & Backend Engineer",
-      date: "2024 - 2025",
-      tags: ["Python", "PyTorch", "XGBoost", "React", "Flask", "Docker"],
-      desc: "Engineered an end-to-end demand-forecasting application predicting canteen customer volume. Constructed a temporal LSTM model alongside gradient-boosted trees, achieving 92% accurate predictions. Served models via a microservices-aligned Flask API, containerized with Docker, yielding a structured ROI savings report that demonstrated a 20% drop in food waste.",
-      lang: "Python / PyTorch (LSTM Definition)",
-      code: `import torch.nn as nn
-
-class CanteenForecaster(nn.Module):
-    def __init__(self, input_dim, hidden_dim, output_dim=1):
-        super(CanteenForecaster, self).__init__()
-        self.lstm = nn.LSTM(input_dim, hidden_dim, batch_first=True)
-        self.fc = nn.Linear(hidden_dim, output_dim)
-        
-    def forward(self, x):
-        # x shape: (batch_size, seq_len, input_dim)
-        out, (hn, cn) = self.lstm(x)
-        predictions = self.fc(out[:, -1, :]) # Take last sequence step
-        return predictions`
-    },
-    atidal: {
-      title: "Atidal Travel System",
-      role: "Full-Stack Web Engineer",
-      date: "2024",
-      tags: ["React", "Express.js", "MongoDB", "Nginx", "TailwindCSS"],
-      desc: "Developed a reservation and booking application for a prominent travel agency. Implemented state management using custom hooks, and reduced page load latencies by 40% using lazy loading and asset minimization techniques. Constructed transaction isolation models in MongoDB to prevent double-booking discrepancies during high-traffic intervals.",
-      lang: "JavaScript (State Management Isolation)",
-      code: `// Custom hook to lock and isolate reservation sessions
-import { useState, useEffect } from 'react';
-
-export function useReservationLock(sessionId) {
-  const [locked, setLocked] = useState(false);
-
-  useEffect(() => {
-    async function acquireLock() {
-      const res = await fetch(\`/api/reservations/lock/\${sessionId}\`, { method: 'POST' });
-      const data = await res.json();
-      setLocked(data.success);
-    }
-    acquireLock();
-  }, [sessionId]);
-
-  return locked;
-}`
-    },
-    phishing: {
-      title: "Phishing detector extension",
-      role: "ML & Browser Security Engineer",
-      date: "2024",
-      tags: ["Python", "Transformers (BERT)", "JavaScript", "SHAP", "Chrome Extension API"],
-      desc: "Built a Chrome extension enabling non-technical professionals to flag phishing attempts instantly. Fine-tuned a compact DistilBERT model to evaluate header authenticity and link payloads. Incorporated explainable AI metrics (SHAP value arrays) locally within the extension popups to clearly outline risk factors.",
-      lang: "Python (Hugging Face Inference Setup)",
-      code: `from transformers import pipeline
-
-class PhishingClassifier:
-    def __init__(self):
-        # Load local fine-tuned DistilBERT weights
-        self.classifier = pipeline("text-classification", 
-                                   model="./model/phishing-distilbert")
-                                   
-    def predict(self, email_body: str):
-        result = self.classifier(email_body)[0]
-        # returns {'label': 'PHISHING', 'score': 0.988}
-        return {
-            "threat_detected": result['label'] == 'PHISHING',
-            "confidence_score": result['score']
-        }`
-    },
-    qantra: {
-      title: "Qantra & Traffic density modeling",
-      role: "AI Research & Data Engineer",
-      date: "2025",
-      tags: ["Python", "GNNs", "PyTorch Geometric", "LangChain", "FAISS"],
-      desc: "Optimized retrieval mechanics for Qantra, a multilingual RAG system utilizing Dense Embeddings and FAISS chunk indexes. Additionally constructed a traffic flow estimation engine using Graph Convolutional Networks (GCN) to simulate vehicle congestion patterns inside municipal networks.",
-      lang: "Python (GCN Node Embedding)",
-      code: `import torch
-from torch_geometric.nn import GCNConv
-
-class TrafficGCN(torch.nn.Module):
-    def __init__(self, num_node_features, hidden_dim):
-        super(TrafficGCN, self).__init__()
-        self.conv1 = GCNConv(num_node_features, hidden_dim)
-        self.conv2 = GCNConv(hidden_dim, 1) # Output speed scalar
-        
-    def forward(self, data):
-        x, edge_index = data.x, data.edge_index
-        x = self.conv1(x, edge_index).relu()
-        x = self.conv2(x, edge_index)
-        return x`
-    },
-    timetable: {
-      title: "ENSIA timetabling search engine",
-      role: "Algorithm & Optimization Engineer",
-      date: "2024",
-      tags: ["Python", "Constraint Satisfaction", "Heuristic Optimization"],
-      desc: "Designed and implemented a constraint satisfaction scheduling engine for automated classroom timetabling at ENSIA. Modeled class allocations as variables with domains (times, rooms) and structured hard/soft operational rules. Engineered backtracking search using MRV (Minimum Remaining Values) heuristics to automate schedules for 500+ students.",
-      lang: "Python (MRV Heuristic Selection)",
-      code: `def select_unassigned_variable(assignment, csp):
-    # Minimum Remaining Values Heuristic
-    unassigned = [v for v in csp.variables if v not in assignment]
-    
-    # Sort variables by smallest domain size (remaining valid values)
-    return min(
-        unassigned,
-        key=lambda var: len(get_valid_domain_values(var, assignment, csp))
-    )
-
-def get_valid_domain_values(var, assignment, csp):
-    # Check constraints and return legal scheduling slots
-    return [val for val in csp.domains[var] if is_consistent(var, val, assignment, csp)]`
-    }
-  };
-
-  function openProject(projectId) {
-    const data = projectDatabase[projectId];
-    if (!data) return;
-    
-    // Populate Modal Details
-    document.getElementById('modal-title').textContent = `${projectId.toUpperCase()}_Details.exe`;
-    document.getElementById('modal-role').textContent = data.role;
-    document.getElementById('modal-date').textContent = data.date;
-    document.getElementById('modal-desc').textContent = data.desc;
-    document.getElementById('modal-lang').textContent = data.lang;
-    document.getElementById('modal-code').textContent = data.code.trim();
-    
-    const techContainer = document.getElementById('modal-tech');
-    techContainer.innerHTML = '';
-    data.tags.forEach(t => {
-      const tag = document.createElement('span');
-      tag.className = 'tag-pill';
-      tag.textContent = t;
-      techContainer.appendChild(tag);
-    });
-
-    // Show modal
-    document.getElementById('project-modal').style.display = 'block';
-    document.getElementById('modal-bd').style.display = 'block';
-  }
-
-  function closeProjectModal() {
-    document.getElementById('project-modal').style.display = 'none';
-    document.getElementById('modal-bd').style.display = 'none';
-  }
-
-  // Filter Explorer Items
-  function filterProjects(category) {
-    document.querySelectorAll('.sidebar-link').forEach(l => l.classList.remove('active'));
-    document.getElementById(`filter-${category}`).classList.add('active');
-
-    const main = document.getElementById('explorer-main');
-    const items = main.querySelectorAll('.file-item');
-
-    items.forEach(item => {
-      const cat = item.getAttribute('data-category');
-      if (category === 'all' || cat === category || (category === 'opt' && (cat === 'opt' || cat === 'se'))) {
-        item.style.display = 'flex';
-      } else {
-        item.style.display = 'none';
-      }
-    });
-  }
-
-  // ─── REGISTRY EDITOR (EXPERIENCE TIMELINE) ───
-  const registryDb = {
-    navigui: [
-      { name: "(Default)", type: "REG_SZ", data: "Navigui - Student Gig Economy Startup" },
-      { name: "Period", type: "REG_SZ", data: "2025 - Present" },
-      { name: "Role", type: "REG_SZ", data: "Lead Systems & Backend Developer" },
-      { name: "Frameworks", type: "REG_SZ", data: "Flutter, Express.js, PostgreSQL" },
-      { name: "Accomplishment_1", type: "REG_SZ", data: "Architected relational PostgreSQL database, normalizing schema tables to reduce query latency by 35%." },
-      { name: "Accomplishment_2", type: "REG_SZ", data: "Designed real-time matching query algorithms utilizing location caching." }
-    ],
-    canteen: [
-      { name: "(Default)", type: "REG_SZ", data: "IntelliCanteen - Demand Forecasting" },
-      { name: "Period", type: "REG_SZ", data: "2024 - 2025" },
-      { name: "Role", type: "REG_SZ", data: "Machine Learning & Systems Engineer" },
-      { name: "Frameworks", type: "REG_SZ", data: "Python, PyTorch, Flask, Docker, React" },
-      { name: "Accomplishment_1", type: "REG_SZ", data: "Engineered temporal LSTM forecaster models with 92% forecasting accuracy." },
-      { name: "Accomplishment_2", type: "REG_SZ", data: "Containerized deployment using Docker, serving predictions to canteen managers to yield a 20% waste reduction." }
-    ],
-    riseup: [
-      { name: "(Default)", type: "REG_SZ", data: "Rise Up Fellowship - Djezzy & Algeria Venture" },
-      { name: "Period", type: "REG_SZ", data: "2025 - Rise Up Cohort" },
-      { name: "Role", type: "REG_SZ", data: "Engineering Scaling Fellow" },
-      { name: "Focus_Area", type: "REG_SZ", data: "Technical roadmap architecture, microservices scaling, and resource constraints." },
-      { name: "Achievements", type: "REG_SZ", data: "Collaborated on production architecture audits with industry mentors from regional telecom leaders." }
-    ],
-    ensia: [
-      { name: "(Default)", type: "REG_SZ", data: "ENSIA - Ecole Nationale Superieure d'Intelligence Artificielle" },
-      { name: "Degree", type: "REG_SZ", data: "State Engineer in AI (Cycle Superieur)" },
-      { name: "Period", type: "REG_SZ", data: "2022 - Present (Graduating 2027)" },
-      { name: "Key_Courses", type: "REG_SZ", data: "Deep Learning, Algorithms & Data Structures, Distributed Systems, Operating Systems, Operations Research" },
-      { name: "Academic_Record", type: "REG_SZ", data: "BAC 2022 Mathematics (Mention Tres Bien). Highly ranked student in Algeria's premier AI university." }
-    ]
-  };
-
-  function selectRegistry(key) {
-    // Highlight node
-    document.querySelectorAll('.tree-node-title').forEach(n => n.classList.remove('selected'));
-    document.getElementById(`node-${key}`).classList.add('selected');
-    
-    // Update path
-    const isEdu = key === 'ensia';
-    const path = isEdu 
-      ? `My Computer\\HKEY_LOCAL_MACHINE\\Software\\Education\\ENSIA_AI_Engineering`
-      : `My Computer\\HKEY_LOCAL_MACHINE\\Software\\Experience\\${key.charAt(0).toUpperCase() + key.slice(1)}`;
-    document.getElementById('regedit-path').textContent = path;
-
-    // Load table rows
-    const rowsContainer = document.getElementById('registry-rows');
-    rowsContainer.innerHTML = '';
-    
-    const rows = registryDb[key];
-    if (!rows) return;
-
-    rows.forEach(item => {
-      const tr = document.createElement('tr');
-      tr.innerHTML = `
-        <td>
-          <span style="margin-right:6px;" class="reg-icon">ab</span>
-          <span>${item.name}</span>
-        </td>
-        <td style="color:#64748b;">${item.type}</td>
-        <td style="font-family:'JetBrains Mono',monospace; font-size:10.5px;">${item.data}</td>
-      `;
-      rowsContainer.appendChild(tr);
-    });
-  }
-
-  // Expand / collapse registry tree nodes
-  function toggleTreeNode(nodeId) {
-    const children = document.getElementById(`children-${nodeId}`);
-    const arrow = document.getElementById(`arrow-${nodeId}`);
-    if (children.classList.contains('visible')) {
-      children.classList.remove('visible');
-      arrow.classList.remove('expanded');
-    } else {
-      children.classList.add('visible');
-      arrow.classList.add('expanded');
-    }
-  }
-
-  // Load default registry entry
-  selectRegistry('navigui');
-
-  // ─── OUTLOOK EXPRESS MAIL COMPOSER ───
-  function sendMail() {
-    const from = document.getElementById('mail-from').value;
-    const subject = document.getElementById('mail-subject').value;
-    const body = document.getElementById('mail-body').value;
-
-    if (!from || !subject || !body) {
-      alert('Please fill out all fields before sending.');
-      return;
-    }
-
-    // Trigger Sending Animation
-    const sendingWin = document.getElementById('sending-win');
-    const statusText = document.getElementById('sending-status');
-    sendingWin.style.display = 'block';
-
-    const states = [
-      "Establishing SMTP Connection...",
-      "Authenticating Handshake...",
-      "Resolving MX Record DNS...",
-      "Routing Packets to Server...",
-      "Mail Transmitted Successfully!"
-    ];
-
-    let currentStep = 0;
-    const interval = setInterval(() => {
-      statusText.textContent = states[currentStep];
-      const bar = document.getElementById(`send-p${currentStep + 1}`);
-      if(bar) bar.classList.add('filled');
-
-      currentStep++;
-      if (currentStep >= states.length) {
-        clearInterval(interval);
-        setTimeout(() => {
-          sendingWin.style.display = 'none';
-          // Reset progress blocks
-          for(let i=1; i<=6; i++) {
-            document.getElementById(`send-p${i}`).classList.remove('filled');
+        document.addEventListener('mousedown', (e) => {
+          const target = e.target.closest('.clippy') || e.target.closest('.clippy-balloon');
+          if (target) {
+            clippyClickTime = Date.now();
+            clippyStartX = e.screenX;
+            clippyStartY = e.screenY;
           }
-          // Redirect
-          const mailtoUrl = `mailto:malak.yasmine.mezigheche@ensia.edu.dz?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("From: " + from + "\n\n" + body)}`;
-          window.open(mailtoUrl, '_blank');
-        }, 600);
+        }, true);
+
+        document.addEventListener('mouseup', (e) => {
+          const target = e.target.closest('.clippy') || e.target.closest('.clippy-balloon');
+          if (target) {
+            const duration = Date.now() - clippyClickTime;
+            const dist = Math.hypot(e.screenX - clippyStartX, e.screenY - clippyStartY);
+            // If mouse release was fast and hasn't moved much (it was a click, not a drag)
+            if (duration < 250 && dist < 10) {
+              toggleSearchWindow();
+            }
+          }
+        }, true);
+
+        // Typing Focus, Input & Blur listeners to trigger Clippy animations
+        const queryInput = document.getElementById('search-query');
+        if (queryInput) {
+          queryInput.addEventListener('focus', () => {
+            agent.stop();
+            agent.play('LookLeft');
+          });
+          queryInput.addEventListener('blur', () => {
+            agent.stop();
+          });
+          queryInput.addEventListener('input', () => {
+            if (Math.random() < 0.15) {
+              agent.play('Blink');
+            }
+          });
+        }
+
+        // Setup idle animation timer (blink, look around, surprise every 20 seconds)
+        setInterval(() => {
+          const idles = ['Blink', 'Idle1_1', 'Alert', 'Wave', 'Think', 'Surprise', 'CheckingSomething'];
+          const rand = idles[Math.floor(Math.random() * idles.length)];
+          agent.play(rand);
+        }, 20000);
+
+      } catch (error) {
+        console.warn("Desktop assistant failed to load from CDN asset repository:", error);
       }
-    }, 450);
-  }
-
-  function clearMail() {
-    document.getElementById('mail-from').value = '';
-    document.getElementById('mail-subject').value = '';
-    document.getElementById('mail-body').value = '';
-  }
-
-  // ─── SYSTEM WINDOW RESTORATION / MINIMIZATION ───
-  function restoreWindow(windowId) {
-    const win = document.getElementById(windowId);
-    if(win) {
-      win.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      // add highlight flicker
-      win.style.outline = '3px solid var(--win-blue-light)';
-      setTimeout(() => { win.style.outline = 'none'; }, 600);
-    }
-  }
-
-  function toggleStartMenu() {
-    alert("System start menu triggered: Direct shortcut links are at the bottom right. Navigation paths are in the top header menu.");
-  }
-</script>
+    });
+  </script>
 </body>
 </html>
