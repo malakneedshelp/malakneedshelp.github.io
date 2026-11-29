@@ -1,920 +1,2071 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mezigheche Malak Yasmine — AI & Software Systems Engineer</title>
-<meta name="description" content="AI Engineering Student at ENSIA. Specializing in machine learning pipelines, constraint satisfaction, and full-stack systems engineering.">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-<!-- Windows 7 Login Screen -->
-<div id="win7-login-screen">
-  <div class="win7-user-container">
-    <div class="win7-avatar-frame">
-      <div class="win7-avatar">MY</div>
-    </div>
-    <div class="win7-username">Mezigheche Malak Yasmine</div>
-    <div class="win7-input-row">
-      <input type="password" id="win7-password" class="win7-password-input" placeholder="Type password or click arrow..." autofocus onkeydown="if(event.key === 'Enter') loginWin7()">
-      <button class="win7-submit-btn" onclick="loginWin7()">➔</button>
-    </div>
-  </div>
-  <div class="win7-footer">
-    <div class="win7-logo-text">Windows 7</div>
-    <div class="win7-logo-sub">Professional</div>
-  </div>
-  <div class="win7-power-container" onclick="shutdownWin7()">
-    <span class="win7-power-icon">⏻</span>
-    <span class="win7-power-text">Shut down</span>
-  </div>
+<html class="dark scroll-smooth" lang="en"><head>
+<title>Malak Yasmine Mezigheche — AI Engineering Student | ENSIA</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
+
+/* Robust Full-Bleed Background with high opacity */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url('assets/background.png'), url('background.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0.85;
+  z-index: 0;
+  pointer-events: none;
+  filter: contrast(1.1) brightness(0.88);
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 50% 25%, rgba(12, 13, 29, 0.35) 0%, rgba(12, 13, 29, 0.78) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+#petal-ambient-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 2 !important;
+  pointer-events: none;
+  display: block !important;
+  opacity: 1 !important;
+}
+
+/* Interactive Plate Shards styling */
+.plate-shard-btn {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+.plate-shard-btn:hover, .plate-shard-btn.active {
+  filter: drop-shadow(0 0 18px rgba(242, 202, 80, 0.95)) brightness(1.2);
+  z-index: 30;
+}
+
+/* Sakura Bonsai Sanctuary Theme & Animations */
+@keyframes sakuraFloatGlow {
+  0%, 100% {
+    box-shadow: 0 0 35px rgba(255, 183, 197, 0.14), 0 0 60px rgba(242, 202, 80, 0.08), inset 0 0 25px rgba(255, 183, 197, 0.05);
+    border-color: rgba(255, 183, 197, 0.38);
+  }
+  50% {
+    box-shadow: 0 0 55px rgba(255, 183, 197, 0.28), 0 0 80px rgba(242, 202, 80, 0.14), inset 0 0 35px rgba(255, 183, 197, 0.1);
+    border-color: rgba(255, 183, 197, 0.68);
+  }
+}
+
+.sakura-sanctuary-card {
+  animation: sakuraFloatGlow 5s ease-in-out infinite;
+  background: radial-gradient(circle at 20% 25%, rgba(46, 24, 36, 0.88) 0%, rgba(22, 18, 36, 0.94) 60%, rgba(16, 15, 30, 0.96) 100%);
+}
+
+.sakura-shimmer-bar::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 183, 197, 0.9), rgba(242, 202, 80, 0.9), transparent);
+  transform: translateX(-100%);
+  animation: goldShimmer 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.sakura-input {
+  background: rgba(14, 12, 24, 0.78);
+  border: 1px solid rgba(255, 183, 197, 0.25);
+  transition: all 0.3s ease;
+}
+.sakura-input:focus {
+  border-color: #ffb7c5;
+  box-shadow: 0 0 18px rgba(255, 183, 197, 0.28), 0 0 6px rgba(242, 202, 80, 0.2);
+  outline: none;
+}
+
+/* Subtle, Chill Unboxed Sakura Bonsai Breeze */
+@keyframes bonsaiGentleBreeze {
+  0%, 100% {
+    transform: rotate(calc(-0.3deg + var(--rustle-deg, 0deg)));
+  }
+  50% {
+    transform: rotate(calc(0.4deg + var(--rustle-deg, 0deg)));
+  }
+}
+
+.bonsai-single-img {
+  transform-origin: 50% 88%;
+  animation: bonsaiGentleBreeze 7.5s ease-in-out infinite;
+  filter: drop-shadow(0 20px 28px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 22px rgba(255, 183, 197, 0.12));
+  transition: transform 0.35s ease-out;
+  will-change: transform;
+}
+
+@layer base { 
+  html, body { margin: 0; padding: 0; } 
+  body { overscroll-behavior: none; } 
+  main > :first-child { margin-top: 0 !important; } 
+  main > :last-child { margin-bottom: 0 !important; } 
+} 
+::-webkit-scrollbar { display: none; }
+
+/* Enhanced Kintsugi & Jasmine Animations */
+@keyframes goldShimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+@keyframes goldGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(242, 202, 80, 0.15), inset 0 0 10px rgba(242, 202, 80, 0.05);
+    border-color: rgba(242, 202, 80, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(242, 202, 80, 0.4), inset 0 0 18px rgba(242, 202, 80, 0.2);
+    border-color: rgba(242, 202, 80, 0.75);
+  }
+}
+
+@keyframes crtScan {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 100%; }
+}
+
+@keyframes terminalBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.gold-shimmer-bar::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 235, 150, 0.8), transparent);
+  transform: translateX(-100%);
+  animation: goldShimmer 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.gold-pulse-glow {
+  animation: goldGlowPulse 4s ease-in-out infinite;
+}
+
+.crt-lines {
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.32) 50%);
+  background-size: 100% 4px;
+}
+
+.terminal-caret {
+  animation: terminalBlink 1s infinite;
+}
+
+/* Nav Link Underline Expansion */
+.nav-link-hover {
+  position: relative;
+}
+.nav-link-hover::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  width: 0;
+  height: 1.5px;
+  background: #f2ca50;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1), left 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
+  box-shadow: 0 0 8px rgba(242,202,80,0);
+}
+.nav-link-hover:hover::after {
+  width: 100%;
+  left: 0;
+  box-shadow: 0 0 10px rgba(242,202,80,0.8);
+}
+
+/* Ripple effect container */
+.ripple-surface {
+  position: relative;
+  overflow: hidden;
+}
+.gold-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(242,202,80,0.4) 60%, transparent 100%);
+  transform: scale(0);
+  animation: rippleAnimation 0.6s linear;
+  pointer-events: none;
+}
+@keyframes rippleAnimation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* 3D tilt card transitions */
+.interactive-tilt-card {
+  transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  /* Canvas enabled */
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-container": "#d4af37", "on-secondary-container": "#9cc0b1", "surface-container-high": "#28283b", "secondary-fixed-dim": "#aacebf", "secondary-container": "#2e4f44", "on-tertiary-container": "#4e451a", "surface-dim": "#111223", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "secondary": "#aacebf", "on-background": "#e1e0f9", "on-secondary": "#15362c", "tertiary-container": "#c0b37d", "background": "#111223", "surface-container-lowest": "#0c0d1d", "surface-tint": "#e9c349", "tertiary-fixed-dim": "#d4c78f", "on-primary": "#3c2f00", "surface": "#111223", "primary-fixed-dim": "#e9c349", "surface-variant": "#323346", "error-container": "#93000a", "outline-variant": "#4d4635", "primary": "#f2ca50", "surface-container": "#1d1e30", "error": "#ffb4ab", "on-tertiary-fixed": "#211b00", "on-tertiary-fixed-variant": "#4f471b", "inverse-surface": "#e1e0f9", "tertiary-fixed": "#f1e3a9", "on-error-container": "#ffdad6", "on-secondary-fixed": "#002117", "on-primary-fixed-variant": "#574500", "on-surface": "#e1e0f9", "inverse-on-surface": "#2e2f41", "secondary-fixed": "#c6ebdb", "surface-bright": "#37384a", "surface-container-highest": "#323346", "on-tertiary": "#383006", "outline": "#99907c", "tertiary": "#dccf96", "on-secondary-fixed-variant": "#2c4d42", "inverse-primary": "#735c00", "on-surface-variant": "#d0c5af", "on-primary-container": "#554300", "surface-container-low": "#191a2b", "on-error": "#690005" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1.5rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-xl": "3rem", "space-md": "1rem", "space-lg": "1.75rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin": "3rem" }, "fontFamily": { "display-lg-mobile": [ "Playfair Display" ], "body-lg": [ "Inter" ], "headline-sm": [ "Playfair Display" ], "headline-lg-mobile": [ "Playfair Display" ], "body-md": [ "Inter" ], "label-sm": [ "JetBrains Mono" ], "headline-lg": [ "Playfair Display" ], "display-lg": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "body-sm": [ "Inter" ], "label-lg": [ "JetBrains Mono" ], "code-md": [ "JetBrains Mono" ] }, "fontSize": { "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "fontWeight": "500" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "500" } ], "display-lg": [ "56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "headline-md": [ "24px", { "lineHeight": "32px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-lg": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.06em", "fontWeight": "500" } ], "code-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ] } } } };</script></head><body class="font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary relative bg-[#0c0d1d] min-h-screen">
+<!-- 1. Full-Bleed Fixed Background Layer (z-0) -->
+<div id="site-background-wrap" class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+  <img id="site-background-img" src="assets/background.png" alt="Atmospheric Background" class="w-full h-full object-cover object-center" style="opacity: 0.82; filter: contrast(1.12) brightness(0.88);" />
+  <div id="site-background-overlay"></div>
 </div>
 
-<!-- DESKTOP CONTAINER -->
-<div class="desktop" id="desktop">
-  <div class="hero-sky"></div>
+<!-- 2. Ambient Jasmine Petals Floating Canvas (z-1: on top of background, behind page text/cards at z-10) -->
+<canvas aria-hidden="true" class="pointer-events-none fixed inset-0 z-[1] w-full h-full" id="petal-ambient-canvas"></canvas>
 
-  <!-- Desktop Shortcut Icons -->
-  <div class="desktop-icon-grid">
-    <button class="desktop-icon" onclick="openFolder('about')">
-      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
-      <div class="desktop-icon-text">About Me.fld</div>
-    </button>
-    <button class="desktop-icon" onclick="openFolder('skills')">
-      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
-      <div class="desktop-icon-text">Capabilities.fld</div>
-    </button>
-    <button class="desktop-icon" onclick="openFolder('projects')">
-      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
-      <div class="desktop-icon-text">Projects.fld</div>
-    </button>
-    <button class="desktop-icon" onclick="openFolder('experience')">
-      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
-      <div class="desktop-icon-text">Experience.fld</div>
-    </button>
-    <button class="desktop-icon" onclick="openFolder('contact')">
-      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
-      <div class="desktop-icon-text">Outlook.fld</div>
-    </button>
-    <button class="desktop-icon" onclick="openResources()">
-      <div class="desktop-icon-img"><img src="components/folder_icon.png" class="desktop-folder-img" alt="Folder"></div>
-      <div class="desktop-icon-text">Shared Docs.fld</div>
-    </button>
-    <button class="desktop-icon" onclick="openPaint()">
-      <div class="desktop-icon-img">🎨</div>
-      <div class="desktop-icon-text">MS Paint.exe</div>
-    </button>
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-primary-container/20 transition-all duration-300"><div class="h-20 w-full px-gutter lg:px-margin flex items-center justify-between"><div class="flex items-center gap-space-md group cursor-pointer"><img alt="Malak Yasmine Logo" class="h-8 w-auto object-contain transition-transform duration-500 group-hover:rotate-12 group-hover:scale-105" src="assets/kintsugi_jasmine_logo.png"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-wide group-hover:text-primary transition-colors">Malak Yasmine</span><span class="font-label-sm text-label-sm text-outline tracking-wider hidden sm:block" data-i18n="header_sub">AI Engineering Student · ENSIA</span></div></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary border-b border-primary font-label-lg">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="technical-foundation" href="#technical-foundation" data-i18n="nav_tech">Skills</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="ai-ml-lab" href="#lab-projects" data-i18n="nav_lab">AI Projects</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="software-crafts" href="#software-systems" data-i18n="nav_sys">Experience &amp; Apps</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="ascii-terminal" href="#recruiter-chamber" data-i18n="nav_recruiter">Ask About Me</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="contact" href="#contact-portal" data-i18n="nav_contact">Contact</a>
+</nav><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm"><a aria-label="GitHub Profile" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-high transition-all hover:scale-105" href="https://github.com/malakneedshelp" target="_blank"><span class="material-symbols-outlined text-[18px]">code</span></a><a aria-label="Contact" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-high transition-all hover:scale-105" href="#contact-portal"><span class="material-symbols-outlined text-[18px]">mail</span></a></div><!-- Multi-Language Switcher (EN / FR / AR) -->
+<div class="inline-flex items-center p-0.5 rounded-lg bg-surface-container border border-primary/30 text-label-sm font-label-sm shadow-sm" id="lang-switch-group">
+  <button onclick="setLanguage('en')" id="btn-lang-en" class="px-2 py-0.5 rounded text-[11px] font-semibold bg-primary text-on-primary transition-all">EN</button>
+  <button onclick="setLanguage('fr')" id="btn-lang-fr" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-all">FR</button>
+  <button onclick="setLanguage('ar')" id="btn-lang-ar" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-all">عربي</button>
+</div>
+
+<a class="px-space-md py-space-xs rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_0_12px_rgba(212,175,55,0.15)] hover:shadow-[0_0_20px_rgba(242,202,80,0.35)] transform hover:-translate-y-0.5 active:translate-y-0" data-path="resume" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" download>CV (PDF)</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_0_10px_rgba(242,202,80,0.4)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-transparent min-h-screen relative z-10 overflow-hidden"><div class="flex flex-col w-full relative overflow-hidden selection:bg-primary selection:text-on-primary">
+
+<!-- Subtle Atmospheric Gradient Sprinkles -->
+<div class="pointer-events-none absolute -top-40 left-1/4 w-[700px] h-[700px] rounded-full bg-primary/5 blur-[140px]"></div>
+<div class="pointer-events-none absolute top-[900px] right-[-100px] w-[600px] h-[600px] rounded-full bg-secondary-container/20 blur-[130px]"></div>
+<div class="pointer-events-none absolute top-[2200px] left-[-150px] w-[500px] h-[500px] rounded-full bg-primary-container/10 blur-[120px]"></div>
+<!-- ========================================================================= -->
+<!-- 1. HERO SECTION -->
+<!-- ========================================================================= -->
+<section class="relative w-full px-gutter lg:px-margin pt-space-xl pb-space-xl">
+<div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+<!-- Profile Badge -->
+<div class="inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container border border-primary/30 shadow-[0_0_20px_rgba(242,202,80,0.12)] mb-space-lg backdrop-blur-md hover:border-primary/60 transition-all hover:scale-105 duration-300 cursor-default gold-pulse-glow">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold" data-i18n="hero_badge">Malak Yasmine Mezigheche · AI Engineering Student · ENSIA</span>
+</div>
+<!-- Main Master Headline -->
+<h1 class="font-display-lg text-display-lg text-on-surface max-w-5xl tracking-tight leading-none mb-space-md" data-i18n="hero_title">Human-Centered AI, <br class="hidden sm:inline"/><span class="bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic inline-block transition-transform duration-700 hover:scale-[1.01]">Built for Real Problems.</span></h1>
+<!-- Sub-headline prose -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mb-space-xl text-center leading-relaxed" data-i18n="hero_prose">Fourth-year AI engineering student at <span class="text-primary font-medium">ENSIA</span> interested in human-centered AI, interdisciplinary research, and socially impactful technology. I turn real problems into working solutions, from smart prediction tools to mobile and web apps. Currently seeking an internship.</p>
+<!-- Action Cluster -->
+<div class="flex flex-wrap items-center justify-center gap-space-md mb-space-xl z-20">
+<a class="magnetic-btn px-space-lg py-space-sm rounded-lg bg-surface-container-high border border-primary text-primary font-label-lg text-label-lg tracking-wider hover:bg-primary hover:text-on-primary transition-all duration-300 shadow-[0_0_24px_rgba(242,202,80,0.2)] hover:shadow-[0_0_36px_rgba(242,202,80,0.45)] flex items-center gap-space-xs group transform hover:-translate-y-0.5" href="#lab-projects">
+<span class="material-symbols-outlined text-[18px] group-hover:rotate-45 transition-transform duration-300">auto_fix_high</span>
+          <span data-i18n="hero_btn_explore">View Projects</span>
+        </a>
+<a class="magnetic-btn px-space-lg py-space-sm rounded-lg bg-surface-container border border-secondary/30 text-secondary hover:text-on-surface hover:border-secondary transition-all duration-300 font-label-lg text-label-lg tracking-wider flex items-center gap-space-xs group transform hover:-translate-y-0.5 hover:shadow-[0_0_24px_rgba(170,206,191,0.2)]" href="#recruiter-chamber">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">forum</span>
+          <span data-i18n="hero_btn_qa">Ask About Me</span>
+        </a>
+<a class="magnetic-btn px-space-md py-space-sm text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg tracking-wider flex items-center gap-space-xs group" href="#technical-foundation">
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">token</span>
+          <span data-i18n="hero_btn_plate">Skills &amp; Education</span>
+        </a>
+</div>
+<!-- Summary Highlights -->
+<div class="w-full grid grid-cols-1 md:grid-cols-3 gap-space-md max-w-4xl text-left">
+<div class="interactive-tilt-card p-space-md rounded-xl bg-surface-container border border-outline-variant/30 relative overflow-hidden hover:border-primary/60 transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(242,202,80,0.12)]">
+<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-primary to-transparent gold-shimmer-bar"></div>
+<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1 group-hover:text-primary transition-colors" data-i18n="card1_label">EDUCATION</span>
+<div class="flex items-baseline gap-space-xs mb-1">
+<span class="font-display-lg text-headline-lg text-primary font-bold transition-transform duration-300 group-hover:scale-105 inline-block">ENSIA</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed" data-i18n="card1_sub">Bac+5 · 2022–present</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n="card1_desc">Engineering Cycle in Artificial Intelligence, Algeria. Baccalauréat in Mathematics (Very Good distinction).</p>
+</div>
+<div class="interactive-tilt-card p-space-md rounded-xl bg-surface-container border border-outline-variant/30 relative overflow-hidden hover:border-secondary/60 transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(170,206,191,0.12)]">
+<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-secondary to-transparent gold-shimmer-bar"></div>
+<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1 group-hover:text-secondary transition-colors" data-i18n="card2_label">INTERNSHIP</span>
+<div class="flex items-baseline gap-space-xs mb-1">
+<span class="font-display-lg text-headline-lg text-secondary font-bold transition-transform duration-300 group-hover:scale-105 inline-block">CAAR</span>
+<span class="font-label-sm text-label-sm text-tertiary" data-i18n="card2_sub">Sept – Oct 2026</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n="card2_desc">Built an IT support web platform with an AI assistant for staff and technicians in 23 working days.</p>
+</div>
+<div class="interactive-tilt-card p-space-md rounded-xl bg-surface-container border border-outline-variant/30 relative overflow-hidden hover:border-primary-container/60 transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(212,175,55,0.15)]">
+<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container to-transparent gold-shimmer-bar"></div>
+<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1 group-hover:text-primary transition-colors" data-i18n="card3_label">LEADERSHIP</span>
+<div class="flex items-baseline gap-space-xs mb-1">
+<span class="font-display-lg text-headline-lg text-on-surface font-bold transition-transform duration-300 group-hover:scale-105 inline-block">Navigui</span>
+<span class="font-label-sm text-label-sm text-primary" data-i18n="card3_sub">Co-founder &amp; CEO</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n="card3_desc">Leading the design and development of a mobile app connecting users through profiles and smart matching.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 2. INTERACTIVE ANIMATED ASCII ART CHAMBER (Terminal & Shimmering Canvas) -->
+<!-- ========================================================================= -->
+
+<!-- ========================================================================= -->
+<!-- 3. AI & MACHINE LEARNING RESEARCH LABORATORY (The 'Golden Seam' Projects) -->
+<!-- ========================================================================= -->
+
+<!-- ========================================================================= -->
+<!-- SKILLS, TOOLS & EDUCATION: Interactive Kintsugi Plate -->
+<!-- ========================================================================= -->
+<section class="w-full px-gutter lg:px-margin py-space-xl relative z-10" id="technical-foundation">
+<div class="max-w-7xl mx-auto">
+  <!-- Section Title -->
+  <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+    <div>
+      <div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
+        <span class="material-symbols-outlined text-[16px] animate-pulse">token</span>
+        <span data-i18n="skills_tag">Skills &amp; Background</span>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="skills_title">Skills, Tools &amp; Education</h2>
+    </div>
+    <div class="font-label-sm text-label-sm text-secondary flex items-center gap-space-xs mt-2 md:mt-0">
+      <span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+      <span data-i18n="skills_hint">Hover or click a piece of the plate</span>
+    </div>
   </div>
 
-
-
-  <!-- Floating Apps Container -->
-  <div style="position:relative; z-index:10; width:100%; height:100%; display:flex; align-items:center; justify-content:center; pointer-events:none;">
+  <!-- Interactive Dual-Panel Container -->
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
     
-    <!-- MS Paint Window Wrapper -->
-    <div id="paint-win-wrapper" style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index:110; pointer-events:none; display:flex; align-items:center; justify-content:center;">
-      <!-- MS Paint Window -->
-      <div class="xp-window paint-window" id="paint-win" style="pointer-events: auto;">
-      <div class="xp-titlebar">
-        <div class="xp-titlebar-text">
-          <span>🎨</span>
-          <span>untitled — MS Paint</span>
-        </div>
-        <div class="xp-controls">
-          <div class="xp-btn" onclick="closePaint()">_</div>
-          <div class="xp-btn" onclick="openPaint()">□</div>
-          <div class="xp-btn close-btn" onclick="closePaint()">✕</div>
-        </div>
-      </div>
-      <div class="xp-menubar">
-        <span class="xp-menu-item" onclick="clearCanvas()">File</span>
-        <span class="xp-menu-item">Edit</span>
-        <span class="xp-menu-item">View</span>
-        <span class="xp-menu-item">Image</span>
-        <span class="xp-menu-item">Colors</span>
-        <span class="xp-menu-item" onclick="if(window.desktopAgent) { window.desktopAgent.speak('To personalize this layout, just left-click and drag on the blank canvas space!'); window.desktopAgent.play('Explain'); }">Help</span>
-      </div>
-      <div class="paint-body">
-        <div class="paint-toolbar">
-          <div class="paint-tool active" id="tool-pencil" title="Pencil (Draw)" onclick="setTool('pencil')">✏️</div>
-          <div class="paint-tool" id="tool-brush" title="Brush" onclick="setTool('brush')">🖌️</div>
-          <div class="paint-tool" id="tool-spray" title="Spray Can" onclick="setTool('spray')">💨</div>
-          <div class="paint-tool" id="tool-eraser" title="Eraser" onclick="setTool('eraser')">🧽</div>
-          <div class="paint-tool" title="Clear Canvas" onclick="clearCanvas()">🗑️</div>
-        </div>
-        <div class="paint-canvas-container">
-          <div class="paint-canvas-wrapper">
-            <div class="paint-canvas-placeholder" id="canvas-hint">
-              <h1 class="paint-name">Mezigheche Malak Yasmine</h1>
-              <p class="paint-tagline">AI Engineering Student @ ENSIA | Designing Intelligent Systems &amp; Software Architecture</p>
-              <span style="font-size:9px; color:#94a3b8; margin-top:20px; font-family:'JetBrains Mono',monospace;">[Click &amp; Drag here to draw on canvas]</span>
-            </div>
-            <canvas id="paint-canvas"></canvas>
+    <!-- Left Column: The Interactive Separating Plate -->
+    <div class="lg:col-span-6 flex flex-col items-center">
+      <div class="relative w-full max-w-[480px] aspect-square flex items-center justify-center p-4">
+        
+        <!-- Ambient Golden Aura behind Plate -->
+        <div class="absolute inset-0 rounded-full bg-primary/10 blur-3xl pointer-events-none animate-pulse" style="animation-duration: 4s;"></div>
+        
+        <!-- Plate Stage with Shards -->
+        <div class="relative w-[340px] sm:w-[400px] h-[340px] sm:h-[400px] rounded-full border border-primary/20 bg-surface-container-lowest/60 backdrop-blur-md shadow-[0_0_50px_rgba(242,202,80,0.15)] flex items-center justify-center overflow-visible group" id="plate-interactive-stage">
+          
+          <!-- Central Assembled Plate Image Base -->
+          <img src="assets/plate.jpg" alt="Kintsugi Ceramic Plate" class="absolute w-[86%] h-[86%] object-contain rounded-full opacity-90 transition-all duration-500 group-hover:scale-95 group-hover:opacity-40 pointer-events-none select-none shadow-inner" id="plate-base-img"/>
+          
+          <!-- Piece 1: Top (AI & Machine Learning) -->
+          <div class="plate-shard-btn absolute top-[3%] left-[28%] w-[44%] h-[32%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-t-full p-2 transition-all duration-300 hover:-translate-y-4 hover:scale-105 active:scale-95 group/shard"
+               onmouseenter="selectPlatePiece(1)" onclick="selectPlatePiece(1)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-primary text-primary font-label-sm text-[11px] shadow-[0_0_12px_rgba(242,202,80,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-primary group-hover/shard:text-on-primary transition-all">
+              AI &amp; ML
+            </span>
+          </div>
+
+          <!-- Piece 2: Top-Left (Optimisation & Data) -->
+          <div class="plate-shard-btn absolute top-[24%] left-[4%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-l-full p-2 transition-all duration-300 hover:-translate-x-4 hover:-translate-y-2 hover:scale-105 active:scale-95 group/shard"
+               onmouseenter="selectPlatePiece(2)" onclick="selectPlatePiece(2)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-secondary text-secondary font-label-sm text-[11px] shadow-[0_0_12px_rgba(170,206,191,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-secondary group-hover/shard:text-on-secondary transition-all">
+              Optimisation &amp; Data
+            </span>
+          </div>
+
+          <!-- Piece 3: Top-Right (Web & Databases) -->
+          <div class="plate-shard-btn absolute top-[24%] right-[4%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-r-full p-2 transition-all duration-300 hover:translate-x-4 hover:-translate-y-2 hover:scale-105 active:scale-95 group/shard"
+               onmouseenter="selectPlatePiece(3)" onclick="selectPlatePiece(3)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-tertiary text-tertiary font-label-sm text-[11px] shadow-[0_0_12px_rgba(220,207,150,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-tertiary group-hover/shard:text-on-tertiary transition-all">
+              Web &amp; Databases
+            </span>
+          </div>
+
+          <!-- Piece 4: Bottom-Left (Mobile Apps) -->
+          <div class="plate-shard-btn absolute bottom-[18%] left-[8%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-bl-full p-2 transition-all duration-300 hover:-translate-x-4 hover:translate-y-3 hover:scale-105 active:scale-95 group/shard"
+               onmouseenter="selectPlatePiece(4)" onclick="selectPlatePiece(4)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-primary text-primary font-label-sm text-[11px] shadow-[0_0_12px_rgba(242,202,80,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-primary group-hover/shard:text-on-primary transition-all">
+              Mobile Apps
+            </span>
+          </div>
+
+          <!-- Piece 5: Bottom-Right (People & Leadership) -->
+          <div class="plate-shard-btn absolute bottom-[18%] right-[8%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-br-full p-2 transition-all duration-300 hover:translate-x-4 hover:translate-y-3 hover:scale-105 active:scale-95 group/shard"
+               onmouseenter="selectPlatePiece(5)" onclick="selectPlatePiece(5)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-secondary text-secondary font-label-sm text-[11px] shadow-[0_0_12px_rgba(170,206,191,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-secondary group-hover/shard:text-on-secondary transition-all">
+              People &amp; Leadership
+            </span>
+          </div>
+
+          <!-- Piece 6: Bottom Center (Education & Languages) -->
+          <div class="plate-shard-btn absolute bottom-[3%] left-[28%] w-[44%] h-[28%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-b-full p-2 transition-all duration-300 hover:translate-y-4 hover:scale-105 active:scale-95 group/shard"
+               onmouseenter="selectPlatePiece(6)" onclick="selectPlatePiece(6)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-outline text-on-surface font-label-sm text-[11px] shadow-[0_0_12px_rgba(255,255,255,0.2)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-surface-bright group-hover/shard:text-primary transition-all">
+              Education &amp; Languages
+            </span>
+          </div>
+
+          <!-- Central Core Button -->
+          <div class="absolute w-16 h-16 rounded-full bg-surface-container-high/90 border-2 border-primary/60 flex items-center justify-center shadow-[0_0_20px_rgba(242,202,80,0.4)] z-10 pointer-events-none group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-primary text-[24px]">architecture</span>
           </div>
         </div>
       </div>
       
-      <!-- Palette -->
-      <div class="paint-palette">
-        <div style="font-size:10px; font-family:Tahoma,sans-serif; width:36px; text-align:center;">Colors</div>
-        <div class="palette-swatches" id="swatches-grid">
-          <!-- Populated by JS -->
-        </div>
-      </div>
-
-      <div class="paint-statusbar">
-        <span>Draw on the canvas to personalize this space</span>
-        <span>Canvas: 100%</span>
-        <span id="canvas-coords">0, 0 px</span>
-      </div>
-
-      <!-- Floating dialog window -->
-      <div class="xp-window dialog-window" id="dialog-win">
-        <div class="xp-titlebar">
-          <div class="xp-titlebar-text">
-            <span>ℹ️</span>
-            <span>Welcome.exe</span>
-          </div>
-          <div class="xp-controls">
-            <div class="xp-btn close-btn" onclick="document.getElementById('dialog-win').style.display='none'">✕</div>
-          </div>
-        </div>
-        <div class="dialog-body">
-          <p><strong>Mezigheche Malak Yasmine</strong></p>
-          <p>AI Engineering Student at ENSIA. Specialized in machine learning models, optimization search heuristics, and full-stack systems engineering.</p>
-        </div>
-        <div class="dialog-footer">
-          <button class="dialog-btn" onclick="openFolder('about')">Explore</button>
-        </div>
+      <!-- Interactive Selector Pills Under Plate -->
+      <div class="flex flex-wrap items-center justify-center gap-1.5 mt-space-md max-w-md">
+        <button onclick="selectPlatePiece(1)" id="btn-shard-1" class="px-3 py-1 rounded-full bg-surface-container border border-primary/40 text-primary text-[12px] font-label-sm hover:bg-primary hover:text-on-primary transition-all">1. AI &amp; ML</button>
+        <button onclick="selectPlatePiece(2)" id="btn-shard-2" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-all">2. Optimisation</button>
+        <button onclick="selectPlatePiece(3)" id="btn-shard-3" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-tertiary hover:text-tertiary transition-all">3. Web &amp; DBs</button>
+        <button onclick="selectPlatePiece(4)" id="btn-shard-4" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-all">4. Mobile</button>
+        <button onclick="selectPlatePiece(5)" id="btn-shard-5" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-all">5. Leadership</button>
+        <button onclick="selectPlatePiece(6)" id="btn-shard-6" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-outline hover:text-on-surface transition-all">6. Education</button>
       </div>
     </div>
-  </div> <!-- closes paint-win-wrapper -->
 
-  <!-- Shared Documents Window Wrapper -->
-  <div id="resources-win-wrapper" style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index:115; pointer-events:none; display:none; align-items:center; justify-content:center;">
-    <!-- Shared Documents Window -->
-    <div class="xp-window resources-window" id="resources-win" style="pointer-events: auto; width:min(600px, 95vw); box-shadow: 2px 2px 12px rgba(0,0,0,0.3);">
-      <div class="xp-titlebar">
-        <div class="xp-titlebar-text">
-          <span>💾</span>
-          <span>Shared_Documents — Network Neighborhood</span>
-        </div>
-        <div class="xp-controls">
-          <div class="xp-btn close-btn" onclick="closeResources()">✕</div>
-        </div>
-      </div>
-      <div class="xp-menubar">
-        <span class="xp-menu-item">File</span>
-        <span class="xp-menu-item">Edit</span>
-        <span class="xp-menu-item">View</span>
-        <span class="xp-menu-item">Help</span>
-      </div>
-      <div style="display: grid; grid-template-columns: 180px 1fr; background: #fff; min-height: 150px;">
-        <div style="background: #7ca8d9; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border-right: 1px solid var(--win-border-dark);">
-          <div style="width: 70px; height: 70px; border-radius: 50%; background: #fff; border: 2px solid var(--win-border-dark); display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: inset 1px 1px 3px rgba(0,0,0,0.15)">
-            💾
+    <!-- Right Column: Dynamic Skills Display Card -->
+    <div class="lg:col-span-6">
+      <div class="rounded-2xl bg-surface-container/90 border border-primary/40 p-space-lg shadow-[0_12px_40px_rgba(0,0,0,0.6),0_0_25px_rgba(242,202,80,0.12)] relative overflow-hidden backdrop-blur-md transition-all duration-500 hover:border-primary/80" id="skill-display-card">
+        <!-- Top Shimmer Line -->
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent gold-shimmer-bar"></div>
+        
+        <div class="flex items-center justify-between mb-space-sm">
+          <div class="inline-flex items-center gap-space-xs px-2.5 py-0.5 rounded-full bg-surface-container-high border border-primary/30 text-primary font-label-sm text-label-sm" id="skill-badge">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+            <span id="skill-shard-id">1 OF 6 · AI &amp; MACHINE LEARNING</span>
           </div>
-          <div style="color:#1e3a8a; font-size:11px; font-weight:700; text-align:center; font-family:Tahoma,sans-serif;">Technical Assets</div>
+          <span class="font-code-md text-code-md text-secondary-fixed" id="skill-level">ENSIA Focus</span>
         </div>
-        <div style="padding: 8px; background: #fff;" class="xp-window-inset">
-          <a class="file-item" href="Mezigheche_Malak_Yasmine_CV.pdf" download style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;">
-            <span>📄</span>
-            <span class="file-name" style="font-weight:600; text-decoration: underline;">Mezigheche_Malak_Yasmine_CV.pdf</span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">[Download PDF]</span>
+
+        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs transition-colors" id="skill-title">
+          AI &amp; Machine Learning
+        </h3>
+
+        <p class="font-body-md text-body-md text-on-surface-variant mb-space-md leading-relaxed" id="skill-desc">
+          Building practical prediction and classification tools that solve real problems cleanly and reliably.
+        </p>
+
+        <!-- Tools / Skills Pills -->
+        <div class="mb-space-md">
+          <span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-space-xs">
+            Skills &amp; Tools
+          </span>
+          <div class="flex flex-wrap gap-2" id="skill-tags">
+            <span class="px-2.5 py-1 rounded bg-surface-container-high text-primary border border-primary/20 text-label-sm font-label-sm font-mono">Python</span>
+            <span class="px-2.5 py-1 rounded bg-surface-container-high text-secondary border border-secondary/20 text-label-sm font-label-sm font-mono">Machine Learning</span>
+            <span class="px-2.5 py-1 rounded bg-surface-container-high text-tertiary border border-tertiary/20 text-label-sm font-label-sm font-mono">Deep Learning (PyTorch)</span>
+          </div>
+        </div>
+
+        <!-- Where Used -->
+        <div class="p-space-sm rounded-xl bg-surface-container-lowest/80 border border-outline-variant/20 mb-space-md">
+          <div class="flex items-center gap-1.5 text-primary font-label-sm text-label-sm uppercase tracking-wide mb-1">
+            <span class="material-symbols-outlined text-[16px]">verified</span>
+            <span id="skill-proof-title">Where I Applied This:</span>
+          </div>
+          <p class="font-code-md text-[13px] text-on-surface-variant leading-relaxed" id="skill-proof-desc">
+            Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day demand forecasts.
+          </p>
+        </div>
+
+        <!-- Bottom Actions -->
+        <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
+          <span class="font-label-sm text-label-sm text-outline">ENSIA · 4th Year (Bac+5)</span>
+          <a href="#lab-projects" class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-transform hover:translate-x-1" id="skill-link">
+            See Projects <span class="material-symbols-outlined text-[14px]">arrow_downward</span>
           </a>
-          <div class="file-item" style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;" onclick="if(window.desktopAgent) { window.desktopAgent.speak('Loading system file... Navigui Technical Schema is embedded in project view.'); window.desktopAgent.play('CheckingSomething'); } else { alert('Loading system file... Navigui Technical Schema is embedded in project view.'); }">
-            <span>📊</span>
-            <span class="file-name">Navigui_DB_Schema.sql</span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">5.4 KB</span>
-          </div>
-          <div class="file-item" style="flex-direction: row; gap: 12px; align-items: center; border-bottom: 1px solid #f1f5f9; padding: 6px;" onclick="if(window.desktopAgent) { window.desktopAgent.speak('Loading model architecture... IntelliCanteen forecast weights are in python workspace.'); window.desktopAgent.play('CheckingSomething'); } else { alert('Loading model architecture... IntelliCanteen forecast weights are in python workspace.'); }">
-            <span>🐍</span>
-            <span class="file-name">IntelliCanteen_Forecast_LSTM.py</span>
-            <span style="font-family:'JetBrains Mono',monospace; font-size:9px; color:var(--text-muted); margin-left:auto;">12.2 KB</span>
-          </div>
         </div>
       </div>
     </div>
-  </div> <!-- closes resources-win-wrapper -->
-
   </div>
-</div> <!-- closes #desktop -->
-
-<!-- Scrollable Folder Binder Section -->
-<section id="folder-binder-section" style="padding: 60px 1.5rem 100px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--pink-pale); min-height: 80vh; position: relative;">
-  <!-- Compressed Stack of Folders (Image 2) -->
-  <div class="compressed-binder-pile" id="compressed-binder-pile" onclick="openFolder('about')">
-    <div class="compressed-tab pink" style="top: 0px; left: 0px; transform: rotate(-3deg);">About</div>
-    <div class="compressed-tab blue" style="top: 15px; left: 10px; transform: rotate(2deg);">Skills</div>
-    <div class="compressed-tab purple" style="top: 30px; left: 5px; transform: rotate(-1deg);">Projects</div>
-    <div class="compressed-tab lavender" style="top: 45px; left: 15px; transform: rotate(3deg);">Experience</div>
-    <div class="compressed-tab mint" style="top: 60px; left: 8px; transform: rotate(-2deg);">Contact</div>
-  </div>
-
-  <!-- Stacked Folder Binder Component (Image 3) -->
-  <div class="folder-binder" id="folder-binder" style="pointer-events: auto;">
-      <div class="folder-header-row">
-        <div class="folder-tab-top" id="folder-tab-top">About Me</div>
-        <div class="folder-window-controls">
-          <span class="xp-btn" onclick="toggleSearchWindow()" style="font-size:10px; width:18px; height:16px; margin-right:2px;" title="Ask Clippy">🔍</span>
-          <span class="xp-btn" onclick="minimizeFolderBinder()" style="font-size:10px; width:18px; height:16px; margin-right:2px;" title="Minimize">_</span>
-          <span class="xp-btn close-btn" onclick="closeFolderBinder()" style="font-size:10px; width:18px; height:16px;" title="Close">✕</span>
-        </div>
-      </div>
-      <div class="folder-body" id="folder-body-content">
-        <div class="folder-body-scroll">
-          
-          <!-- ABOUT SHEET -->
-          <div class="folder-sheet active" id="sheet-about">
-            <div class="folder-sheet-content">
-              <div class="container" style="padding: 10px 0;">
-                <div class="about-grid reveal visible">
-                  <div>
-                    <div class="xp-window about-window">
-                      <div class="xp-titlebar">
-                        <div class="xp-titlebar-text">
-                          <span>👤</span>
-                          <span>System_Profile.exe</span>
-                        </div>
-                        <div class="xp-controls">
-                          <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
-                        </div>
-                      </div>
-                      <div class="about-window-body">
-                        <div class="about-avatar-container">
-                          <div class="about-avatar-frame">MY</div>
-                          <div class="about-name-tag">M. Malak Yasmine</div>
-                          <div class="about-role-tag">AI Engineering @ ENSIA</div>
-                        </div>
-                        <div class="about-links">
-                          <span class="tag-pill">ENSIA 2027</span>
-                          <span class="tag-pill">Algiers, DZ</span>
-                          <span class="tag-pill">Git / PyTorch</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="about-text">
-                    <p>I am a graduate engineering student at the <strong>École Nationale Supérieure d'Intelligence Artificielle (ENSIA)</strong>, Algeria's premier AI institution. My core focus lies in the intersection of advanced machine learning systems, algorithmic optimization, and reliable backend engineering.</p>
-                    <p>I design and build software that is both technically rigorous and highly performant. Whether implementing constraint satisfaction search heuristics for complex timetabling engines, constructing BERT-based explainable security tools, or optimizing chunk-indexing algorithms for RAG systems, I focus on clean architecture and computational efficiency.</p>
-                    <p>I aim to contribute to high-impact software systems, AI platforms, and research initiatives that demand strong analytical and technical engineering skills.</p>
-                    
-                    <div class="tech-badge-container">
-                      <div class="tech-badge-icon">🏅</div>
-                      <div class="tech-badge-text">
-                        <strong>Rise Up Graduate Program</strong>
-                        Intensive cohort training in systems engineering, scaling technical workflows, and deploying architectures for growth within complex startup environments.
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- SKILLS SHEET -->
-          <div class="folder-sheet" id="sheet-skills">
-            <div class="folder-sheet-content">
-              <div class="container" style="padding: 10px 0;">
-                <div class="skills-layout reveal visible">
-                  <div class="wafer-wrapper">
-                    <div style="display:flex; flex-direction:column; align-items:center; gap:10px; width:100%; position:relative;">
-                      <!-- Basket Container -->
-                      <div class="basket-container" id="basket-container" onclick="toggleBasket()">
-                        <!-- Side View -->
-                        <div class="basket-side" id="basket-side">
-                          <img src="components/basket_sideview.png" alt="Skills Basket Side" class="basket-img">
-                          <div class="basket-hint-bubble">🛒 Click to unpack skills!</div>
-                        </div>
-                        
-                        <!-- Top View -->
-                        <div class="basket-top" id="basket-top">
-                          <img src="components/basket_topview.png" alt="Skills Basket Top" class="basket-img">
-                          <div class="plate-inner">
-                            <div class="tech-icon" style="background:#f7df1e;" data-skill="javascript">JS<div class="tooltip">JavaScript</div></div>
-                            <div class="tech-icon" style="background:#3776ab;color:#fff;" data-skill="python">Py<div class="tooltip">Python</div></div>
-                            <div class="tech-icon" style="background:#61dafb;" data-skill="react">⚛<div class="tooltip">React</div></div>
-                            <div class="tech-icon" style="background:#02569b;color:#fff;" data-skill="flutter">Fl<div class="tooltip">Flutter</div></div>
-                            <div class="tech-icon" style="background:#e34f26;color:#fff;" data-skill="html5">H5<div class="tooltip">HTML5</div></div>
-                            <div class="tech-icon" style="background:#1572b6;color:#fff;" data-skill="css">CS<div class="tooltip">CSS</div></div>
-                            <div class="tech-icon" style="background:#336791;color:#fff;" data-skill="sql">🗄<div class="tooltip">SQL</div></div>
-                            <div class="tech-icon" style="background:#ff6b6b;color:#fff;" data-skill="figma">♥<div class="tooltip">Figma</div></div>
-                            <div class="tech-icon" style="background:#00c4cc;color:#fff;" data-skill="canva">C<div class="tooltip">Canva</div></div>
-                            <div class="tech-icon" style="background:#ffd700;" data-skill="huggingface">🤗<div class="tooltip">HuggingFace</div></div>
-                            <div class="tech-icon" style="background:#ee4444;color:#fff;" data-skill="cpp">C+<div class="tooltip">C++</div></div>
-                            <div class="tech-icon" style="background:#e76f00;color:#fff;" data-skill="java">☕<div class="tooltip">Java</div></div>
-                          </div>
-                        </div>
-                        
-                        <!-- Receipt Machine -->
-                        <div class="receipt-machine" id="receipt-machine" onclick="event.stopPropagation()"></div>
-                        
-                        <!-- Receipt -->
-                        <div class="receipt-print" id="receipt-print" onclick="event.stopPropagation()">
-                          <div class="receipt-content">
-                            <div class="receipt-header">
-                              <div class="receipt-title">TECHNICAL LOG</div>
-                              <div class="receipt-sub">ENSIA AI SYSTEMS</div>
-                            </div>
-                            <div class="receipt-divider">------------------------</div>
-                            <div class="receipt-item"><span>Python/ML Engine</span><span>90%</span></div>
-                            <div class="receipt-item"><span>Deep Learning</span><span>88%</span></div>
-                            <div class="receipt-item"><span>RAG/NLP Pipeline</span><span>82%</span></div>
-                            <div class="receipt-item"><span>Software Architect</span><span>85%</span></div>
-                            <div class="receipt-item"><span>Database Systems</span><span>80%</span></div>
-                            <div class="receipt-item"><span>CSP Optimization</span><span>90%</span></div>
-                            <div class="receipt-divider">------------------------</div>
-                            <div class="receipt-total"><span>POWER LEVEL</span><span>READY</span></div>
-                            <div class="receipt-barcode">|||||| | |||| ||</div>
-                          </div>
-                        </div>
-                      </div>
-                      <!-- Details Board -->
-                      <div class="skills-details-board" id="wafer-desc">
-                        Click the basket to unpack technical capabilities.
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="skills-bars-container">
-                    <!-- Group 1 -->
-                    <div class="skills-group" id="group-se">
-                      <div class="skills-group-title">
-                        <span>⚙️</span>
-                        <span>Core Software Engineering</span>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Algorithms &amp; Data Structures</span>
-                        <div class="xp-progress" data-value="90"><div class="xp-progress-block"></div></div>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Backend Architecture</span>
-                        <div class="xp-progress" data-value="85"><div class="xp-progress-block"></div></div>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Systems &amp; Network Dev</span>
-                        <div class="xp-progress" data-value="75"><div class="xp-progress-block"></div></div>
-                      </div>
-                    </div>
-
-                    <!-- Group 2 -->
-                    <div class="skills-group" id="group-ai">
-                      <div class="skills-group-title">
-                        <span>🧠</span>
-                        <span>Artificial Intelligence &amp; ML</span>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Deep Learning (PyTorch)</span>
-                        <div class="xp-progress" data-value="88"><div class="xp-progress-block"></div></div>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">NLP &amp; Multimodal RAG</span>
-                        <div class="xp-progress" data-value="82"><div class="xp-progress-block"></div></div>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Explainable AI (XAI)</span>
-                        <div class="xp-progress" data-value="80"><div class="xp-progress-block"></div></div>
-                      </div>
-                    </div>
-
-                    <!-- Group 3 -->
-                    <div class="skills-group" id="group-ft">
-                      <div class="skills-group-title">
-                        <span>🗂️</span>
-                        <span>Frameworks, Databases &amp; Ops</span>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Flutter / React (Frontend)</span>
-                        <div class="xp-progress" data-value="85"><div class="xp-progress-block"></div></div>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">PostgreSQL / MongoDB</span>
-                        <div class="xp-progress" data-value="80"><div class="xp-progress-block"></div></div>
-                      </div>
-                      <div class="skill-bar-row">
-                        <span class="skill-label">Docker &amp; Version Control</span>
-                        <div class="xp-progress" data-value="78"><div class="xp-progress-block"></div></div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- PROJECTS SHEET -->
-          <div class="folder-sheet" id="sheet-projects">
-            <div class="folder-sheet-content">
-              <div class="container" style="padding: 10px 0;">
-                <!-- Explorer Window -->
-                <div class="xp-window explorer-window reveal visible">
-                  <div class="xp-titlebar">
-                    <div class="xp-titlebar-text">
-                      <img src="components/folder_icon.png" class="titlebar-folder-icon" alt="Folder">
-                      <span>C:\Projects\Archive</span>
-                    </div>
-                    <div class="xp-controls">
-                      <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
-                    </div>
-                  </div>
-                  <div class="xp-menubar">
-                    <span class="xp-menu-item">File</span>
-                    <span class="xp-menu-item">Edit</span>
-                    <span class="xp-menu-item">View</span>
-                    <span class="xp-menu-item">Help</span>
-                  </div>
-                  
-                  <div class="explorer-body">
-                    <!-- Left Sidebar (XP style panel) -->
-                    <div class="explorer-sidebar">
-                      <div class="sidebar-section">
-                        <div class="sidebar-section-header">Folder Tasks</div>
-                        <ul class="sidebar-links">
-                          <li class="sidebar-link active" id="filter-all" onclick="filterProjects('all')">📄 Local Disk (C:)</li>
-                          <li class="sidebar-link" id="filter-ai" onclick="filterProjects('ai')">🧠 Machine Learning / AI</li>
-                          <li class="sidebar-link" id="filter-se" onclick="filterProjects('se')">⚙️ Software Engineering</li>
-                          <li class="sidebar-link" id="filter-opt" onclick="filterProjects('opt')">🔀 Algorithms &amp; Optim</li>
-                        </ul>
-                      </div>
-
-                      <div class="sidebar-section" style="margin-top: 10px;">
-                        <div class="sidebar-section-header">System Details</div>
-                        <div style="font-size: 9.5px; padding: 6px; color: #1e3a8a; line-height: 1.45;">
-                          Select a file and click to inspect project details, technical architecture, and codebase snapshots.
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Main Workspace -->
-                    <div class="explorer-main" id="explorer-main">
-                      
-                      <!-- Navigui -->
-                      <div class="file-item" data-category="se" onclick="openProject('navigui')">
-                        <div class="file-icon-svg">
-                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>
-                            <path d="M6 16h36" stroke="#1d4ed8" stroke-width="2"/>
-                            <circle cx="24" cy="26" r="5" fill="#fff"/>
-                            <polygon points="24,23 27,27 21,27" fill="#3b82f6"/>
-                          </svg>
-                        </div>
-                        <span class="file-name">Navigui_Platform.exe</span>
-                      </div>
-
-                      <!-- IntelliCanteen -->
-                      <div class="file-item" data-category="ai" onclick="openProject('canteen')">
-                        <div class="file-icon-svg">
-                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#10b981" stroke="#047857" stroke-width="2"/>
-                            <path d="M12 28h24v4H12z" fill="#fff"/>
-                            <line x1="24" y1="16" x2="24" y2="24" stroke="#fff" stroke-width="3"/>
-                            <line x1="18" y1="20" x2="30" y2="20" stroke="#fff" stroke-width="3"/>
-                          </svg>
-                        </div>
-                        <span class="file-name">IntelliCanteen_Forecasting.bin</span>
-                      </div>
-
-                      <!-- Atidal Travel Agency -->
-                      <div class="file-item" data-category="se" onclick="openProject('atidal')">
-                        <div class="file-icon-svg">
-                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#6366f1" stroke="#4338ca" stroke-width="2"/>
-                            <circle cx="16" cy="24" r="4" fill="#f8fafc"/>
-                            <circle cx="32" cy="24" r="4" fill="#f8fafc"/>
-                            <line x1="20" y1="24" x2="28" y2="24" stroke="#f8fafc" stroke-width="2"/>
-                          </svg>
-                        </div>
-                        <span class="file-name">Atidal_Booking_System.dll</span>
-                      </div>
-
-                      <!-- Phishing Email Detector -->
-                      <div class="file-item" data-category="ai" onclick="openProject('phishing')">
-                        <div class="file-icon-svg">
-                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#ef4444" stroke="#b91c1c" stroke-width="2"/>
-                            <path d="M14 20l10 8 10-8" stroke="#fff" stroke-width="2" fill="none"/>
-                            <circle cx="24" cy="24" r="10" stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="4"/>
-                          </svg>
-                        </div>
-                        <span class="file-name">Phishing_Classifier_XAI.exe</span>
-                      </div>
-
-                      <!-- Qantra & Traffic Prediction -->
-                      <div class="file-item" data-category="ai" onclick="openProject('qantra')">
-                        <div class="file-icon-svg">
-                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#eab308" stroke="#a16207" stroke-width="2"/>
-                            <path d="M12 18h24M12 24h24M12 30h16" stroke="#fff" stroke-width="2"/>
-                          </svg>
-                        </div>
-                        <span class="file-name">Qantra_RAG_Traffic_GNN.dat</span>
-                      </div>
-
-                      <!-- ENSIA Timetabling System -->
-                      <div class="file-item" data-category="opt" onclick="openProject('timetable')">
-                        <div class="file-icon-svg">
-                          <svg viewBox="0 0 48 48" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="36" height="28" rx="3" fill="#a855f7" stroke="#6b21a8" stroke-width="2"/>
-                            <line x1="18" y1="14" x2="18" y2="34" stroke="#fff" stroke-width="1.5"/>
-                            <line x1="30" y1="14" x2="30" y2="34" stroke="#fff" stroke-width="1.5"/>
-                            <line x1="8" y1="22" x2="40" y2="22" stroke="#fff" stroke-width="1.5"/>
-                          </svg>
-                        </div>
-                        <span class="file-name">ENSIA_Scheduler_CSP.sys</span>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- EXPERIENCE SHEET -->
-          <div class="folder-sheet" id="sheet-experience">
-            <div class="folder-sheet-content">
-              <div class="container" style="padding: 10px 0;">
-                <!-- Regedit Window -->
-                <div class="xp-window regedit-window reveal visible">
-                  <div class="xp-titlebar">
-                    <div class="xp-titlebar-text">
-                      <span>💻</span>
-                      <span>Registry Editor</span>
-                    </div>
-                    <div class="xp-controls">
-                      <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
-                    </div>
-                  </div>
-                  <div class="xp-menubar">
-                    <span class="xp-menu-item">File</span>
-                    <span class="xp-menu-item">Edit</span>
-                    <span class="xp-menu-item">View</span>
-                    <span class="xp-menu-item">Favorites</span>
-                    <span class="xp-menu-item">Help</span>
-                  </div>
-
-                  <div class="regedit-body">
-                    <!-- Tree View -->
-                    <div class="regedit-tree">
-                      <div class="tree-node">
-                        <div class="tree-node-title" onclick="toggleTreeNode('root')">
-                          <span class="tree-node-arrow expanded" id="arrow-root">▶</span>
-                          <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">Computer</span>
-                        </div>
-                        
-                        <div class="tree-children visible" id="children-root">
-                          <div class="tree-node">
-                            <div class="tree-node-title" onclick="toggleTreeNode('hkey')">
-                              <span class="tree-node-arrow expanded" id="arrow-hkey">▶</span>
-                              <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">HKEY_LOCAL_MACHINE</span>
-                            </div>
-                            
-                            <div class="tree-children visible" id="children-hkey">
-                              <!-- Experience Node -->
-                              <div class="tree-node">
-                                <div class="tree-node-title" onclick="toggleTreeNode('exp')">
-                                  <span class="tree-node-arrow expanded" id="arrow-exp">▶</span>
-                                  <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">Software\Experience</span>
-                                </div>
-                                <div class="tree-children visible" id="children-exp">
-                                  <div class="tree-node-title selected" id="node-navigui" onclick="selectRegistry('navigui')" style="margin-left:16px;">
-                                    <span>📄 Navigui</span>
-                                  </div>
-                                  <div class="tree-node-title" id="node-canteen" onclick="selectRegistry('canteen')" style="margin-left:16px;">
-                                    <span>📄 IntelliCanteen</span>
-                                  </div>
-                                  <div class="tree-node-title" id="node-riseup" onclick="selectRegistry('riseup')" style="margin-left:16px;">
-                                    <span>📄 RiseUp_Program</span>
-                                  </div>
-                                </div>
-                              </div>
- 
-                              <!-- Education Node -->
-                              <div class="tree-node">
-                                <div class="tree-node-title" onclick="toggleTreeNode('edu')">
-                                  <span class="tree-node-arrow expanded" id="arrow-edu">▶</span>
-                                  <span><img src="components/folder_icon.png" class="tree-folder-icon" alt="Folder">Software\Education</span>
-                                </div>
-                                <div class="tree-children visible" id="children-edu">
-                                  <div class="tree-node-title" id="node-ensia" onclick="selectRegistry('ensia')" style="margin-left:16px;">
-                                    <span>📄 ENSIA_AI_Engineering</span>
-                                  </div>
-                                </div>
-                              </div>
- 
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Table View -->
-                    <div class="regedit-table-container">
-                      <table class="regedit-table" id="regedit-table">
-                        <thead>
-                          <tr>
-                            <th style="width: 140px;">Name</th>
-                            <th style="width: 80px;">Type</th>
-                            <th>Data</th>
-                          </tr>
-                        </thead>
-                        <tbody id="registry-rows">
-                          <!-- Injected by JS -->
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
-                  
-                  <!-- Statusbar -->
-                  <div class="paint-statusbar">
-                    <span id="regedit-path">My Computer\HKEY_LOCAL_MACHINE\Software\Experience\Navigui</span>
-                    <span>Registry Editor v5.1</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- CONTACT SHEET -->
-          <div class="folder-sheet" id="sheet-contact">
-            <div class="folder-sheet-content">
-              <div class="container" style="padding: 10px 0;">
-                <!-- Outlook Express Window -->
-                <div class="xp-window outlook-window reveal visible">
-                  <div class="xp-titlebar">
-                    <div class="xp-titlebar-text">
-                      <span>✉️</span>
-                      <span>New Message — Outlook Express</span>
-                    </div>
-                    <div class="xp-controls">
-                      <div class="xp-btn close-btn" onclick="closeFolderBinder()">✕</div>
-                    </div>
-                  </div>
-                  
-                  <!-- Outlook Express Toolbar -->
-                  <div class="outlook-toolbar">
-                    <div class="outlook-toolbar-btn" onclick="sendMail()">
-                      <span class="outlook-btn-icon">🔵</span>
-                      <span class="outlook-btn-text">Send</span>
-                    </div>
-                    <div class="outlook-toolbar-btn" onclick="if(window.desktopAgent) { window.desktopAgent.speak('File attached: Mezigheche_Malak_Yasmine_CV.pdf'); window.desktopAgent.play('Acknowledge'); } else { alert('File attached: Mezigheche_Malak_Yasmine_CV.pdf'); }">
-                      <span class="outlook-btn-icon">📎</span>
-                      <span class="outlook-btn-text">Attach</span>
-                    </div>
-                    <div class="outlook-toolbar-btn" onclick="clearMail()">
-                      <span class="outlook-btn-icon">❌</span>
-                      <span class="outlook-btn-text">Clear</span>
-                    </div>
-                    <div style="width: 1px; height: 28px; background: var(--win-border-dark); margin: 0 4px;"></div>
-                    <div class="outlook-toolbar-btn" onclick="if(window.desktopAgent) { window.desktopAgent.speak('Scanning vocabulary... Structural text matches high engineering reliability. No syntax errors detected!'); window.desktopAgent.play('Congratulate'); }">
-                      <span class="outlook-btn-icon">✔️</span>
-                      <span class="outlook-btn-text">Spelling</span>
-                    </div>
-                  </div>
-
-                  <!-- Form Area -->
-                  <form class="outlook-form" id="mail-form" onsubmit="event.preventDefault(); sendMail();">
-                    <div class="outlook-row">
-                      <label class="outlook-label" for="mail-to">To:</label>
-                      <input class="outlook-input" id="mail-to" type="text" value="malak.yasmine.mezigheche@ensia.edu.dz" readonly />
-                    </div>
-                    <div class="outlook-row">
-                      <label class="outlook-label" for="mail-from">From:</label>
-                      <input class="outlook-input" id="mail-from" type="email" placeholder="your.email@example.com" required />
-                    </div>
-                    <div class="outlook-row">
-                      <label class="outlook-label" for="mail-subject">Subject:</label>
-                      <input class="outlook-input" id="mail-subject" type="text" placeholder="Internship / Engineering Collaboration Inquiry" required />
-                    </div>
-                    
-                    <div class="outlook-body-inset">
-                      <textarea class="outlook-body-area" id="mail-body" placeholder="Write your professional message here...&#10;Include project specifics or collaboration objectives." required></textarea>
-                    </div>
-                  </form>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Bottom Inactive Tabs (Image 3) -->
-        <div class="folder-bottom-tabs" id="folder-bottom-tabs">
-          <!-- Populated dynamically by renderFolder() -->
-        </div>
-      </div>
-    </div>
+</div>
 </section>
 
-<!-- PROJECT DETAIL MODALS (WINDOWS XP DIALOGS) -->
-<div class="modal-backdrop" id="modal-bd" onclick="closeProjectModal()"></div>
-
-<!-- Detail Dialog -->
-<div class="xp-window project-modal" id="project-modal">
-  <div class="xp-titlebar">
-    <div class="xp-titlebar-text">
-      <span>⚙️</span>
-      <span id="modal-title">Project_Details.exe</span>
-    </div>
-    <div class="xp-controls">
-      <div class="xp-btn close-btn" onclick="closeProjectModal()">✕</div>
-    </div>
-  </div>
-  <div class="project-detail-body">
-    <div class="project-detail-meta">
-      <span class="project-detail-role" id="modal-role">Lead Developer</span>
-      <span style="font-family:'JetBrains Mono',monospace; font-size:10px;" id="modal-date">2025</span>
-    </div>
-    <div class="project-detail-tech" id="modal-tech">
-      <!-- Injected by JS -->
-    </div>
-    <div class="project-detail-desc" id="modal-desc">
-      <!-- Injected by JS -->
-    </div>
-    
-    <div class="project-code-header">
-      <span>Source Code Snippet (Target Implementation)</span>
-      <span id="modal-lang">Python</span>
-    </div>
-    <pre class="project-code-block"><code id="modal-code">
-      // Injected by JS
-    </code></pre>
-
-    <div class="project-modal-footer">
-      <button class="dialog-btn" id="modal-link-btn" onclick="window.open('https://github.com/malakneedshelp')">GitHub</button>
-      <button class="dialog-btn" onclick="closeProjectModal()">Close</button>
-    </div>
-  </div>
+<section class="w-full px-gutter lg:px-margin py-space-xl" id="lab-projects">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+<div>
+<div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
+<span class="material-symbols-outlined text-[16px] animate-pulse">hub</span>
+            <span data-i18n="projects_tag">AI &amp; Data Projects</span>
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="projects_title">Turning Data Into Useful Tools</h2>
+</div>
+<div class="font-label-sm text-label-sm text-secondary flex items-center gap-space-xs mt-2 md:mt-0">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+          <span data-i18n="projects_sub">ENSIA Academic Projects · 2025</span>
+        </div>
 </div>
 
+<!-- Clean 2x2 Grid for the 4 CV AI Projects -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
 
-<!-- Sending Animation Dialog Box -->
-<div class="xp-window sending-modal" id="sending-win">
-  <div class="xp-titlebar">
-    <div class="xp-titlebar-text">
-      <span>✉️</span>
-      <span>Sending Mail...</span>
-    </div>
-  </div>
-  <div class="sending-body">
-    <div class="sending-text" id="sending-status">Establishing SMTP Connection...</div>
-    <div class="xp-progress" style="height: 16px;">
-      <div class="xp-progress-block" id="send-p1"></div>
-      <div class="xp-progress-block" id="send-p2"></div>
-      <div class="xp-progress-block" id="send-p3"></div>
-      <div class="xp-progress-block" id="send-p4"></div>
-      <div class="xp-progress-block" id="send-p5"></div>
-      <div class="xp-progress-block" id="send-p6"></div>
-    </div>
-  </div>
+<!-- Project 1: Drone Delivery Route Optimisation -->
+<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-primary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(242,202,80,0.18)] backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-primary via-tertiary-container to-surface-container relative overflow-hidden">
+<div class="absolute inset-0 bg-white/40 gold-shimmer-bar"></div>
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/20">Python · Optimisation · Data Visualisation</span>
+<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
+              Drone Delivery Route Optimisation
+            </h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+  <li>Planned efficient delivery routes for drone fleets under real-world limits (load, battery, no-fly zones), tested on 4,000+ real GPS points.</li>
+  <li>The best method came within 8% of the ideal solution in a fraction of the time.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary">4,000+ GPS points · Within 8% of ideal</span>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
 </div>
 
-<!-- Clippy Search Companion Window -->
-<div class="xp-window search-window" id="search-win">
-  <div class="xp-titlebar">
-    <div class="xp-titlebar-text">
-      <span>🔍</span>
-      <span>Clippy's Search Companion</span>
+<!-- Project 2: Phishing Email Detector -->
+<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-secondary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(170,206,191,0.18)] backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-secondary via-primary to-surface-container relative overflow-hidden">
+<div class="absolute inset-0 bg-white/30 gold-shimmer-bar"></div>
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/20">Python · Machine Learning · Browser Extension</span>
+<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+              Phishing Email Detector
+            </h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+  <li>Built an AI model that spots phishing emails with 98.5% accuracy.</li>
+  <li>Integrated the model directly into a browser extension so users can check emails right away.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary-fixed">98.5% accuracy · Browser extension</span>
+<a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</div>
+
+<!-- Project 3: Network Anomaly Detection -->
+<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-tertiary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(220,207,150,0.18)] backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-tertiary via-surface-variant to-surface-container relative overflow-hidden">
+<div class="absolute inset-0 bg-white/30 gold-shimmer-bar"></div>
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm border border-tertiary/20">Python · Machine Learning · Dashboard</span>
+<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-tertiary transition-colors">
+              Network Anomaly Detection
+            </h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+  <li>Compared multiple AI models to catch unusual network activity as it happens.</li>
+  <li>Built a live monitoring dashboard to display alerts clearly.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Live monitoring dashboard</span>
+<a class="font-label-sm text-label-sm text-tertiary hover:text-white flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</div>
+
+<!-- Project 4: IntelliCanteen -->
+<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-primary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(242,202,80,0.18)] backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-primary via-secondary to-surface-container relative overflow-hidden">
+<div class="absolute inset-0 bg-white/30 gold-shimmer-bar"></div>
+</div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/20">Python · Machine Learning · Data Visualisation</span>
+<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
+              IntelliCanteen
+            </h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+  <li>Predicts daily canteen attendance using historical and calendar data.</li>
+  <li>Includes an interactive dashboard showing 7-day forecasts.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary">7-day attendance forecasts</span>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 4. EXPERIENCE & SOFTWARE APPS (Clean, Jargon-Free CV Showcase) -->
+<!-- ========================================================================= -->
+<section class="w-full px-gutter lg:px-margin py-space-xl bg-surface-container-low/75 backdrop-blur-md border-t border-outline-variant/20" id="software-systems">
+<div class="max-w-7xl mx-auto">
+<div class="mb-space-lg flex flex-col md:flex-row md:items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase block mb-1" data-i18n="exp_tag">
+          // Experience &amp; Apps
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="exp_title">
+          Real-World Products &amp; Internships
+        </h2>
+</div>
+<span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-lg border border-primary/30 bg-surface-container text-primary font-label-sm text-label-sm mt-3 md:mt-0 shadow-sm"><span class="material-symbols-outlined text-[16px]">work</span> <span data-i18n="exp_badge">Internships, Startup &amp; Freelance</span></span>
+</div>
+
+<div class="space-y-space-lg">
+  <!-- Featured Experience: CAAR Internship (Full Width) -->
+  <div class="interactive-tilt-card p-space-lg rounded-xl bg-surface-container/90 border border-primary/40 flex flex-col justify-between hover:border-primary transition-all duration-300 hover:shadow-[0_12px_35px_rgba(242,202,80,0.2)] group relative overflow-hidden backdrop-blur-md">
+    <div class="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-primary via-tertiary to-secondary gold-shimmer-bar"></div>
+    <div>
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-space-sm">
+        <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/30 font-semibold">
+          Django · React · SQL · Docker · AI Assistant
+        </span>
+        <span class="font-label-sm text-label-sm text-secondary-fixed flex items-center gap-1 font-semibold">
+          <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span> Sept – Oct 2026 (23 working days)
+        </span>
+      </div>
+      <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
+        IT Support Platform — Intern, CAAR (Algerian insurance &amp; reinsurance company)
+      </h3>
+      <ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5 mb-space-md">
+        <li>Built, with one teammate, a web platform that replaced email-based IT support, giving staff a clear way to report, track, and resolve problems.</li>
+        <li>Added an AI assistant that suggests how technicians can fix each request.</li>
+        <li>Worked closely with the IT team through daily check-ins, delivered a final demo, and wrote user and deployment guides, all within 23 working days.</li>
+      </ul>
     </div>
-    <div class="xp-controls">
-      <div class="xp-btn close-btn" onclick="toggleSearchWindow()">✕</div>
+    <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
+      <span class="font-label-sm text-label-sm text-outline">CAAR IT Department · Internship</span>
+      <span class="font-label-sm text-label-sm text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">lock</span> Internal Project</span>
     </div>
   </div>
-  <div class="xp-menubar">
-    <span class="xp-menu-item" onclick="clearSearchHistory()">Clear History</span>
-    <span class="xp-menu-item" onclick="showSearchTips()">Search Tips</span>
-  </div>
-  
-  <div class="search-body">
-    <!-- Chat Log (XP window inset) -->
-    <div class="chat-log" id="search-chat-log">
-      <div class="chat-bubble system">
-        Hello! I'm Clippy's search assistant. Ask me anything about Malak's skills, projects, education, or contact details!
+
+  <!-- 2-Column Row: Navigui + Atidal -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+    <!-- App 1: Navigui -->
+    <div class="interactive-tilt-card p-space-lg rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-secondary/60 transition-all duration-300 hover:shadow-[0_12px_30px_rgba(170,206,191,0.12)] group backdrop-blur-md">
+      <div>
+        <div class="flex items-center justify-between mb-space-sm">
+          <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/20">
+            Flutter · Mobile App · Leadership
+          </span>
+          <span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span> Co-founder &amp; CEO
+          </span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
+          Navigui — Mobile App
+        </h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          Lead the design and development of a mobile app that connects users through profiles and smart matching, taking it from the first idea to a working version.
+        </p>
+      </div>
+      <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
+        <span class="font-label-sm text-label-sm text-outline">2025 – present</span>
+        <a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-transform group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+          GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+        </a>
       </div>
     </div>
-    
-    <!-- Input area -->
-    <div class="search-input-container">
-      <input type="text" id="search-query" class="search-input" placeholder="Ask Clippy a question..." onkeydown="if(event.key === 'Enter') performSearch()" />
-      <button class="dialog-btn" onclick="performSearch()" id="search-btn" style="min-width: 50px;">Ask</button>
-    </div>
-    
-    <!-- Quick buttons -->
-    <div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px;">
-      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('Where does Malak study?')">🎓 Education</span>
-      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('What projects did she work on?')">📁 Projects</span>
-      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('What are her technical skills?')">⚙️ Skills</span>
-      <span class="tag-pill" style="cursor: pointer; background: #fff; font-size: 9px; padding: 2px 6px;" onclick="quickQuestion('How can I contact her?')">✉️ Contact</span>
+
+    <!-- App 2: Atidal Travel Agency Website -->
+    <div class="interactive-tilt-card p-space-lg rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-primary-container/60 transition-all duration-300 hover:shadow-[0_12px_30px_rgba(212,175,55,0.15)] group backdrop-blur-md">
+      <div>
+        <div class="flex items-center justify-between mb-space-sm">
+          <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-container font-label-sm text-label-sm border border-primary-container/20">
+            React · Web Design · Freelance
+          </span>
+          <span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span> Freelance · 2025
+          </span>
+        </div>
+        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
+          Atidal Travel Agency Website
+        </h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          Built a clean, user-friendly booking website interface for a travel agency.
+        </p>
+      </div>
+      <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
+        <span class="font-label-sm text-label-sm text-outline">Freelance · 2025</span>
+        <a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-transform group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+          GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+        </a>
+      </div>
     </div>
   </div>
 </div>
-
-<div class="body-spacer"></div>
-
-<!-- SYSTEM TASKBAR FOOTER -->
-<footer>
-  <div class="taskbar-left">
-    <div class="start-btn-xp" onclick="toggleStartMenu()">
-      <span>🟢</span>
-      <span>start</span>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- QUICK Q&A WITH BLOOMING ASCII LILY BOUQUET -->
+<!-- ========================================================================= -->
+<section class="w-full px-gutter lg:px-margin py-space-xl relative z-10" id="recruiter-chamber">
+<div class="max-w-7xl mx-auto">
+  
+  <!-- Section Title -->
+  <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+    <div>
+      <div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
+        <span class="material-symbols-outlined text-[16px] animate-pulse">forum</span>
+        <span data-i18n="recruiter_tag">Quick Q&amp;A</span>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="recruiter_title">
+        Ask About My Background
+      </h2>
     </div>
+    <div class="font-label-sm text-label-sm text-secondary flex items-center gap-space-xs mt-2 md:mt-0">
+      <span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+      <span data-i18n="recruiter_status">Instant answers from my CV</span>
+    </div>
+  </div>
+
+  <!-- Dual Split Grid: Left = ASCII Lily Bouquet, Right = Q&A Chat -->
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
     
-    <div class="taskbar-tabs">
-      <div class="taskbar-tab active" id="tab-paint" onclick="restoreWindow('paint-win')">🎨 MS Paint</div>
-      <div class="taskbar-tab" id="tab-regedit" onclick="restoreWindow('experience')">💻 regedit</div>
-      <div class="taskbar-tab" id="tab-outlook" onclick="restoreWindow('contact')">✉️ Outlook</div>
-      <div class="taskbar-tab" id="tab-search" onclick="toggleSearchWindow()">🔍 Ask Clippy</div>
-    </div>
-  </div>
-
-  <div class="taskbar-right">
-    <div class="systray-links">
-      <a class="systray-link" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a class="systray-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-    <div style="width:1px; height:12px; background:rgba(255,255,255,0.4); margin: 0 4px;"></div>
-    <span id="taskbar-clock">00:00 AM</span>
-  </div>
-</footer>
-
-  <script src="script.js" defer></script>
-  <!-- Retro Assistant Engine Injection -->
-  <script type="module">
-    import { initAgent } from "https://unpkg.com/clippyjs/dist/index.mjs";
-    import { Rover, Clippy } from "https://unpkg.com/clippyjs/dist/agents/index.mjs";
-
-    document.addEventListener("DOMContentLoaded", async () => {
-      try {
-        // Choose your desktop helper (Clippy provides a classic, professional retro look)
-        const agent = await initAgent(Clippy);
-
-        // Bind the agent globally so your other UI windows can control it
-        window.desktopAgent = agent;
+    <!-- Left Column: The Blooming ASCII Flower Bouquet -->
+    <div class="lg:col-span-5 flex flex-col">
+      <div class="relative w-full h-[460px] lg:h-full min-h-[460px] rounded-2xl bg-black border border-primary/40 shadow-[0_12px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(242,202,80,0.15)] overflow-hidden flex flex-col group">
+        <!-- Frame Titlebar -->
+        <div class="px-4 py-2.5 bg-surface-container/90 border-b border-primary/20 flex items-center justify-between backdrop-blur-md">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-error/70"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-primary/70"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-secondary/70"></span>
+            <span class="font-code-md text-xs text-primary font-mono ml-2">Blooming ASCII Lilies</span>
+          </div>
+          <span class="font-label-sm text-[10px] text-tertiary tracking-widest uppercase flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span> Live
+          </span>
+        </div>
         
-        // Only show clippy immediately if the user is already logged in (handles any script load delays)
-        if (window.isLoggedIn) {
-          agent.show();
-          agent.moveTo(window.innerWidth - 220, window.innerHeight - 200);
-          agent.speak("Hello! I'm Clippy. Welcome to Malak's AI & Systems Engine! Need help unpacking her capabilities? Click on me to ask questions!");
-          agent.play("Greeting");
-        }
+        <!-- Embedded Lily Bouquet Canvas Frame -->
+        <iframe src="components/lily_bouquet.html" class="w-full flex-1 border-none bg-black" title="Blooming ASCII Lily Bouquet"></iframe>
+        
+        <!-- Bottom Caption -->
+        <div class="p-2.5 bg-surface-container-lowest/80 border-t border-outline-variant/20 flex items-center justify-between text-xs font-mono text-outline">
+          <span>ASCII Lily Bouquet</span>
+          <span class="text-primary font-semibold">ENSIA</span>
+        </div>
+      </div>
+    </div>
 
-        // Bind clippy click toggle by intercepting mousedown & mouseup (to bypass preventDefault inside clippyjs drag handlers)
-        let clippyClickTime = 0;
-        let clippyStartX = 0;
-        let clippyStartY = 0;
+    <!-- Right Column: Simple Q&A Console -->
+    <div class="lg:col-span-7 flex flex-col">
+      <div class="rounded-2xl bg-surface-container/90 border border-primary/30 p-space-lg shadow-[0_12px_40px_rgba(0,0,0,0.6),0_0_25px_rgba(242,202,80,0.1)] flex flex-col justify-between h-full min-h-[460px] backdrop-blur-md relative overflow-hidden">
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-tertiary to-secondary gold-shimmer-bar"></div>
 
-        document.addEventListener('mousedown', (e) => {
-          const target = e.target.closest('.clippy') || e.target.closest('.clippy-balloon');
-          if (target) {
-            clippyClickTime = Date.now();
-            clippyStartX = e.screenX;
-            clippyStartY = e.screenY;
-          }
-        }, true);
+        <div>
+          <!-- Console Header -->
+          <div class="flex items-center justify-between pb-space-sm border-b border-outline-variant/30 mb-space-md">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-[20px]">smart_toy</span>
+              <span class="font-headline-sm text-body-lg text-on-surface font-semibold" data-i18n="qa_header">Portfolio Q&amp;A</span>
+            </div>
+            <span class="px-2 py-0.5 rounded text-[11px] font-mono text-secondary-fixed bg-surface-container-high border border-secondary/30">Ready</span>
+          </div>
 
-        document.addEventListener('mouseup', (e) => {
-          const target = e.target.closest('.clippy') || e.target.closest('.clippy-balloon');
-          if (target) {
-            const duration = Date.now() - clippyClickTime;
-            const dist = Math.hypot(e.screenX - clippyStartX, e.screenY - clippyStartY);
-            // If mouse release was fast and hasn't moved much (it was a click, not a drag)
-            if (duration < 250 && dist < 10) {
-              toggleSearchWindow();
-            }
-          }
-        }, true);
+          <!-- Quick Questions -->
+          <div class="mb-space-md">
+            <span class="font-label-sm text-[11px] text-outline uppercase tracking-wider block mb-space-xs" data-i18n="qa_quick_prompts">
+              Popular Questions (Click to Ask):
+            </span>
+            <div class="flex flex-wrap gap-1.5" id="recruiter-quick-chips">
+              <button onclick="askRecruiterQ('why_hire')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-primary/30 hover:border-primary text-primary hover:bg-primary hover:text-on-primary text-[12px] font-label-sm transition-all shadow-sm">
+                <span data-i18n="q_why_hire">About Malak</span>
+              </button>
+              <button onclick="askRecruiterQ('caar_internship')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-secondary/30 hover:border-secondary text-secondary hover:bg-secondary hover:text-on-secondary text-[12px] font-label-sm transition-all shadow-sm">
+                <span data-i18n="q_caar">CAAR Internship</span>
+              </button>
+              <button onclick="askRecruiterQ('navigui_startup')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-tertiary/30 hover:border-tertiary text-tertiary hover:bg-tertiary hover:text-on-tertiary text-[12px] font-label-sm transition-all shadow-sm">
+                <span data-i18n="q_navigui">Navigui App</span>
+              </button>
+              <button onclick="askRecruiterQ('drone_optimization')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-outline-variant/30 hover:border-primary text-on-surface hover:text-primary text-[12px] font-label-sm transition-all shadow-sm">
+                <span data-i18n="q_drone">Drone Routing Project</span>
+              </button>
+              <button onclick="askRecruiterQ('stack_skills')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-outline-variant/30 hover:border-secondary text-on-surface hover:text-secondary text-[12px] font-label-sm transition-all shadow-sm">
+                <span data-i18n="q_stack">Skills &amp; Languages</span>
+              </button>
+              <button onclick="askRecruiterQ('contact_availability')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-outline-variant/30 hover:border-tertiary text-on-surface hover:text-tertiary text-[12px] font-label-sm transition-all shadow-sm">
+                <span data-i18n="q_contact">Internship &amp; Contact</span>
+              </button>
+            </div>
+          </div>
 
-        // Typing Focus, Input & Blur listeners to trigger Clippy animations
-        const queryInput = document.getElementById('search-query');
-        if (queryInput) {
-          queryInput.addEventListener('focus', () => {
-            agent.stop();
-            agent.play('LookLeft');
-          });
-          queryInput.addEventListener('blur', () => {
-            agent.stop();
-          });
-          queryInput.addEventListener('input', () => {
-            if (Math.random() < 0.15) {
-              agent.play('Blink');
-            }
-          });
-        }
+          <!-- Chat Conversation Log -->
+          <div class="h-64 overflow-y-auto space-y-3 font-mono text-[13px] pr-2 rounded-xl bg-surface-container-lowest/80 p-3.5 border border-outline-variant/20 scroll-smooth" id="recruiter-chat-history">
+            <!-- Initial Greeting Message -->
+            <div class="flex items-start gap-2.5">
+              <div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">M</div>
+              <div class="bg-surface-container-high/80 rounded-xl p-3 border border-primary/20 text-on-surface leading-relaxed max-w-[90%]">
+                <span class="text-primary font-bold block mb-1" data-i18n="bot_greeting_title">Hi! Ask me anything about Malak's CV.</span>
+                <span data-i18n="bot_greeting_body">Click one of the topics above or type a question below about her ENSIA education, CAAR internship, Navigui app, or AI projects.</span>
+              </div>
+            </div>
+          </div>
+        </div>
 
-        // Setup idle animation timer (blink, look around, surprise every 20 seconds)
-        setInterval(() => {
-          const idles = ['Blink', 'Idle1_1', 'Alert', 'Wave', 'Think', 'Surprise', 'CheckingSomething'];
-          const rand = idles[Math.floor(Math.random() * idles.length)];
-          agent.play(rand);
-        }, 20000);
+        <!-- Chat Input Form -->
+        <form class="mt-space-md flex items-center gap-2 border-t border-outline-variant/30 pt-3" onsubmit="handleRecruiterSubmit(event)">
+          <div class="relative flex-1">
+            <input autocomplete="off" class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded-xl px-4 py-2.5 text-on-surface font-code-md text-[13px] placeholder:text-outline/60 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="recruiter-input" placeholder="Ask a question (e.g., 'CAAR internship', 'Flutter', 'Contact')..." type="text"/>
+          </div>
+          <button type="submit" class="px-4 py-2.5 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed transition-all flex items-center gap-1 shadow-[0_0_15px_rgba(242,202,80,0.3)] hover:scale-105 active:scale-95 shrink-0">
+            <span class="material-symbols-outlined text-[18px]">send</span>
+          </button>
+        </form>
 
-      } catch (error) {
-        console.warn("Desktop assistant failed to load from CDN asset repository:", error);
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- ========================================================================= -->
+<!-- SAKURA BONSAI CONTACT SECTION -->
+<!-- ========================================================================= -->
+<section class="w-full px-gutter lg:px-margin py-space-xl relative z-10" id="contact-portal">
+  <!-- Ambient Sakura Pink & Gold Halo Sprinkles -->
+  <div class="pointer-events-none absolute -top-20 left-1/3 w-[520px] h-[520px] rounded-full bg-[#ffb7c5]/10 blur-[140px]"></div>
+  <div class="pointer-events-none absolute -bottom-20 right-1/4 w-[460px] h-[460px] rounded-full bg-primary/10 blur-[130px]"></div>
+
+  <div class="max-w-7xl mx-auto rounded-2xl sakura-sanctuary-card border border-[#ffb7c5]/40 p-space-lg lg:p-space-xl relative overflow-hidden transition-all duration-500">
+    <!-- Top Sakura & Gold Seam Detail with Shimmer -->
+    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#ffb7c5]/30 via-[#ffb7c5] to-primary sakura-shimmer-bar"></div>
+
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-space-xl">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#2a1824]/80 border border-[#ffb7c5]/40 shadow-[0_0_20px_rgba(255,183,197,0.18)] mb-space-sm">
+        <span class="w-2 h-2 rounded-full bg-[#ffb7c5] animate-ping"></span>
+        <span class="font-label-sm text-label-sm text-[#ffb7c5] tracking-widest uppercase font-semibold" data-i18n="contact_tag">
+          Get in Touch
+        </span>
+      </div>
+      <h2 class="font-headline-lg text-headline-lg text-on-surface mb-space-xs" data-i18n="contact_title">
+        Let’s Connect
+      </h2>
+      <p class="font-body-md text-body-md text-on-surface-variant" data-i18n="contact_subtitle">
+        Seeking an internship to apply my skills, collaborate across disciplines, and contribute to meaningful projects.
+      </p>
+    </div>
+
+    <!-- Main 2-Column Split: Left = Unboxed Sakura Bonsai & Direct Info, Right = Contact Form -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-stretch">
+      
+      <!-- Left Column: Unboxed Sakura Bonsai + Contact Details -->
+      <div class="lg:col-span-5 flex flex-col justify-between gap-space-md">
+        
+        <!-- Unboxed Realistic Sakura Bonsai Stage with Chill Breeze & Exact Foliage Hit-Mask -->
+        <div id="bonsai-unboxed-stage" class="relative w-full h-[380px] sm:h-[420px] flex items-center justify-center overflow-visible select-none">
+
+          <!-- Soft Ambient Sakura Glow & Ground Shadow under the Kintsugi Pot -->
+          <div class="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[250px] rounded-full bg-[#ffb7c5]/12 blur-[60px]"></div>
+          <div class="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 w-[250px] h-6 rounded-full bg-black/75 blur-md"></div>
+
+          <!-- Single Crisp Realistic Sakura Bonsai Cutout + Exact-Bounds Canvas Overlay -->
+          <div id="bonsai-tree-wrapper" class="relative w-[330px] sm:w-[375px] h-[362px] sm:h-[411px] flex items-center justify-center">
+            <img id="bonsai-single-img" src="assets/sakura_bonsai.png" decoding="async" alt="Realistic Sakura Bonsai in Kintsugi Ceramic Pot" class="bonsai-single-img w-full h-full object-contain select-none pointer-events-none"/>
+            <canvas id="sakura-bonsai-canvas" class="absolute inset-0 w-full h-full z-20 block"></canvas>
+          </div>
+        </div>
+
+        <!-- Direct Contact Cards -->
+        <div class="space-y-2.5">
+          <!-- Email Card -->
+          <div class="p-3.5 rounded-xl bg-[#181326]/90 border border-[#ffb7c5]/25 hover:border-[#ffb7c5]/60 transition-all flex items-center justify-between gap-2 group">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-lg bg-[#ffb7c5]/15 border border-[#ffb7c5]/30 flex items-center justify-center text-[#ffb7c5] shrink-0 group-hover:scale-110 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">mail</span>
+              </div>
+              <div class="min-w-0">
+                <span class="font-label-sm text-[10px] text-[#ffb7c5]/80 uppercase tracking-wider block" data-i18n="contact_email_label">EMAIL</span>
+                <a href="mailto:malak.yasmine.mezigheche@ensia.edu.dz" class="font-code-md text-[13px] text-on-surface hover:text-[#ffb7c5] truncate block transition-colors">
+                  malak.yasmine.mezigheche@ensia.edu.dz
+                </a>
+              </div>
+            </div>
+            <button type="button" onclick="copyEmailAddress()" id="copy-email-btn" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-all shrink-0">
+              Copy
+            </button>
+          </div>
+
+          <!-- Phone & CV Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div class="p-3.5 rounded-xl bg-[#181326]/90 border border-primary/25 hover:border-primary/60 transition-all flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-primary/15 border border-primary/30 flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]">call</span>
+              </div>
+              <div>
+                <span class="font-label-sm text-[10px] text-primary/80 uppercase tracking-wider block" data-i18n="contact_phone_label">PHONE</span>
+                <span class="font-code-md text-xs text-on-surface block">+213 551 37 75 47</span>
+                <span class="font-label-sm text-[10px] text-outline block">ENSIA · Algeria</span>
+              </div>
+            </div>
+
+            <a href="Malak Yasmine Mezigheche CV.pdf" target="_blank" download class="p-3.5 rounded-xl bg-gradient-to-br from-[#ffb7c5]/20 via-primary/15 to-[#181326] border border-[#ffb7c5]/40 hover:border-[#ffb7c5] transition-all flex items-center justify-between group shadow-[0_0_20px_rgba(255,183,197,0.12)] hover:shadow-[0_0_25px_rgba(255,183,197,0.3)]">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-[#ffb7c5] text-[#1a0f18] flex items-center justify-center font-bold shrink-0 group-hover:rotate-6 transition-transform">
+                  <span class="material-symbols-outlined text-[20px]">download</span>
+                </div>
+                <div>
+                  <span class="font-label-sm text-[10px] text-[#ffb7c5] uppercase tracking-wider block font-semibold">RESUME</span>
+                  <span class="font-code-md text-xs text-on-surface block" data-i18n="contact_cv_btn">Download CV (PDF)</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[#ffb7c5] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Simple Contact Form -->
+      <div class="lg:col-span-7 flex flex-col justify-between rounded-2xl bg-[#131020]/85 border border-[#ffb7c5]/25 p-space-lg backdrop-blur-md relative overflow-hidden">
+        
+        <div class="pointer-events-none absolute -top-10 -right-10 w-36 h-36 rounded-full bg-[#ffb7c5]/10 blur-2xl"></div>
+
+        <div>
+          <div class="flex items-center justify-between border-b border-[#ffb7c5]/20 pb-3 mb-space-md">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[#ffb7c5] text-[20px]">spa</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface" data-i18n="form_header">Send a Message</h3>
+            </div>
+          </div>
+
+          <form class="space-y-space-md" id="portal-form" onsubmit="handleInquirySubmit(event)">
+            
+            <!-- Topic Pills -->
+            <div>
+              <label class="font-label-sm text-label-sm text-[#ffb7c5] block mb-2 uppercase tracking-wider" data-i18n="form_intent_label">
+                Topic
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="intent-pills">
+                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-[#241726] border border-[#ffb7c5]/70 shadow-[0_0_15px_rgba(255,183,197,0.18)] cursor-pointer transition-all duration-300">
+                  <input checked="" class="accent-[#ffb7c5]" name="intent" onchange="updatePillStyles()" type="radio" value="Internship"/>
+                  <span class="font-label-sm text-xs text-[#ffb7c5] font-semibold" data-i18n="intent_research">Internship</span>
+                </label>
+                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-all duration-300">
+                  <input class="accent-[#ffb7c5]" name="intent" onchange="updatePillStyles()" type="radio" value="Research / Project"/>
+                  <span class="font-label-sm text-xs text-on-surface" data-i18n="intent_eng">Research / Project</span>
+                </label>
+                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-all duration-300">
+                  <input class="accent-[#ffb7c5]" name="intent" onchange="updatePillStyles()" type="radio" value="General"/>
+                  <span class="font-label-sm text-xs text-on-surface" data-i18n="intent_startup">General</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Name & Email -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+              <div>
+                <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_name_label" for="sender-name">
+                  Your Name
+                </label>
+                <input id="sender-name" name="name" type="text" required placeholder="Your name or organization" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/50"/>
+              </div>
+              <div>
+                <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_email_label" for="sender-email">
+                  Your Email
+                </label>
+                <input id="sender-email" name="email" type="email" required placeholder="name@company.com" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/50"/>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div>
+              <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_msg_label" for="sender-message">
+                Message
+              </label>
+              <textarea id="sender-message" name="message" rows="4" required placeholder="Write your message here..." class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/50 resize-y"></textarea>
+            </div>
+
+            <!-- Submit Button & Feedback -->
+            <div class="pt-1 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <button id="portal-submit-btn" type="submit" class="ripple-surface w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-[#ffb7c5] via-[#ff9eb5] to-primary text-[#1a0f18] font-label-lg text-label-lg font-bold tracking-wider uppercase shadow-[0_0_25px_rgba(255,183,197,0.35)] hover:shadow-[0_0_35px_rgba(255,183,197,0.6)] transition-all duration-300 flex items-center justify-center gap-2 hover:-translate-y-0.5 active:translate-y-0">
+                <span class="material-symbols-outlined text-[18px]">send</span>
+                <span data-i18n="form_submit_btn">Send Message</span>
+              </button>
+
+              <span class="font-code-md text-xs text-secondary-fixed hidden items-center gap-1.5" id="portal-feedback">
+                <span class="material-symbols-outlined text-[16px] text-[#ffb7c5]">local_florist</span>
+                <span data-i18n="form_success_msg">Opening your email client...</span>
+              </span>
+            </div>
+          </form>
+        </div>
+
+        <!-- Bottom Direct Links -->
+        <div class="mt-space-lg pt-space-md border-t border-[#ffb7c5]/20 flex flex-wrap items-center justify-between gap-4">
+          <span class="font-label-sm text-[11px] text-outline uppercase tracking-widest">Links</span>
+          <div class="flex flex-wrap items-center gap-space-md">
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-[#ffb7c5] transition-all duration-300 hover:scale-105" href="https://github.com/malakneedshelp" rel="noreferrer" target="_blank">
+              <span class="material-symbols-outlined text-[16px]">code</span> GitHub (malakneedshelp)
+            </a>
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all duration-300 hover:scale-105" href="mailto:malak.yasmine.mezigheche@ensia.edu.dz">
+              <span class="material-symbols-outlined text-[16px]">alternate_email</span> Email
+            </a>
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-all duration-300 hover:scale-105" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" download>
+              <span class="material-symbols-outlined text-[16px]">description</span> CV (PDF)
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+</div>
+<!-- Interactive Client-side Script for Skills Plate, Q&A, Language Switcher, Petals & Sakura Bonsai -->
+<script>
+  // 1. Contact Form & Sakura Bonsai Interaction
+  function updatePillStyles() {
+    const pills = document.querySelectorAll('#intent-pills .intent-pill');
+    pills.forEach(pill => {
+      const radio = pill.querySelector('input[type="radio"]');
+      const text = pill.querySelector('span');
+      if (radio && radio.checked) {
+        pill.className = "intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-[#241726] border border-[#ffb7c5]/70 shadow-[0_0_15px_rgba(255,183,197,0.18)] cursor-pointer transition-all duration-300";
+        if (text) text.className = "font-label-sm text-xs text-[#ffb7c5] font-semibold";
+      } else {
+        pill.className = "intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-all duration-300";
+        if (text) text.className = "font-label-sm text-xs text-on-surface";
       }
     });
-  </script>
-</body>
-</html>
+    if (typeof triggerSakuraBloomBurst === 'function') {
+      triggerSakuraBloomBurst(8);
+    }
+  }
+
+  function copyEmailAddress() {
+    const email = "malak.yasmine.mezigheche@ensia.edu.dz";
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email);
+    }
+    const btn = document.getElementById('copy-email-btn');
+    if (btn) {
+      const oldText = btn.textContent;
+      btn.textContent = "🌸 Copied!";
+      btn.className = "px-2.5 py-1 rounded-lg bg-[#ffb7c5] text-[#1a0f18] font-label-sm text-[11px] font-bold transition-all shrink-0";
+      if (typeof triggerSakuraBloomBurst === 'function') triggerSakuraBloomBurst(12);
+      setTimeout(() => {
+        btn.textContent = oldText;
+        btn.className = "px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-all shrink-0";
+      }, 2200);
+    }
+  }
+
+  function handleInquirySubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('portal-submit-btn');
+    const feedback = document.getElementById('portal-feedback');
+    const nameEl = document.getElementById('sender-name');
+    const emailEl = document.getElementById('sender-email');
+    const msgEl = document.getElementById('sender-message');
+    const intentRadio = document.querySelector('#intent-pills input[name="intent"]:checked');
+
+    const senderName = nameEl ? nameEl.value.trim() : 'Collaborator';
+    const senderEmail = emailEl ? emailEl.value.trim() : '';
+    const senderMsg = msgEl ? msgEl.value.trim() : '';
+    const intentVal = intentRadio ? intentRadio.value : 'Collaboration Inquiry';
+
+    if (typeof triggerSakuraBloomBurst === 'function') {
+      triggerSakuraBloomBurst(32);
+    }
+
+    if (btn) {
+      btn.disabled = true;
+      btn.innerHTML = `<span class="material-symbols-outlined animate-spin text-[18px]">local_florist</span> Sending...`;
+      setTimeout(() => {
+        btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">check_circle</span> Message Prepared`;
+        if (feedback) {
+          feedback.classList.remove('hidden');
+          feedback.classList.add('inline-flex', 'animate-pulse');
+        }
+        const subject = encodeURIComponent(`[Portfolio · ${intentVal}] from ${senderName}`);
+        const body = encodeURIComponent(`Hello Malak,\n\n${senderMsg}\n\n---\nFrom: ${senderName}\nEmail: ${senderEmail}\nTopic: ${intentVal}`);
+        window.location.href = `mailto:malak.yasmine.mezigheche@ensia.edu.dz?subject=${subject}&body=${body}`;
+        setTimeout(() => {
+          btn.disabled = false;
+        }, 2500);
+      }, 700);
+    }
+  }
+
+  // Golden Button Ripple Effect
+  document.addEventListener('click', function(e) {
+    const target = e.target.closest('.ripple-surface');
+    if (!target) return;
+    const rect = target.getBoundingClientRect();
+    const circle = document.createElement('span');
+    const diameter = Math.max(rect.width, rect.height);
+    const radius = diameter / 2;
+    circle.style.width = circle.style.height = `${diameter}px`;
+    circle.style.left = `${e.clientX - rect.left - radius}px`;
+    circle.style.top = `${e.clientY - rect.top - radius}px`;
+    circle.classList.add('gold-ripple');
+
+    const prevRipple = target.querySelector('.gold-ripple');
+    if (prevRipple) prevRipple.remove();
+    target.appendChild(circle);
+  });
+
+  // 5. Ambient Interactive Jasmine Canvas Particle System
+  
+  // =========================================================================
+  // KINTSUGI PLATE INTERACTIVE SKILL MATRIX
+  // =========================================================================
+  const PLATE_SKILLS_DATA = {
+    1: {
+      shard: "1 OF 6 · AI & MACHINE LEARNING",
+      level: "Core AI Skills",
+      title: "AI & Machine Learning",
+      desc: "Building smart models that detect risks, forecast demand, and assist users with everyday decisions.",
+      tags: ["Python", "Machine Learning", "Deep Learning (PyTorch)", "NLP"],
+      proofTitle: "Used In:",
+      proofDesc: "Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day attendance forecasting."
+    },
+    2: {
+      shard: "2 OF 6 · OPTIMISATION & DATA",
+      level: "Decision & Analytics",
+      title: "Optimisation & Data Analysis",
+      desc: "Solving route planning and resource problems under real-world constraints, paired with clear visual dashboards.",
+      tags: ["Optimisation", "Data Visualisation", "Data Mining", "Python"],
+      proofTitle: "Used In:",
+      proofDesc: "Drone Delivery Route Optimisation tested on 4,000+ real GPS points, coming within 8% of the ideal solution in a fraction of the time."
+    },
+    3: {
+      shard: "3 OF 6 · WEB & DATABASES",
+      level: "Web Development",
+      title: "Web Apps, Databases & Tools",
+      desc: "Designing and shipping practical web platforms from database structure to user interface and deployment.",
+      tags: ["Django", "React", "SQL", "Docker", "Git"],
+      proofTitle: "Used In:",
+      proofDesc: "CAAR IT Support Platform (built in 23 working days with an AI fix assistant) and Atidal Travel Agency booking interface."
+    },
+    4: {
+      shard: "4 OF 6 · MOBILE APPS",
+      level: "Product & Mobile",
+      title: "Mobile App Design & Development",
+      desc: "Taking a mobile product from early concept and user flows to a working cross-platform app.",
+      tags: ["Flutter", "App Design", "Smart Matching", "Mobile UI"],
+      proofTitle: "Used In:",
+      proofDesc: "Navigui (Co-founder & CEO, 2025 – present), connecting users through profiles and smart matching."
+    },
+    5: {
+      shard: "5 OF 6 · PEOPLE & LEADERSHIP",
+      level: "Collaboration & Writing",
+      title: "Leadership & Communication",
+      desc: "Leading teams, coordinating closely with stakeholders, and translating technical work clearly for non-technical users.",
+      tags: ["Leadership", "Teamwork", "Explaining Technical Work", "Documentation"],
+      proofTitle: "Used In:",
+      proofDesc: "Daily check-ins, final demo, and user/deployment guides at CAAR, plus leading Navigui from idea to working product."
+    },
+    6: {
+      shard: "6 OF 6 · EDUCATION & LANGUAGES",
+      level: "ENSIA · Algeria",
+      title: "Education & Languages",
+      desc: "Engineering Cycle in Artificial Intelligence (Bac+5) at ENSIA (2022 – present), following a Baccalauréat in Mathematics (Very Good, 2022).",
+      tags: ["Arabic (Native)", "English (Fluent)", "French (B2)", "Human-Computer Interaction", "Mobile Robotics", "Software Engineering"],
+      proofTitle: "ENSIA Coursework:",
+      proofDesc: "Machine Learning, Deep Learning, NLP, Optimisation, Mobile Robotics, Human-Computer Interaction, Wireless Networks, Data Mining, Software Engineering."
+    }
+  };
+
+  function selectPlatePiece(id) {
+    const data = PLATE_SKILLS_DATA[id];
+    if (!data) return;
+
+    // Update active shard button styles
+    for (let i = 1; i <= 6; i++) {
+      const btn = document.getElementById('btn-shard-' + i);
+      if (btn) {
+        if (i === id) {
+          btn.className = "px-3 py-1 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold shadow-[0_0_12px_rgba(242,202,80,0.4)] transition-all";
+        } else {
+          btn.className = "px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-all";
+        }
+      }
+    }
+
+    // Update Card Contents with smooth fade
+    const card = document.getElementById('skill-display-card');
+    if (card) {
+      card.style.opacity = '0.7';
+      card.style.transform = 'translateY(2px)';
+      setTimeout(() => {
+        document.getElementById('skill-shard-id').textContent = data.shard;
+        document.getElementById('skill-level').textContent = data.level;
+        document.getElementById('skill-title').textContent = data.title;
+        document.getElementById('skill-desc').textContent = data.desc;
+        document.getElementById('skill-proof-title').textContent = data.proofTitle;
+        document.getElementById('skill-proof-desc').textContent = data.proofDesc;
+        
+        // Render tags
+        const tagsContainer = document.getElementById('skill-tags');
+        if (tagsContainer) {
+          tagsContainer.innerHTML = data.tags.map(t => 
+            `<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary border border-primary/20 text-label-sm font-label-sm font-mono shadow-sm">${t}</span>`
+          ).join('');
+        }
+        
+        card.style.opacity = '1';
+        card.style.transform = 'translateY(0)';
+      }, 120);
+    }
+  }
+
+
+  
+  // =========================================================================
+  // MULTI-LANGUAGE TRANSLATION SYSTEM (ENGLISH / FRANÇAIS / العربية)
+  // =========================================================================
+  let currentLang = 'en';
+
+  const I18N_DICT = {
+    en: {
+      header_sub: "AI Engineering Student · ENSIA",
+      nav_tech: "Skills",
+      nav_lab: "AI Projects",
+      nav_sys: "Experience & Apps",
+      nav_recruiter: "Quick Q&amp;A",
+      nav_contact: "Contact",
+      hero_badge: "MALAK YASMINE MEZIGHECHE · 4th-Year AI Engineering Student · ENSIA",
+      hero_title: "Turning Real Problems Into <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>Working Solutions.</span>",
+      hero_prose: "Fourth-year AI engineering student at <span class='text-primary font-medium'>ENSIA</span> with a strong interest in human-centered AI, interdisciplinary research, and socially impactful technology — building everything from smart prediction tools to mobile and web apps.",
+      hero_btn_explore: "View Projects",
+      hero_btn_qa: "Ask Quick Q&amp;A",
+      hero_btn_plate: "Explore Skills",
+      card1_label: "Education",
+      card1_sub: "ENSIA · 2022 – Present",
+      card1_desc: "Engineering Cycle in Artificial Intelligence (Bac+5), following a Baccalauréat in Mathematics (Very Good, 2022).",
+      card2_label: "Internship",
+      card2_sub: "CAAR · Sept – Oct 2026",
+      card2_desc: "Built an internal IT support web platform with an AI fix-suggestion assistant in 23 working days.",
+      card3_label: "Leadership",
+      card3_sub: "Navigui · Co-founder &amp; CEO",
+      card3_desc: "Leading the design and development of a mobile app connecting users through profiles and smart matching.",
+      skills_tag: "Interactive Skill Plate",
+      skills_title: "Skills, Education &amp; Tools",
+      skills_hint: "Hover or click any piece on the plate (or choose a category below) to view details from my CV.",
+      projects_tag: "Academic &amp; AI Projects",
+      projects_title: "AI &amp; Data Projects",
+      projects_sub: "Practical machine learning, optimisation, and forecasting projects built at ENSIA.",
+      exp_tag: "Work Experience &amp; Software Apps",
+      exp_title: "Real-World Experience &amp; Apps",
+      exp_badge: "Internship · Startup · Freelance",
+      recruiter_tag: "Quick Answers",
+      recruiter_title: "Ask About My Background",
+      recruiter_status: "Answers Based on My CV",
+      qa_header: "Quick CV Assistant",
+      qa_quick_prompts: "Common Questions (Click to Ask):",
+      q_why_hire: "Profile Summary",
+      q_caar: "CAAR Internship",
+      q_navigui: "Navigui Mobile App",
+      q_drone: "Drone Route Optimisation",
+      q_stack: "Skills &amp; Languages",
+      q_contact: "Contact &amp; CV",
+      bot_greeting_title: "Hello! Ask me anything about Malak's CV.",
+      bot_greeting_body: "Choose a topic above or type a question below about Malak's education at ENSIA, her CAAR IT internship, Navigui, AI projects, skills, or availability.",
+      contact_tag: "Get in Touch",
+      contact_title: "Open to Meaningful Internships &amp; Collaborations.",
+      contact_subtitle: "Looking for an internship where I can apply my AI and software skills, collaborate across disciplines, and grow through impactful work.",
+      bonsai_bloom_btn: "Rustle Petals",
+      bonsai_hint: "✨ Hover or click canopy to shed sakura blossoms",
+      contact_email_label: "EMAIL",
+      contact_phone_label: "PHONE &amp; LINKS",
+      contact_cv_btn: "Download CV (PDF)",
+      form_header: "Send a Message",
+      form_intent_label: "1. Topic",
+      intent_research: "Internship",
+      intent_eng: "Project / Collaboration",
+      intent_startup: "Navigui / General",
+      form_name_label: "Your Name",
+      form_email_label: "Your Email",
+      form_msg_label: "Message",
+      form_petal_note: "🌸 Typing rustles the sakura leaves",
+      form_submit_btn: "Send Message",
+      form_success_msg: "Message prepared — opening your email app..."
+    },
+    fr: {
+      header_sub: "Étudiante Ingénieure en IA · ENSIA",
+      nav_tech: "Compétences",
+      nav_lab: "Projets IA",
+      nav_sys: "Expérience &amp; Apps",
+      nav_recruiter: "Questions Rapides",
+      nav_contact: "Contact",
+      hero_badge: "MALAK YASMINE MEZIGHECHE · 4ème Année Génie IA · ENSIA",
+      hero_title: "Transformer des Problèmes Réels en <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>Solutions Concrètes.</span>",
+      hero_prose: "Étudiante en 4ème année d'ingénierie en intelligence artificielle à l'<span class='text-primary font-medium'>ENSIA</span>, passionnée par l'IA centrée sur l'humain, la recherche interdisciplinaire et la technologie à impact social — des outils de prédiction aux applications mobiles et web.",
+      hero_btn_explore: "Voir les Projets",
+      hero_btn_qa: "Questions Rapides",
+      hero_btn_plate: "Explorer les Compétences",
+      card1_label: "Formation",
+      card1_sub: "ENSIA · 2022 – Présent",
+      card1_desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5), après un Baccalauréat Mathématiques (Mention Très Bien, 2022).",
+      card2_label: "Stage",
+      card2_sub: "CAAR · Sept – Oct 2026",
+      card2_desc: "Création d'une plateforme web de support IT avec assistant IA de suggestions en 23 jours ouvrables.",
+      card3_label: "Leadership",
+      card3_sub: "Navigui · Co-fondatrice &amp; CEO",
+      card3_desc: "Direction de la conception et du développement d'une application mobile de mise en relation intelligente.",
+      skills_tag: "Assiette Interactive des Compétences",
+      skills_title: "Compétences, Formation &amp; Outils",
+      skills_hint: "Survolez ou cliquez sur une pièce de l'assiette (ou choisissez une catégorie ci-dessous) pour voir les détails du CV.",
+      projects_tag: "Projets Académiques &amp; IA",
+      projects_title: "Projets IA &amp; Données",
+      projects_sub: "Projets concrets en apprentissage automatique, optimisation et prévision réalisés à l'ENSIA.",
+      exp_tag: "Expérience &amp; Applications",
+      exp_title: "Expérience Terrain &amp; Applications",
+      exp_badge: "Stage · Startup · Freelance",
+      recruiter_tag: "Réponses Rapides",
+      recruiter_title: "Questions sur Mon Parcours",
+      recruiter_status: "Réponses Basées sur Mon CV",
+      qa_header: "Assistant CV Rapide",
+      qa_quick_prompts: "Questions Fréquentes (Cliquez pour demander) :",
+      q_why_hire: "Résumé du Profil",
+      q_caar: "Stage chez CAAR",
+      q_navigui: "Application Navigui",
+      q_drone: "Optimisation de Drones",
+      q_stack: "Compétences &amp; Langues",
+      q_contact: "Contact &amp; CV",
+      bot_greeting_title: "Bonjour ! Posez-moi vos questions sur le CV de Malak.",
+      bot_greeting_body: "Choisissez un sujet ci-dessus ou posez une question ci-dessous concernant sa formation à l'ENSIA, son stage chez CAAR, Navigui, ses projets IA ou sa disponibilité.",
+      contact_tag: "Contact",
+      contact_title: "Ouverte aux Stages &amp; Collaborations Utiles.",
+      contact_subtitle: "À la recherche d'un stage pour mettre en pratique mes compétences en IA et développement, collaborer entre disciplines et contribuer à des projets utiles.",
+      bonsai_bloom_btn: "Effleurer le Bonsaï",
+      bonsai_hint: "✨ Survolez ou cliquez sur le feuillage pour faire tomber des pétales",
+      contact_email_label: "EMAIL",
+      contact_phone_label: "TÉLÉPHONE &amp; LIENS",
+      contact_cv_btn: "Télécharger le CV (PDF)",
+      form_header: "Envoyer un Message",
+      form_intent_label: "1. Sujet",
+      intent_research: "Stage",
+      intent_eng: "Projet / Collaboration",
+      intent_startup: "Navigui / Général",
+      form_name_label: "Votre Nom",
+      form_email_label: "Votre Email",
+      form_msg_label: "Message",
+      form_petal_note: "🌸 Écrire fait doucement bruisser le bonsaï",
+      form_submit_btn: "Envoyer le Message",
+      form_success_msg: "Message prêt — ouverture de votre messagerie..."
+    },
+    ar: {
+      header_sub: "طالبة هندسة ذكاء اصطناعي · ENSIA",
+      nav_tech: "المهارات",
+      nav_lab: "مشاريع الذكاء الاصطناعي",
+      nav_sys: "الخبرة والتطبيقات",
+      nav_recruiter: "أسئلة سريعة",
+      nav_contact: "تواصل",
+      hero_badge: "ملاك ياسمين مزيغش · السنة الرابعة هندسة ذكاء اصطناعي · ENSIA",
+      hero_title: "تحويل المشكلات الواقعية إلى <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>حلول عملية فعالة.</span>",
+      hero_prose: "طالبة في السنة الرابعة في هندسة الذكاء الاصطناعي بالمدرسة الوطنية العليا (<span class='text-primary font-medium'>ENSIA</span>)، مهتمة بالذكاء الاصطناعي المتمحور حول الإنسان، البحث متعدد التخصصات، والتقنية ذات الأثر الاجتماعي — من أدوات التنبؤ إلى تطبيقات الهاتف والويب.",
+      hero_btn_explore: "عرض المشاريع",
+      hero_btn_qa: "أسئلة سريعة",
+      hero_btn_plate: "استكشاف المهارات",
+      card1_label: "التكوين",
+      card1_sub: "ENSIA · 2022 – الآن",
+      card1_desc: "تكوين مهندس دولة في الذكاء الاصطناعي (باكالوريا+5)، بعد بكالوريا رياضيات بتقدير جيد جدًا (2022).",
+      card2_label: "التربص",
+      card2_sub: "CAAR · سبتمبر – أكتوبر 2026",
+      card2_desc: "بناء منصة ويب للدعم التقني مزودة بمساعد ذكاء اصطناعي يقترح الحلول خلال 23 يوم عمل.",
+      card3_label: "القيادة",
+      card3_sub: "Navigui · شريكة مؤسسة ومديرة",
+      card3_desc: "قيادة تصميم وتطوير تطبيق هاتف يربط المستخدمين عبر الملفات الشخصية والمطابقة الذكية.",
+      skills_tag: "لوحة المهارات التفاعلية",
+      skills_title: "المهارات، التكوين والأدوات",
+      skills_hint: "مرّر المؤشر أو اضغط على أي قطعة من اللوحة (أو اختر فئة أدناه) لعرض تفاصيل السيرة الذاتية.",
+      projects_tag: "المشاريع الأكاديمية والذكاء الاصطناعي",
+      projects_title: "مشاريع الذكاء الاصطناعي والبيانات",
+      projects_sub: "مشاريع تطبيقية في التعلم الآلي، الاستمثال والتنبؤ تم إنجازها في ENSIA.",
+      exp_tag: "الخبرة العملية والتطبيقات",
+      exp_title: "الخبرة المهنية وتطبيقات الويب والهاتف",
+      exp_badge: "تربص · شركة ناشئة · عمل حر",
+      recruiter_tag: "إجابات سريعة",
+      recruiter_title: "اسأل عن مساري المهني",
+      recruiter_status: "إجابات مستمدة من السيرة الذاتية",
+      qa_header: "مساعد السيرة الذاتية",
+      qa_quick_prompts: "أسئلة شائعة (اضغط للسؤال):",
+      q_why_hire: "ملخص الملف",
+      q_caar: "تربص شركة CAAR",
+      q_navigui: "تطبيق Navigui",
+      q_drone: "توجيه طائرات التوصيل",
+      q_stack: "المهارات واللغات",
+      q_contact: "التواصل والسيرة الذاتية",
+      bot_greeting_title: "مرحبًا! اسألني أي شيء عن السيرة الذاتية لملاك.",
+      bot_greeting_body: "اختر سؤالًا أعلاه أو اكتب سؤالك أدناه حول الدراسة في ENSIA، التربص في CAAR، مشروع Navigui، مشاريع الذكاء الاصطناعي أو المهارات.",
+      contact_tag: "تواصل معي",
+      contact_title: "منفتحة لفرص التربص والتعاون الهادف.",
+      contact_subtitle: "أبحث عن تربص لتطبيق مهاراتي في الذكاء الاصطناعي والبرمجة، والتعاون عبر التخصصات، والمساهمة في مشاريع ذات قيمة حقيقية.",
+      bonsai_bloom_btn: "تحريك البتلات",
+      bonsai_hint: "✨ مرّر المؤشر على الأغصان لتساقط بتلات الساكورا",
+      contact_email_label: "البريد الإلكتروني",
+      contact_phone_label: "الهاتف والروابط",
+      contact_cv_btn: "تحميل السيرة الذاتية (PDF)",
+      form_header: "إرسال رسالة",
+      form_intent_label: "1. الموضوع",
+      intent_research: "فرصة تربص",
+      intent_eng: "مشروع / تعاون",
+      intent_startup: "Navigui / عام",
+      form_name_label: "الاسم",
+      form_email_label: "البريد الإلكتروني",
+      form_msg_label: "الرسالة",
+      form_petal_note: "🌸 الكتابة تحرك أوراق الساكورا بلطف",
+      form_submit_btn: "إرسال الرسالة",
+      form_success_msg: "تم تجهيز الرسالة — جاري فتح البريد..."
+    }
+  };
+
+  function setLanguage(lang) {
+    if (!I18N_DICT[lang]) return;
+    currentLang = lang;
+    localStorage.setItem('malak_portfolio_lang', lang);
+
+    // Update active button classes in language switch group
+    ['en', 'fr', 'ar'].forEach(l => {
+      const btn = document.getElementById('btn-lang-' + l);
+      if (btn) {
+        if (l === lang) {
+          btn.className = "px-2 py-0.5 rounded text-[11px] font-semibold bg-primary text-on-primary shadow-sm transition-all";
+        } else {
+          btn.className = "px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-all";
+        }
+      }
+    });
+
+    // Update RTL/LTR
+    const mainEl = document.querySelector('main');
+    if (lang === 'ar') {
+      if (mainEl) mainEl.setAttribute('dir', 'rtl');
+      document.documentElement.lang = 'ar';
+    } else {
+      if (mainEl) mainEl.setAttribute('dir', 'ltr');
+      document.documentElement.lang = lang;
+    }
+
+    // Update i18n data elements
+    const dict = I18N_DICT[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key]) {
+        el.innerHTML = dict[key];
+      }
+    });
+  }
+
+  // =========================================================================
+  // RECRUITER Q&A RAG / INTELLIGENCE ENGINE
+  // =========================================================================
+  const RECRUITER_KNOWLEDGE = {
+    why_hire: {
+      en: "<b>Profile Summary — Malak Yasmine Mezigheche:</b><br>" +
+          "• <b>Education</b>: 4th-year AI engineering student at ENSIA (Engineering Cycle Bac+5, 2022–present); Baccalauréat in Mathematics with Very Good distinction (2022).<br>" +
+          "• <b>Mindset</b>: Interested in human-centered AI, interdisciplinary research, and socially impactful technology.<br>" +
+          "• <b>Practical Experience</b>: Built an IT support platform with an AI fix assistant during an internship at CAAR, and leads the Navigui mobile app as Co-founder &amp; CEO.<br>" +
+          "• <b>Languages</b>: Arabic (native), English (fluent), French (B2).",
+      fr: "<b>Résumé du Profil — Malak Yasmine Mezigheche :</b><br>" +
+          "• <b>Formation</b> : Étudiante en 4ème année d'ingénierie en IA à l'ENSIA (Bac+5, 2022–présent) ; Baccalauréat Mathématiques mention Très Bien (2022).<br>" +
+          "• <b>Approche</b> : Passionnée par l'IA centrée sur l'humain, la recherche interdisciplinaire et la technologie à impact social.<br>" +
+          "• <b>Expérience concrète</b> : A développé une plateforme de support IT avec assistant IA chez CAAR, et co-dirige l'application mobile Navigui.<br>" +
+          "• <b>Langues</b> : Arabe (natif), Anglais (courant), Français (B2).",
+      ar: "<b>ملخص الملف — ملاك ياسمين مزيغش:</b><br>" +
+          "• <b>التكوين</b>: طالبة في السنة الرابعة بهندسة الذكاء الاصطناعي في ENSIA (2022–الآن)، بكالوريا رياضيات بتقدير جيد جدًا (2022).<br>" +
+          "• <b>التوجه</b>: مهتمة بالذكاء الاصطناعي المتمحور حول الإنسان والبحث متعدد التخصصات والتقنية ذات الأثر الاجتماعي.<br>" +
+          "• <b>الخبرة</b>: طورت منصة دعم تقني مع مساعد ذكاء اصطناعي في شركة CAAR، وتقود تطبيق Navigui كشريكة مؤسسة ومديرة تنفيذية.<br>" +
+          "• <b>اللغات</b>: العربية (لغة أم)، الإنجليزية (بطلاقة)، الفرنسية (B2)."
+    },
+    caar_internship: {
+      en: "<b>IT Support Platform — Intern at CAAR (Sept – Oct 2026):</b><br>" +
+          "• Built a web platform with one teammate to replace email-based IT support so staff can clearly report, track, and resolve problems.<br>" +
+          "• Added an AI assistant that suggests how technicians can fix each request.<br>" +
+          "• Worked closely with the IT team through daily check-ins, gave a final demo, and wrote user and deployment guides — all within 23 working days.",
+      fr: "<b>Plateforme de Support IT — Stage chez CAAR (Sept – Oct 2026) :</b><br>" +
+          "• Conception en binôme d'une plateforme web remplaçant le support IT par email pour signaler, suivre et résoudre les incidents clairement.<br>" +
+          "• Intégration d'un assistant IA suggérant des solutions aux techniciens pour chaque demande.<br>" +
+          "• Points quotidiens avec l'équipe IT, démonstration finale et rédaction des guides utilisateur et de déploiement en 23 jours ouvrables.",
+      ar: "<b>منصة الدعم التقني — تربص في شركة CAAR (سبتمبر – أكتوبر 2026):</b><br>" +
+          "• بناء منصة ويب بالتعاون مع زميل لتحل محل طلبات البريد الإلكتروني، مما أتاح متابعة المشاكل وحلها بوضوح.<br>" +
+          "• إضافة مساعد ذكاء اصطناعي يقترح حلولًا للتقنيين لكل طلب.<br>" +
+          "• العمل اليومي مع فريق تقنية المعلومات وتقديم عرض نهائي وكتابة أدلة الاستخدام والنشر خلال 23 يوم عمل."
+    },
+    navigui_startup: {
+      en: "<b>Navigui — Mobile App (Co-founder &amp; CEO, 2025 – present):</b><br>" +
+          "• Leading the design and development of a mobile app (built with Flutter) that connects users through profiles and smart matching.<br>" +
+          "• Driving the product from initial idea to a working version.",
+      fr: "<b>Navigui — Application Mobile (Co-fondatrice &amp; CEO, 2025 – présent) :</b><br>" +
+          "• Direction de la conception et du développement d'une application mobile (Flutter) mettant en relation les utilisateurs via des profils et une mise en relation intelligente.<br>" +
+          "• Pilotage du produit de l'idée initiale jusqu'à une version fonctionnelle.",
+      ar: "<b>Navigui — تطبيق هاتف (شريكة مؤسسة ومديرة تنفيذية، 2025 – الآن):</b><br>" +
+          "• قيادة تصميم وتطوير تطبيق هاتف باستخدام Flutter يربط المستخدمين عبر الملفات الشخصية والمطابقة الذكية.<br>" +
+          "• نقل المشروع من الفكرة الأولى إلى نسخة عملية."
+    },
+    drone_optimization: {
+      en: "<b>Drone Delivery Route Optimisation (ENSIA Project, 2025):</b><br>" +
+          "• Planned efficient delivery routes for drone fleets under real-world limits (load, battery, and no-fly zones).<br>" +
+          "• Tested on 4,000+ real GPS points; the best method came within 8% of the ideal solution in a fraction of the time.",
+      fr: "<b>Optimisation de Tournées de Drones (Projet ENSIA, 2025) :</b><br>" +
+          "• Planification de tournées efficaces sous contraintes réelles (charge, batterie, zones interdites).<br>" +
+          "• Testé sur plus de 4 000 points GPS réels : la meilleure méthode atteint moins de 8% de la solution idéale en une fraction du temps.",
+      ar: "<b>تحسين مسارات طائرات التوصيل (مشروع ENSIA، 2025):</b><br>" +
+          "• تخطيط مسارات فعالة لأساطيل الطائرات وفق قيود واقعية (الحمولة، البطارية، ومناطق حظر الطيران).<br>" +
+          "• تم الاختبار على أكثر من 4000 نقطة GPS حقيقية، وحققت أفضل طريقة دقة ضمن 8% من الحل المثالي في جزء بسيط من الوقت."
+    },
+    stack_skills: {
+      en: "<b>Skills &amp; Languages (from CV):</b><br>" +
+          "• <b>AI &amp; Data</b>: Python, Machine Learning, Deep Learning (PyTorch), optimisation, data visualisation.<br>" +
+          "• <b>Software</b>: Mobile apps (Flutter), web (React, Django), databases (SQL), Docker, Git.<br>" +
+          "• <b>Personal</b>: Leadership, teamwork, explaining technical work to non-technical users, documentation.<br>" +
+          "• <b>Languages</b>: Arabic (native), English (fluent), French (B2).",
+      fr: "<b>Compétences &amp; Langues (CV) :</b><br>" +
+          "• <b>IA &amp; Données</b> : Python, Machine Learning, Deep Learning (PyTorch), optimisation, visualisation de données.<br>" +
+          "• <b>Logiciel</b> : Applications mobiles (Flutter), web (React, Django), bases de données (SQL), Docker, Git.<br>" +
+          "• <b>Humain</b> : Leadership, travail d'équipe, vulgarisation technique auprès d'utilisateurs non-techniques, documentation.<br>" +
+          "• <b>Langues</b> : Arabe (natif), Anglais (courant), Français (B2).",
+      ar: "<b>المهارات واللغات:</b><br>" +
+          "• <b>الذكاء الاصطناعي والبيانات</b>: Python، التعلم الآلي، التعلم العميق (PyTorch)، الاستمثال، وتصوير البيانات.<br>" +
+          "• <b>البرمجيات</b>: تطبيقات الهاتف (Flutter)، الويب (React، Django)، قواعد البيانات (SQL)، Docker، Git.<br>" +
+          "• <b>المهارات الشخصية</b>: القيادة، العمل الجماعي، تبسيط المواضيع التقنية، وكتابة التوثيق.<br>" +
+          "• <b>اللغات</b>: العربية (لغة أم)، الإنجليزية (بطلاقة)، الفرنسية (B2)."
+    },
+    contact_availability: {
+      en: "<b>Contact &amp; CV:</b><br>" +
+          "• <b>Status</b>: Seeking an internship to apply AI and software skills, collaborate across disciplines, and contribute to meaningful projects.<br>" +
+          "• <b>Email</b>: <a href='mailto:malak.yasmine.mezigheche@ensia.edu.dz' class='text-primary underline'>malak.yasmine.mezigheche@ensia.edu.dz</a><br>" +
+          "• <b>Phone</b>: +213 551 37 75 47<br>" +
+          "• <b>GitHub</b>: <a href='https://github.com/malakneedshelp' target='_blank' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
+          "• <b>CV</b>: <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' class='text-primary underline'>Malak Yasmine Mezigheche CV.pdf</a>",
+      fr: "<b>Contact &amp; CV :</b><br>" +
+          "• <b>Statut</b> : À la recherche d'un stage pour appliquer mes compétences, collaborer entre disciplines et contribuer à des projets utiles.<br>" +
+          "• <b>Email</b> : <a href='mailto:malak.yasmine.mezigheche@ensia.edu.dz' class='text-primary underline'>malak.yasmine.mezigheche@ensia.edu.dz</a><br>" +
+          "• <b>Téléphone</b> : +213 551 37 75 47<br>" +
+          "• <b>GitHub</b> : <a href='https://github.com/malakneedshelp' target='_blank' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
+          "• <b>CV</b> : <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' class='text-primary underline'>Malak Yasmine Mezigheche CV.pdf</a>",
+      ar: "<b>معلومات التواصل والسيرة الذاتية:</b><br>" +
+          "• <b>الحالة</b>: أبحث عن تربص لتطبيق مهاراتي والمساهمة في مشاريع هادفة.<br>" +
+          "• <b>البريد</b>: <a href='mailto:malak.yasmine.mezigheche@ensia.edu.dz' class='text-primary underline'>malak.yasmine.mezigheche@ensia.edu.dz</a><br>" +
+          "• <b>الهاتف</b>: +213 551 37 75 47<br>" +
+          "• <b>GitHub</b>: <a href='https://github.com/malakneedshelp' target='_blank' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
+          "• <b>السيرة الذاتية</b>: <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' class='text-primary underline'>Malak Yasmine Mezigheche CV.pdf</a>"
+    }
+  };
+
+  function askRecruiterQ(key) {
+    const entry = RECRUITER_KNOWLEDGE[key];
+    if (!entry) return;
+    const answer = entry[currentLang] || entry['en'];
+    
+    const questions = {
+      why_hire: { en: "Tell me about Malak's background.", fr: "Présentez le profil de Malak.", ar: "أخبرني عن ملف ملاك." },
+      caar_internship: { en: "What did she build during her CAAR internship?", fr: "Qu'a-t-elle réalisé durant son stage chez CAAR ?", ar: "ماذا أنجزت خلال تربص شركة CAAR؟" },
+      navigui_startup: { en: "What is Navigui?", fr: "Qu'est-ce que Navigui ?", ar: "ما هو تطبيق Navigui؟" },
+      drone_optimization: { en: "Tell me about the Drone Delivery Route Optimisation project.", fr: "Parlez-moi du projet d'optimisation de tournées de drones.", ar: "أخبرني عن مشروع توجيه طائرات التوصيل." },
+      stack_skills: { en: "What skills and languages does she have?", fr: "Quelles sont ses compétences et langues ?", ar: "ما هي مهاراتها ولغاتها؟" },
+      contact_availability: { en: "How can I contact her or download her CV?", fr: "Comment la contacter ou télécharger son CV ?", ar: "كيف يمكن التواصل معها أو تحميل سيرتها الذاتية؟" }
+    };
+
+    const qText = (questions[key] && questions[key][currentLang]) ? questions[key][currentLang] : key;
+    postRecruiterMessage(qText, answer);
+  }
+
+  function handleRecruiterSubmit(e) {
+    e.preventDefault();
+    const input = document.getElementById('recruiter-input');
+    if (!input || !input.value.trim()) return;
+    const query = input.value.trim().toLowerCase();
+    input.value = '';
+
+    let matchedKey = 'why_hire';
+    if (query.includes('caar') || query.includes('stage') || query.includes('internship') || query.includes('assurance') || query.includes('insurance') || query.includes('support') || query.includes('تربص')) {
+      matchedKey = 'caar_internship';
+    } else if (query.includes('navigui') || query.includes('startup') || query.includes('ceo') || query.includes('mobile') || query.includes('flutter') || query.includes('app')) {
+      matchedKey = 'navigui_startup';
+    } else if (query.includes('drone') || query.includes('route') || query.includes('gps') || query.includes('optim') || query.includes('tournée') || query.includes('طائرات')) {
+      matchedKey = 'drone_optimization';
+    } else if (query.includes('skill') || query.includes('compétence') || query.includes('python') || query.includes('django') || query.includes('react') || query.includes('pytorch') || query.includes('docker') || query.includes('sql') || query.includes('lang') || query.includes('مهار')) {
+      matchedKey = 'stack_skills';
+    } else if (query.includes('contact') || query.includes('email') || query.includes('phone') || query.includes('téléphone') || query.includes('cv') || query.includes('resume') || query.includes('disponible') || query.includes('available') || query.includes('تواصل')) {
+      matchedKey = 'contact_availability';
+    } else if (query.includes('ensia') || query.includes('school') || query.includes('education') || query.includes('formation') || query.includes('bac') || query.includes('دراسة')) {
+      matchedKey = 'why_hire';
+    }
+
+    const entry = RECRUITER_KNOWLEDGE[matchedKey];
+    const answer = entry[currentLang] || entry['en'];
+    postRecruiterMessage(query, answer);
+  }
+
+  function postRecruiterMessage(question, answerHtml) {
+    const history = document.getElementById('recruiter-chat-history');
+    if (!history) return;
+
+    const userBubble = document.createElement('div');
+    userBubble.className = "flex items-start justify-end gap-2 text-right";
+    userBubble.innerHTML = `
+      <div class="bg-primary/20 border border-primary/40 rounded-xl p-2.5 text-primary font-code-md text-[13px] max-w-[85%]">
+        ${question}
+      </div>
+      <div class="w-6 h-6 rounded-full bg-secondary/30 text-secondary flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">👤</div>
+    `;
+    history.appendChild(userBubble);
+
+    setTimeout(() => {
+      const botBubble = document.createElement('div');
+      botBubble.className = "flex items-start gap-2.5";
+      botBubble.innerHTML = `
+        <div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">M</div>
+        <div class="bg-surface-container-high/90 rounded-xl p-3 border border-primary/30 text-on-surface leading-relaxed max-w-[90%] shadow-sm">
+          ${answerHtml}
+        </div>
+      `;
+      history.appendChild(botBubble);
+      history.scrollTop = history.scrollHeight;
+    }, 180);
+
+    history.scrollTop = history.scrollHeight;
+  }
+
+
+  function initJasmineAmbientCanvas() {
+    const canvas = document.getElementById('petal-ambient-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let width = canvas.width = window.innerWidth;
+    let height = canvas.height = window.innerHeight;
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    });
+
+    let mouse = { x: -1000, y: -1000, speedX: 0, speedY: 0 };
+    let lastMouse = { x: 0, y: 0 };
+
+    window.addEventListener('mousemove', (e) => {
+      mouse.speedX = (e.clientX - lastMouse.x) * 0.1;
+      mouse.speedY = (e.clientY - lastMouse.y) * 0.1;
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+      lastMouse.x = e.clientX;
+      lastMouse.y = e.clientY;
+    });
+
+    const numPetals = 38;
+    const petals = [];
+
+    class JasminePetal {
+      constructor() {
+        this.reset(true);
+      }
+
+      reset(initial = false) {
+        // Spawn petals preferentially along the margins & gutters (around text)
+        const spawnOnMargin = Math.random() < 0.75;
+        if (spawnOnMargin) {
+          this.x = Math.random() < 0.5 ? Math.random() * (width * 0.22) : (width * 0.78) + Math.random() * (width * 0.22);
+        } else {
+          this.x = Math.random() * width;
+        }
+        this.y = initial ? Math.random() * height : -20;
+        this.size = 5 + Math.random() * 8;
+        this.speedY = 0.4 + Math.random() * 0.7;
+        this.speedX = -0.2 + Math.random() * 0.4;
+        this.rotation = Math.random() * Math.PI * 2;
+        this.rotSpeed = (Math.random() - 0.5) * 0.025;
+        this.swayAngle = Math.random() * Math.PI * 2;
+        this.swaySpeed = 0.015 + Math.random() * 0.02;
+        this.opacity = 0.12 + Math.random() * 0.35; // Soft delicate transparency
+        const colors = [
+          'rgba(255, 255, 250, ',
+          'rgba(242, 248, 245, ',
+          'rgba(170, 206, 191, ',
+          'rgba(242, 202, 80, '
+        ];
+        this.colorBase = colors[Math.floor(Math.random() * colors.length)];
+      }
+
+      update() {
+        this.swayAngle += this.swaySpeed;
+        this.x += this.speedX + Math.sin(this.swayAngle) * 0.6;
+        this.y += this.speedY;
+        this.rotation += this.rotSpeed;
+
+        // Interactive cursor breeze reaction
+        const dx = this.x - mouse.x;
+        const dy = this.y - mouse.y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 120) {
+          const force = (120 - dist) / 120;
+          this.x += (dx / dist) * force * 3;
+          this.y += (dy / dist) * force * 3;
+          this.rotation += force * 0.1;
+        }
+
+        if (this.y > height + 20 || this.x < -30 || this.x > width + 30) {
+          this.reset(false);
+        }
+      }
+
+      draw() {
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.rotation);
+        ctx.fillStyle = this.colorBase + this.opacity + ')';
+        ctx.shadowColor = 'rgba(242, 202, 80, 0.25)';
+        ctx.shadowBlur = 4;
+
+        // Draw delicate curved jasmine petal geometry
+        ctx.beginPath();
+        ctx.moveTo(0, -this.size);
+        ctx.quadraticCurveTo(this.size * 0.6, -this.size * 0.3, this.size * 0.35, this.size * 0.6);
+        ctx.quadraticCurveTo(0, this.size, -this.size * 0.35, this.size * 0.6);
+        ctx.quadraticCurveTo(-this.size * 0.6, -this.size * 0.3, 0, -this.size);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.restore();
+      }
+    }
+
+    for (let i = 0; i < numPetals; i++) {
+      petals.push(new JasminePetal());
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+      for (let i = 0; i < petals.length; i++) {
+        petals[i].update();
+        petals[i].draw();
+      }
+      requestAnimationFrame(animate);
+    }
+    animate();
+  }
+
+  // 6. Magnetic Card Tilt Physics
+  function initMagneticCards() {
+    const cards = document.querySelectorAll('.interactive-tilt-card');
+    cards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        const tiltX = (y / (rect.height / 2)) * -4;
+        const tiltY = (x / (rect.width / 2)) * 4;
+        card.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-2px)`;
+      });
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+      });
+    });
+  }
+
+  // 7. Chill, Pixel-Accurate Unboxed Sakura Bonsai Engine
+  let sakuraBonsaiState = {
+    spawnBurst: null,
+    rustleDeg: 0,
+    targetDeg: 0
+  };
+
+  function triggerSakuraBloomBurst(count = 5) {
+    if (sakuraBonsaiState.spawnBurst) {
+      sakuraBonsaiState.spawnBurst(Math.min(count, 6));
+    }
+    sakuraBonsaiState.targetDeg = (Math.random() - 0.5) * 0.7;
+  }
+
+  function rustleBonsaiOnType() {
+    // Kept calm and non-distracting while typing in the form
+  }
+
+  function initSakuraBonsaiCanvas() {
+    const canvas = document.getElementById('sakura-bonsai-canvas');
+    const singleImg = document.getElementById('bonsai-single-img');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+
+    let w = 375, h = 411;
+    function resizeBonsai() {
+      const rect = canvas.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = Math.max(260, rect.width || 375);
+      h = Math.max(280, rect.height || 411);
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resizeBonsai();
+    window.addEventListener('resize', resizeBonsai);
+
+    // Exact 24x24 pixel-derived bitmask of actual foliage/blossoms in assets/sakura_bonsai.png
+    // (Excludes empty background air, bare lower trunk, and ceramic pot!)
+    const FOLIAGE_MASK = [
+      10240, 65280, 130816, 262112, 524272, 1048544, 1048560, 2097144,
+      2097144, 4194256, 8384560, 16777214, 8388606, 57342, 63486, 32526,
+      30720, 0, 0, 0, 0, 0, 0, 0
+    ];
+
+    // Precompute valid foliage cells for natural ambient drops
+    const validFoliageCells = [];
+    for (let gy = 0; gy < 17; gy++) {
+      for (let gx = 0; gx < 24; gx++) {
+        if ((FOLIAGE_MASK[gy] & (1 << gx)) !== 0) {
+          validFoliageCells.push({ gx, gy });
+        }
+      }
+    }
+
+    function isPointOnActualPlantFoliage(px, py) {
+      if (px < 0 || py < 0 || px >= w || py >= h) return false;
+      const gx = Math.floor((px / w) * 24);
+      const gy = Math.floor((py / h) * 24);
+      if (gx < 0 || gx >= 24 || gy < 0 || gy >= 24) return false;
+      return (FOLIAGE_MASK[gy] & (1 << gx)) !== 0;
+    }
+
+    const fallingItems = [];
+
+    function createFallingLeafOrPetal(spawnX, spawnY) {
+      let x = spawnX, y = spawnY;
+      if (x === null || y === null) {
+        const cell = validFoliageCells[Math.floor(Math.random() * validFoliageCells.length)];
+        x = ((cell.gx + Math.random()) / 24) * w;
+        y = ((cell.gy + Math.random()) / 24) * h;
+      }
+
+      const isLeaf = Math.random() < 0.6;
+      const leafPalettes = [
+        { fill: '#6c9a38', vein: '#99c25e', edge: '#46691e' },
+        { fill: '#7da843', vein: '#a9cf72', edge: '#527824' },
+        { fill: '#58822b', vein: '#85b051', edge: '#395716' }
+      ];
+      const petalPalettes = ['#ffb7c5', '#ffd4df', '#f497ad'];
+
+      return {
+        isLeaf: isLeaf,
+        x: x,
+        y: y,
+        vx: (Math.random() - 0.45) * 0.45,
+        vy: 0.38 + Math.random() * 0.42, // Chill, slow, gentle descent
+        size: isLeaf ? (6.2 + Math.random() * 3.5) : (4.5 + Math.random() * 2.8),
+        rot: Math.random() * Math.PI * 2,
+        vRot: (Math.random() - 0.5) * 0.022,
+        tumblePhase: Math.random() * Math.PI * 2,
+        tumbleSpeed: 0.025 + Math.random() * 0.02,
+        glidePhase: Math.random() * Math.PI * 2,
+        glideSpeed: 0.018 + Math.random() * 0.015,
+        glideAmp: 0.38 + Math.random() * 0.35,
+        alpha: 0.9,
+        resting: false,
+        restTimer: 0,
+        leafStyle: leafPalettes[Math.floor(Math.random() * leafPalettes.length)],
+        petalColor: petalPalettes[Math.floor(Math.random() * petalPalettes.length)]
+      };
+    }
+
+    sakuraBonsaiState.spawnBurst = function(count = 4) {
+      for (let i = 0; i < count; i++) {
+        if (fallingItems.length < 18) {
+          fallingItems.push(createFallingLeafOrPetal(null, null));
+        }
+      }
+    };
+
+    let lastCursorX = null;
+    let lastCursorY = null;
+    let lastSpawnTime = 0;
+
+    function handlePointerMove(clientX, clientY) {
+      const rect = canvas.getBoundingClientRect();
+      const px = clientX - rect.left;
+      const py = clientY - rect.top;
+
+      const onFoliage = isPointOnActualPlantFoliage(px, py);
+      canvas.style.cursor = onFoliage ? 'pointer' : 'default';
+
+      let dx = 0, dy = 0;
+      if (lastCursorX !== null) {
+        dx = px - lastCursorX;
+        dy = py - lastCursorY;
+      }
+      lastCursorX = px;
+      lastCursorY = py;
+
+      if (!onFoliage) return;
+
+      const speed = Math.hypot(dx, dy);
+      const now = performance.now();
+
+      // Gentle, chill nudge when cursor glides over actual foliage
+      sakuraBonsaiState.targetDeg = Math.max(-0.65, Math.min(0.65, dx * 0.04));
+
+      // Throttle leaf spawning: max 1 leaf/petal every 190ms when moving across actual branches
+      if (speed > 2.8 && (now - lastSpawnTime > 190) && fallingItems.length < 18) {
+        lastSpawnTime = now;
+        const item = createFallingLeafOrPetal(
+          px + (Math.random() - 0.5) * 10,
+          py + (Math.random() - 0.5) * 10
+        );
+        item.vx += Math.max(-0.5, Math.min(0.5, dx * 0.025));
+        fallingItems.push(item);
+      }
+    }
+
+    canvas.addEventListener('mousemove', (e) => {
+      handlePointerMove(e.clientX, e.clientY);
+    });
+
+    canvas.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        handlePointerMove(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    canvas.addEventListener('mouseleave', () => {
+      lastCursorX = null;
+      lastCursorY = null;
+      canvas.style.cursor = 'default';
+      sakuraBonsaiState.targetDeg = 0;
+    });
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const px = e.clientX - rect.left;
+      const py = e.clientY - rect.top;
+      if (!isPointOnActualPlantFoliage(px, py)) return;
+
+      for (let i = 0; i < 3; i++) {
+        if (fallingItems.length < 18) {
+          fallingItems.push(createFallingLeafOrPetal(
+            px + (Math.random() - 0.5) * 18,
+            py + (Math.random() - 0.5) * 16
+          ));
+        }
+      }
+      sakuraBonsaiState.targetDeg = (Math.random() - 0.5) * 0.8;
+    });
+
+    let t = 0;
+    function animateBonsaiLeaves() {
+      t += 0.016;
+
+      // Smoothly relax the subtle branch rustle angle
+      sakuraBonsaiState.targetDeg *= 0.92;
+      sakuraBonsaiState.rustleDeg += (sakuraBonsaiState.targetDeg - sakuraBonsaiState.rustleDeg) * 0.1;
+
+      if (singleImg) {
+        singleImg.style.setProperty('--rustle-deg', `${sakuraBonsaiState.rustleDeg.toFixed(3)}deg`);
+      }
+
+      // Very chill ambient drop: roughly 1 solitary petal/leaf every ~4 seconds
+      if (Math.random() < 0.004 && fallingItems.length < 4) {
+        fallingItems.push(createFallingLeafOrPetal(null, null));
+      }
+
+      ctx.clearRect(0, 0, w, h);
+
+      const groundY = h * 0.88;
+
+      for (let i = fallingItems.length - 1; i >= 0; i--) {
+        const p = fallingItems[i];
+
+        if (!p.resting) {
+          p.glidePhase += p.glideSpeed;
+          p.tumblePhase += p.tumbleSpeed;
+
+          const glideX = Math.sin(p.glidePhase) * p.glideAmp;
+          p.x += p.vx + glideX;
+          p.y += p.vy * (0.82 + 0.18 * Math.cos(p.glidePhase * 2));
+          p.rot += p.vRot + Math.cos(p.glidePhase) * 0.01;
+
+          if (p.y >= groundY + (i % 4) * 2) {
+            p.resting = true;
+          }
+        } else {
+          p.restTimer += 1;
+          if (p.restTimer > 45) {
+            p.alpha -= 0.02;
+          }
+        }
+
+        if (p.alpha <= 0 || p.y > h + 15 || p.x < -20 || p.x > w + 20) {
+          fallingItems.splice(i, 1);
+          continue;
+        }
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        const scaleY = p.resting ? 0.55 : (0.45 + 0.55 * Math.abs(Math.cos(p.tumblePhase)));
+        ctx.scale(1, scaleY);
+        ctx.globalAlpha = Math.max(0, p.alpha);
+
+        const s = p.size;
+        if (p.isLeaf) {
+          ctx.shadowColor = 'rgba(0, 0, 0, 0.28)';
+          ctx.shadowBlur = 3;
+          ctx.fillStyle = p.leafStyle.fill;
+          ctx.strokeStyle = p.leafStyle.edge;
+          ctx.lineWidth = 0.6;
+
+          ctx.beginPath();
+          ctx.moveTo(-s * 1.05, 0);
+          ctx.quadraticCurveTo(-s * 0.3, -s * 0.65, s * 0.4, -s * 0.4);
+          ctx.quadraticCurveTo(s * 0.9, -s * 0.16, s * 1.2, 0);
+          ctx.quadraticCurveTo(s * 0.9, s * 0.16, s * 0.4, s * 0.4);
+          ctx.quadraticCurveTo(-s * 0.3, s * 0.65, -s * 1.05, 0);
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.strokeStyle = p.leafStyle.vein;
+          ctx.lineWidth = 0.7;
+          ctx.beginPath();
+          ctx.moveTo(-s * 1.25, 0);
+          ctx.lineTo(s * 0.95, 0);
+          ctx.stroke();
+        } else {
+          ctx.shadowColor = 'rgba(255, 183, 197, 0.35)';
+          ctx.shadowBlur = 3;
+          ctx.fillStyle = p.petalColor;
+          ctx.beginPath();
+          ctx.moveTo(0, s);
+          ctx.quadraticCurveTo(-s * 0.85, s * 0.2, -s * 0.5, -s * 0.8);
+          ctx.lineTo(-s * 0.15, -s * 0.52);
+          ctx.lineTo(0, -s * 0.85);
+          ctx.lineTo(s * 0.15, -s * 0.52);
+          ctx.lineTo(s * 0.5, -s * 0.8);
+          ctx.quadraticCurveTo(s * 0.85, s * 0.2, 0, s);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        ctx.restore();
+      }
+
+      requestAnimationFrame(animateBonsaiLeaves);
+    }
+
+    animateBonsaiLeaves();
+  }
+
+  // Initialization on DOM ready
+  document.addEventListener('DOMContentLoaded', () => {
+    initJasmineAmbientCanvas();
+    initSakuraBonsaiCanvas();
+    initMagneticCards();
+    selectPlatePiece(1);
+    const savedLang = localStorage.getItem('malak_portfolio_lang');
+    if (savedLang) {
+      setLanguage(savedLang);
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 py-space-xl relative"><div class="w-full px-gutter lg:px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="max-w-xl text-center md:text-left"><p class="font-headline-sm text-body-md text-tertiary italic mb-space-xs">Fourth-year AI engineering student · ENSIA</p><p class="font-label-sm text-label-sm text-outline">© 2026 Malak Yasmine Mezigheche</p></div><div class="flex flex-col sm:flex-row items-center gap-space-lg"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container border border-outline-variant/40 hover:border-secondary transition-colors"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-secondary-fixed">Open to internships</span></div><div class="flex items-center gap-space-md"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#technical-foundation">Skills</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#recruiter-chamber">Q&amp;A</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#contact-portal">Contact</a></div></div></div></footer></body></html>
