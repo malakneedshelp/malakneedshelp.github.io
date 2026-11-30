@@ -71,12 +71,20 @@
 
     let syncRaf = null;
 
+    function isRtl() {
+      return getComputedStyle(track).direction === 'rtl';
+    }
+
     function getActiveIndex() {
-      const scrollLeft = track.scrollLeft;
+      const trackRect = track.getBoundingClientRect();
+      const rtl = isRtl();
       let bestIdx = 0;
       let bestDist = Infinity;
       cards.forEach((card, idx) => {
-        const dist = Math.abs(card.offsetLeft - scrollLeft);
+        const cardRect = card.getBoundingClientRect();
+        const dist = rtl
+          ? Math.abs(cardRect.right - trackRect.right)
+          : Math.abs(cardRect.left - trackRect.left);
         if (dist < bestDist) {
           bestDist = dist;
           bestIdx = idx;
@@ -87,9 +95,11 @@
 
     function syncUI() {
       syncRaf = null;
+      const idx = getActiveIndex();
       const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
-      const atStart = track.scrollLeft <= 12;
-      const atEnd = maxScroll <= 8 || track.scrollLeft >= maxScroll - 12;
+      const absScroll = Math.abs(track.scrollLeft);
+      const atStart = idx === 0 && absScroll <= 16;
+      const atEnd = maxScroll <= 8 || absScroll >= maxScroll - 16;
 
       shell.classList.toggle('is-at-start', atStart);
       shell.classList.toggle('is-at-end', atEnd);
@@ -97,7 +107,6 @@
       if (prevBtn) prevBtn.disabled = atStart;
       if (nextBtn) nextBtn.disabled = atEnd;
 
-      const idx = getActiveIndex();
       dots.forEach((dot, dIdx) => {
         dot.setAttribute('aria-selected', String(dIdx === idx));
       });
@@ -115,7 +124,14 @@
       const target = cards[clamped];
       if (!target) return;
       const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
-      track.scrollTo({ left: target.offsetLeft, behavior });
+      if (isRtl()) {
+        const trackRect = track.getBoundingClientRect();
+        const targetRect = target.getBoundingClientRect();
+        const delta = targetRect.right - trackRect.right;
+        track.scrollBy({ left: delta, behavior });
+      } else {
+        track.scrollTo({ left: target.offsetLeft, behavior });
+      }
     }
 
     if (prevBtn) {
@@ -135,12 +151,13 @@
     });
 
     track.addEventListener('keydown', (e) => {
+      const rtl = isRtl();
       if (e.key === 'ArrowRight') {
         e.preventDefault();
-        scrollToCard(getActiveIndex() + 1);
+        scrollToCard(getActiveIndex() + (rtl ? -1 : 1));
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
-        scrollToCard(getActiveIndex() - 1);
+        scrollToCard(getActiveIndex() + (rtl ? 1 : -1));
       } else if (e.key === 'Home') {
         e.preventDefault();
         scrollToCard(0);
@@ -152,6 +169,7 @@
 
     track.addEventListener('scroll', scheduleSync, { passive: true });
     window.addEventListener('resize', scheduleSync, { passive: true });
+    window.syncProjectGallery = syncUI;
     syncUI();
   }
 

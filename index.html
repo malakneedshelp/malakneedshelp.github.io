@@ -115,8 +115,7 @@ body::after {
 
     <nav class="hidden lg:flex items-center gap-space-lg" aria-label="Primary Navigation">
       <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#technical-foundation" data-i18n="nav_tech">Skills</a>
-      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#lab-projects" data-i18n="nav_lab">AI Projects</a>
-      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#software-systems" data-i18n="nav_sys">Experience &amp; Apps</a>
+      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#lab-projects" data-i18n="nav_lab">Experience &amp; Projects</a>
       <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#recruiter-chamber" data-i18n="nav_recruiter">Ask About Me</a>
       <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#contact-portal" data-i18n="nav_contact">Contact</a>
     </nav>
@@ -134,7 +133,11 @@ body::after {
         <button type="button" onclick="setLanguage('ar')" id="btn-lang-ar" aria-pressed="false" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-colors">عربي</button>
       </div>
 
-      <a class="hidden sm:inline-flex items-center px-space-md py-space-xs rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download>CV (PDF)</a>
+      <div class="hidden sm:inline-flex items-center rounded-lg border border-primary-container overflow-hidden">
+        <a class="px-2.5 py-space-xs text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_btn_en" title="English CV (PDF)">CV EN</a>
+        <span class="w-px h-4 bg-primary/30" aria-hidden="true"></span>
+        <a class="px-2.5 py-space-xs text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Mezigheche_MalakYasmine_CV_FR.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_btn_fr" title="CV en français (PDF)">CV FR</a>
+      </div>
 
       <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="lg:hidden w-9 h-9 rounded-lg bg-surface-container border border-outline-variant/40 text-on-surface flex items-center justify-center hover:border-primary hover:text-primary transition-colors">
         <span class="material-symbols-outlined text-[20px]">menu</span>
@@ -146,12 +149,14 @@ body::after {
   <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-outline-variant/25 bg-surface-container-lowest/95 backdrop-blur-md px-gutter py-space-md">
     <nav class="flex flex-col gap-2" aria-label="Mobile Navigation">
       <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#technical-foundation" data-i18n="nav_tech">Skills</a>
-      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#lab-projects" data-i18n="nav_lab">AI Projects</a>
-      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#software-systems" data-i18n="nav_sys">Experience &amp; Apps</a>
+      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#lab-projects" data-i18n="nav_lab">Experience &amp; Projects</a>
       <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#recruiter-chamber" data-i18n="nav_recruiter">Ask About Me</a>
       <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#contact-portal" data-i18n="nav_contact">Contact</a>
-      <div class="pt-2 mt-1 border-t border-outline-variant/20 flex items-center justify-between gap-3">
-        <a class="px-3 py-2 rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download>CV (PDF)</a>
+      <div class="pt-2 mt-1 border-t border-outline-variant/20 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <a class="px-3 py-2 rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_btn_en">CV EN</a>
+          <a class="px-3 py-2 rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Mezigheche_MalakYasmine_CV_FR.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_btn_fr">CV FR</a>
+        </div>
         <a class="px-3 py-2 rounded-lg bg-surface-container text-secondary font-label-sm text-label-sm hover:text-primary transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </nav>
@@ -242,103 +247,76 @@ body::after {
   </div>
 
   <!-- Interactive Dual-Panel Container -->
-  <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
     
-    <!-- Left Column: The Interactive Kintsugi Plate -->
+    <!-- Left Column: Separated Real Ceramic Kintsugi Plate Shards -->
     <div class="lg:col-span-6 flex flex-col items-center">
-      <div class="relative w-full max-w-[440px] aspect-square flex items-center justify-center p-2 sm:p-4">
-        
-        <!-- Plate Stage with Accessible Shard Buttons -->
-        <div class="relative w-[300px] sm:w-[390px] h-[300px] sm:h-[390px] rounded-full border border-primary/25 bg-surface-container-lowest/75 backdrop-blur-md shadow-[0_12px_40px_rgba(0,0,0,0.45)] flex items-center justify-center overflow-visible group" id="plate-interactive-stage">
-          
-          <!-- Central Assembled Kintsugi Ceramic Plate -->
-          <img src="assets/plate.jpg" alt="Kintsugi ceramic plate representing six skill domains" class="absolute w-[84%] h-[84%] object-contain rounded-full opacity-90 transition-opacity duration-300 group-hover:opacity-75 pointer-events-none select-none shadow-inner" id="plate-base-img"/>
-          
-          <!-- Piece 1: Top (AI & ML) -->
-          <button type="button" data-shard="1" aria-pressed="true" style="--tx: 0px; --ty: -8px;"
-                  class="plate-shard-btn is-active absolute top-[4%] left-[29%] w-[42%] h-[28%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-t-full p-1"
-                  onclick="selectPlatePiece(1)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-primary/70 text-primary font-label-sm text-[11px] whitespace-nowrap">
-              AI &amp; ML
-            </span>
-          </button>
+      <div class="w-full flex items-center justify-center py-4 sm:py-6 px-4">
+        <div id="kintsugi-plate-stage" class="kintsugi-plate-stage has-active" dir="ltr">
+          <div class="kintsugi-under-aura" aria-hidden="true"></div>
 
-          <!-- Piece 2: Top-Left (Optimisation) -->
-          <button type="button" data-shard="2" aria-pressed="false" style="--tx: -8px; --ty: -4px;"
-                  class="plate-shard-btn absolute top-[25%] left-[3%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-l-full p-1"
-                  onclick="selectPlatePiece(2)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-secondary/70 text-secondary font-label-sm text-[11px] whitespace-nowrap">
-              Optimisation
-            </span>
-          </button>
+          <!-- Real Sliced Ceramic Shard Layers -->
+          <img src="assets/plate_shards/shard_1.png" alt="" aria-hidden="true" data-shard="1" style="--sep-x: -2.4px; --sep-y: -21.9px;" class="kintsugi-shard-layer is-active"/>
+          <img src="assets/plate_shards/shard_2.png" alt="" aria-hidden="true" data-shard="2" style="--sep-x: -21.3px; --sep-y: -5.4px;" class="kintsugi-shard-layer"/>
+          <img src="assets/plate_shards/shard_3.png" alt="" aria-hidden="true" data-shard="3" style="--sep-x: 0px; --sep-y: -14px;" class="kintsugi-shard-layer"/>
+          <img src="assets/plate_shards/shard_4.png" alt="" aria-hidden="true" data-shard="4" style="--sep-x: 17.3px; --sep-y: -13.7px;" class="kintsugi-shard-layer"/>
+          <img src="assets/plate_shards/shard_5.png" alt="" aria-hidden="true" data-shard="5" style="--sep-x: 22px; --sep-y: -0.4px;" class="kintsugi-shard-layer"/>
+          <img src="assets/plate_shards/shard_6.png" alt="" aria-hidden="true" data-shard="6" style="--sep-x: 0.4px; --sep-y: 22px;" class="kintsugi-shard-layer"/>
 
-          <!-- Piece 3: Top-Right (Web & SQL) -->
-          <button type="button" data-shard="3" aria-pressed="false" style="--tx: 8px; --ty: -4px;"
-                  class="plate-shard-btn absolute top-[25%] right-[3%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-r-full p-1"
-                  onclick="selectPlatePiece(3)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-tertiary/70 text-tertiary font-label-sm text-[11px] whitespace-nowrap">
-              Web &amp; SQL
-            </span>
-          </button>
+          <!-- Floating Centroid Badges -->
+          <button type="button" data-shard="1" data-i18n="shard_lbl_1" style="--cx: 45.9%; --cy: 11.6%; --sep-x: -2.4px; --sep-y: -21.9px;" class="kintsugi-shard-label is-active">AI &amp; ML</button>
+          <button type="button" data-shard="2" data-i18n="shard_lbl_2" style="--cx: 18.1%; --cy: 41.5%; --sep-x: -21.3px; --sep-y: -5.4px;" class="kintsugi-shard-label">Optimisation</button>
+          <button type="button" data-shard="3" data-i18n="shard_lbl_3" style="--cx: 49.5%; --cy: 34.4%; --sep-x: 0px; --sep-y: -14px;" class="kintsugi-shard-label">Web &amp; SQL</button>
+          <button type="button" data-shard="4" data-i18n="shard_lbl_4" style="--cx: 79.4%; --cy: 25.4%; --sep-x: 17.3px; --sep-y: -13.7px;" class="kintsugi-shard-label">Mobile</button>
+          <button type="button" data-shard="5" data-i18n="shard_lbl_5" style="--cx: 79.3%; --cy: 49.5%; --sep-x: 22px; --sep-y: -0.4px;" class="kintsugi-shard-label">Leadership</button>
+          <button type="button" data-shard="6" data-i18n="shard_lbl_6" style="--cx: 50.4%; --cy: 74.9%; --sep-x: 0.4px; --sep-y: 22px;" class="kintsugi-shard-label">Education</button>
 
-          <!-- Piece 4: Bottom-Left (Mobile) -->
-          <button type="button" data-shard="4" aria-pressed="false" style="--tx: -8px; --ty: 6px;"
-                  class="plate-shard-btn absolute bottom-[19%] left-[5%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-bl-full p-1"
-                  onclick="selectPlatePiece(4)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-primary/70 text-primary font-label-sm text-[11px] whitespace-nowrap">
-              Mobile
-            </span>
-          </button>
-
-          <!-- Piece 5: Bottom-Right (Leadership) -->
-          <button type="button" data-shard="5" aria-pressed="false" style="--tx: 8px; --ty: 6px;"
-                  class="plate-shard-btn absolute bottom-[19%] right-[5%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-br-full p-1"
-                  onclick="selectPlatePiece(5)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-secondary/70 text-secondary font-label-sm text-[11px] whitespace-nowrap">
-              Leadership
-            </span>
-          </button>
-
-          <!-- Piece 6: Bottom Center (Education) -->
-          <button type="button" data-shard="6" aria-pressed="false" style="--tx: 0px; --ty: 8px;"
-                  class="plate-shard-btn absolute bottom-[4%] left-[29%] w-[42%] h-[25%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-b-full p-1"
-                  onclick="selectPlatePiece(6)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-outline/80 text-on-surface font-label-sm text-[11px] whitespace-nowrap">
-              Education
-            </span>
-          </button>
-
-          <!-- Central Kintsugi Core -->
-          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-surface-container-high/95 border border-primary/60 flex items-center justify-center shadow-md z-10 pointer-events-none">
-            <span class="material-symbols-outlined text-primary text-[20px]">architecture</span>
-          </div>
+          <!-- Pixel-Accurate SVG Polygon Hit Areas -->
+          <svg class="kintsugi-hit-svg" viewBox="0 0 736 695" aria-label="Interactive Kintsugi ceramic shards">
+            <path class="kintsugi-hit-path is-active" data-shard="1" role="button" tabindex="0" aria-pressed="true" aria-label="Inspect shard 1: AI &amp; Machine Learning"
+                  d="M 335 7 L 319 9 L 303 12 L 287 12 L 271 16 L 255 21 L 239 26 L 223 32 L 207 38 L 191 44 L 175 53 L 159 61 L 153 74 L 163 90 L 172 106 L 183 122 L 198 137 L 210 153 L 226 155 L 242 156 L 258 156 L 274 157 L 290 157 L 306 157 L 322 158 L 338 157 L 354 155 L 370 152 L 386 150 L 402 148 L 418 146 L 434 144 L 450 133 L 466 117 L 482 101 L 498 85 L 513 70 L 529 54 L 534 39 L 518 32 L 502 26 L 486 20 L 470 16 L 454 12 L 438 12 L 422 9 L 406 9 L 390 9 L 374 9 L 358 9 L 342 9 Z"/>
+            <path class="kintsugi-hit-path" data-shard="2" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect shard 2: Optimisation &amp; Data Analysis"
+                  d="M 148 69 L 161 89 L 172 109 L 188 129 L 205 148 L 217 168 L 227 188 L 239 208 L 252 228 L 265 246 L 275 266 L 282 286 L 292 306 L 288 326 L 290 343 L 270 357 L 250 362 L 230 373 L 210 388 L 192 403 L 182 417 L 162 427 L 142 439 L 122 451 L 102 459 L 83 470 L 63 480 L 43 489 L 35 470 L 27 450 L 20 430 L 15 410 L 12 390 L 9 370 L 9 350 L 9 330 L 9 310 L 12 290 L 15 270 L 21 250 L 28 232 L 35 212 L 42 194 L 53 175 L 66 156 L 79 137 L 93 118 L 109 102 L 129 84 Z"/>
+            <path class="kintsugi-hit-path" data-shard="3" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect shard 3: Web Apps, Databases &amp; Tools"
+                  d="M 436 144 L 421 146 L 406 149 L 391 151 L 376 153 L 361 155 L 346 157 L 331 159 L 316 159 L 301 158 L 286 158 L 271 157 L 256 157 L 241 157 L 226 156 L 213 158 L 220 173 L 228 188 L 236 203 L 248 218 L 258 233 L 266 247 L 273 262 L 278 277 L 284 292 L 293 307 L 290 322 L 294 336 L 306 343 L 321 343 L 336 345 L 351 348 L 366 350 L 381 353 L 396 354 L 411 347 L 423 332 L 436 319 L 445 304 L 458 289 L 468 275 L 475 260 L 482 245 L 490 230 L 500 216 L 487 201 L 475 186 L 463 171 L 450 156 L 437 144 Z"/>
+            <path class="kintsugi-hit-path" data-shard="4" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect shard 4: Mobile App Design &amp; Development"
+                  d="M 540 44 L 527 57 L 513 71 L 500 84 L 486 98 L 472 112 L 458 126 L 444 140 L 450 154 L 461 168 L 473 182 L 484 196 L 495 210 L 509 220 L 522 230 L 536 237 L 550 243 L 564 249 L 578 255 L 592 261 L 606 268 L 620 276 L 634 279 L 648 283 L 662 289 L 676 292 L 690 292 L 704 291 L 718 296 L 723 289 L 718 275 L 714 261 L 711 247 L 706 233 L 700 219 L 694 205 L 688 191 L 679 177 L 670 163 L 662 149 L 650 135 L 638 122 L 625 109 L 612 96 L 598 85 L 584 74 L 570 63 L 556 53 L 542 44 Z"/>
+            <path class="kintsugi-hit-path" data-shard="5" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect shard 5: Leadership &amp; Communication"
+                  d="M 501 217 L 515 226 L 529 235 L 544 241 L 559 248 L 574 254 L 589 261 L 604 268 L 619 277 L 634 280 L 649 284 L 664 291 L 679 294 L 694 292 L 709 294 L 724 299 L 726 314 L 726 329 L 726 344 L 726 359 L 726 374 L 724 389 L 722 404 L 718 419 L 714 434 L 707 447 L 692 447 L 677 447 L 662 446 L 647 444 L 632 442 L 617 438 L 602 431 L 587 424 L 572 417 L 557 416 L 542 417 L 527 411 L 512 405 L 497 397 L 482 390 L 467 382 L 452 375 L 437 368 L 422 361 L 407 355 L 417 340 L 432 325 L 444 310 L 454 295 L 466 280 L 474 265 L 481 250 L 488 235 L 498 220 Z"/>
+            <path class="kintsugi-hit-path" data-shard="6" role="button" tabindex="0" aria-pressed="false" aria-label="Inspect shard 6: Education &amp; Languages"
+                  d="M 294 341 L 265 359 L 236 370 L 207 392 L 189 415 L 160 429 L 131 446 L 102 460 L 74 474 L 45 489 L 60 518 L 79 547 L 105 574 L 134 601 L 163 623 L 192 643 L 221 658 L 250 670 L 279 679 L 308 685 L 337 688 L 366 688 L 395 688 L 424 684 L 453 678 L 482 670 L 511 659 L 540 647 L 569 630 L 598 609 L 627 583 L 651 555 L 672 526 L 688 497 L 703 468 L 689 454 L 660 452 L 631 443 L 602 431 L 574 417 L 545 418 L 516 406 L 487 393 L 458 379 L 432 364 L 403 356 L 374 352 L 345 348 L 316 344 Z"/>
+          </svg>
         </div>
       </div>
-      
-      <!-- Interactive Selector Pills Under Plate -->
+
+      <!-- Category Pills + Separate All Control Under Plate -->
       <div class="flex flex-wrap items-center justify-center gap-1.5 mt-space-sm max-w-lg" role="group" aria-label="Skill categories">
-        <button type="button" onclick="selectPlatePiece(1)" id="btn-shard-1" aria-pressed="true" class="px-3 py-1 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold transition-colors">1. AI &amp; ML</button>
-        <button type="button" onclick="selectPlatePiece(2)" id="btn-shard-2" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-colors">2. Optimisation</button>
-        <button type="button" onclick="selectPlatePiece(3)" id="btn-shard-3" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-tertiary hover:text-tertiary transition-colors">3. Web &amp; DBs</button>
-        <button type="button" onclick="selectPlatePiece(4)" id="btn-shard-4" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-colors">4. Mobile</button>
-        <button type="button" onclick="selectPlatePiece(5)" id="btn-shard-5" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-colors">5. Leadership</button>
-        <button type="button" onclick="selectPlatePiece(6)" id="btn-shard-6" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-outline hover:text-on-surface transition-colors">6. Education</button>
+        <button type="button" onclick="selectPlatePiece(1)" id="btn-shard-1" data-i18n="shard_btn_1" aria-pressed="true" class="px-3 py-1.5 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold transition-colors">1. AI &amp; ML</button>
+        <button type="button" onclick="selectPlatePiece(2)" id="btn-shard-2" data-i18n="shard_btn_2" aria-pressed="false" class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-colors">2. Optimisation</button>
+        <button type="button" onclick="selectPlatePiece(3)" id="btn-shard-3" data-i18n="shard_btn_3" aria-pressed="false" class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-tertiary hover:text-tertiary transition-colors">3. Web &amp; DBs</button>
+        <button type="button" onclick="selectPlatePiece(4)" id="btn-shard-4" data-i18n="shard_btn_4" aria-pressed="false" class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-colors">4. Mobile</button>
+        <button type="button" onclick="selectPlatePiece(5)" id="btn-shard-5" data-i18n="shard_btn_5" aria-pressed="false" class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-colors">5. Leadership</button>
+        <button type="button" onclick="selectPlatePiece(6)" id="btn-shard-6" data-i18n="shard_btn_6" aria-pressed="false" class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-outline hover:text-on-surface transition-colors">6. Education</button>
+        <button type="button" id="btn-plate-explode" aria-pressed="false" class="px-3 py-1.5 rounded-full bg-surface-container-high border border-primary/40 text-primary text-[12px] font-label-sm hover:bg-primary/15 transition-colors inline-flex items-center gap-1">
+          <span class="material-symbols-outlined text-[14px]">open_with</span>
+          <span data-explode-label>Separate All</span>
+        </button>
       </div>
     </div>
 
     <!-- Right Column: Dynamic Skills Display Card -->
     <div class="lg:col-span-6">
-      <div class="rounded-2xl bg-surface-container/95 border border-primary/35 p-space-lg shadow-[0_12px_36px_rgba(0,0,0,0.45)] relative overflow-hidden backdrop-blur-md transition-opacity duration-200" id="skill-display-card" aria-live="polite">
+      <div class="border p-space-lg sm:p-space-xl relative overflow-hidden backdrop-blur-md transition-opacity duration-200" id="skill-display-card" aria-live="polite">
         <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
         
         <div class="flex flex-wrap items-center justify-between gap-2 mb-space-sm">
-          <div class="inline-flex items-center gap-space-xs px-2.5 py-0.5 rounded-full bg-surface-container-high border border-primary/30 text-primary font-label-sm text-label-sm" id="skill-badge">
+          <div class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-primary/10 border border-primary/25 text-primary font-label-sm text-label-sm" id="skill-badge">
             <span id="skill-shard-id">1 OF 6 · AI &amp; MACHINE LEARNING</span>
           </div>
           <span class="font-code-md text-xs text-secondary-fixed" id="skill-level">Core AI Skills</span>
         </div>
 
-        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs" id="skill-title">
+        <h3 class="font-headline-md text-2xl sm:text-[28px] leading-snug text-on-surface mt-2 mb-space-xs" id="skill-title">
           AI &amp; Machine Learning
         </h3>
 
@@ -348,18 +326,18 @@ body::after {
 
         <!-- Tools / Skills Pills -->
         <div class="mb-space-md">
-          <span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-space-xs" data-i18n="skills_card_tools_label">
+          <span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-2" data-i18n="skills_card_tools_label">
             Skills &amp; Tools
           </span>
           <div class="flex flex-wrap gap-2" id="skill-tags">
-            <span class="px-2.5 py-1 rounded bg-surface-container-high text-primary border border-primary/20 text-label-sm font-label-sm font-mono">Python</span>
-            <span class="px-2.5 py-1 rounded bg-surface-container-high text-secondary border border-secondary/20 text-label-sm font-label-sm font-mono">Machine Learning</span>
-            <span class="px-2.5 py-1 rounded bg-surface-container-high text-tertiary border border-tertiary/20 text-label-sm font-label-sm font-mono">Deep Learning (PyTorch)</span>
+            <span class="px-3 py-1 rounded-full bg-white/5 text-primary border border-primary/25 text-[11px] font-label-sm font-mono">Python</span>
+            <span class="px-3 py-1 rounded-full bg-white/5 text-primary border border-primary/25 text-[11px] font-label-sm font-mono">Machine Learning</span>
+            <span class="px-3 py-1 rounded-full bg-white/5 text-primary border border-primary/25 text-[11px] font-label-sm font-mono">Deep Learning (PyTorch)</span>
           </div>
         </div>
 
         <!-- Where Used -->
-        <div class="p-space-sm rounded-xl bg-surface-container-lowest/85 border border-outline-variant/25 mb-space-md">
+        <div class="p-4 rounded-xl bg-surface-container-lowest/70 border border-white/10 mb-space-md">
           <div class="flex items-center gap-1.5 text-primary font-label-sm text-label-sm uppercase tracking-wide mb-1">
             <span class="material-symbols-outlined text-[16px]">verified</span>
             <span id="skill-proof-title">Used In:</span>
@@ -370,8 +348,8 @@ body::after {
         </div>
 
         <!-- Bottom Actions -->
-        <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
-          <span class="font-label-sm text-label-sm text-outline">ENSIA · 4th Year (Bac+5)</span>
+        <div class="flex items-center justify-between border-t border-white/10 pt-space-sm">
+          <span class="font-label-sm text-label-sm text-outline" id="skill-card-meta" data-i18n="skills_card_meta">ENSIA · 4th Year (Bac+5)</span>
           <a href="#lab-projects" class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors" id="skill-link">
             <span data-i18n="skills_see_projects">See Projects</span> <span class="material-symbols-outlined text-[14px]">arrow_downward</span>
           </a>
@@ -400,124 +378,284 @@ body::after {
 
 <section class="w-full px-gutter lg:px-margin py-16 relative z-10" id="lab-projects">
 <div class="max-w-7xl mx-auto">
+
+<!-- Merged Section Header -->
 <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-4">
-<div>
-<div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
-<span class="material-symbols-outlined text-[16px]">hub</span>
-            <span data-i18n="projects_tag">AI &amp; Data Projects</span>
-          </div>
-<h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="projects_title">Turning Data Into Useful Tools</h2>
-<p class="font-body-sm text-body-sm text-on-surface-variant mt-1" data-i18n="projects_sub">Scroll, swipe, or use the controls to browse ENSIA AI projects.</p>
+  <div>
+    <div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
+      <span class="material-symbols-outlined text-[16px]">hub</span>
+      <span data-i18n="projects_tag">Experience &amp; Projects</span>
+    </div>
+    <h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="projects_title">Real-World Experience &amp; AI Projects</h2>
+    <p class="font-body-sm text-body-sm text-on-surface-variant mt-1" data-i18n="projects_sub">Featured internship plus scrollable AI, research, mobile, and web builds.</p>
+  </div>
+  <span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-lg border border-primary/30 bg-surface-container text-primary font-label-sm text-label-sm self-start md:self-auto">
+    <span class="material-symbols-outlined text-[16px]">work</span>
+    <span data-i18n="exp_badge">Internships, Startup, Research &amp; Freelance</span>
+  </span>
 </div>
-<div class="flex items-center gap-3 self-start md:self-end">
-  <span id="gallery-counter" class="font-label-sm text-label-sm text-tertiary tabular-nums">01 / 04</span>
-  <div class="flex items-center gap-2">
-    <button type="button" id="gallery-prev-btn" class="gallery-nav-btn" aria-label="Previous project" disabled>
-      <span class="material-symbols-outlined text-[18px]">chevron_left</span>
-    </button>
-    <button type="button" id="gallery-next-btn" class="gallery-nav-btn" aria-label="Next project">
-      <span class="material-symbols-outlined text-[18px]">chevron_right</span>
-    </button>
+
+<!-- Featured Experience: CAAR Internship (Full Width) -->
+<div class="p-space-lg rounded-xl bg-surface-container/95 border border-primary/35 flex flex-col justify-between hover:border-primary/70 transition-colors duration-200 group relative overflow-hidden mb-space-xl">
+  <div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-primary via-tertiary to-secondary"></div>
+  <div>
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-space-sm">
+      <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/30 font-semibold" data-i18n="caar_stack">
+        Django REST · PostgreSQL · React · Docker · Groq AI
+      </span>
+      <span class="font-label-sm text-label-sm text-secondary-fixed font-semibold" data-i18n="caar_dates">
+        Sept – Oct 2026 (23 working days)
+      </span>
+    </div>
+    <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors" data-i18n="caar_title">
+      IT Support Platform — Intern, CAAR (Algerian insurance &amp; reinsurance company)
+    </h3>
+    <ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5 mb-space-md">
+      <li data-i18n="caar_b1">Built, with one teammate, a 4-role web platform replacing email-based IT support so staff can report, track, and resolve requests clearly.</li>
+      <li data-i18n="caar_b2">Added a Groq-powered AI assistant that suggests fixes for technicians, secured with JWT &amp; Google OAuth2 and deployed with Docker &amp; Nginx.</li>
+      <li data-i18n="caar_b3">Worked closely with the IT team through daily check-ins, delivered a final demo, and wrote user and deployment guides within 23 working days.</li>
+    </ul>
+  </div>
+  <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
+    <span class="font-label-sm text-label-sm text-outline" data-i18n="caar_footer_left">CAAR IT Department · Internship</span>
+    <span class="font-label-sm text-label-sm text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">lock</span> <span data-i18n="caar_footer_right">Internal Project</span></span>
   </div>
 </div>
+
+<!-- Gallery Toolbar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between mb-space-md gap-3">
+  <span class="font-label-sm text-label-sm text-secondary tracking-wider uppercase" data-i18n="gallery_bar_label">
+    Scroll, swipe, or use arrows to explore all 9 projects
+  </span>
+  <div class="flex items-center gap-3 self-start sm:self-auto">
+    <span id="gallery-counter" class="font-label-sm text-label-sm text-tertiary tabular-nums">01 / 09</span>
+    <div class="flex items-center gap-2">
+      <button type="button" id="gallery-prev-btn" class="gallery-nav-btn" aria-label="Previous project" disabled>
+        <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+      </button>
+      <button type="button" id="gallery-next-btn" class="gallery-nav-btn" aria-label="Next project">
+        <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+      </button>
+    </div>
+  </div>
 </div>
 
-<!-- Scrollable Horizontal Project Gallery -->
+<!-- Scrollable Horizontal Project Gallery (9 Projects) -->
 <div id="project-gallery-shell" class="project-gallery-shell is-at-start">
-<div id="project-gallery-track" class="project-gallery" role="region" aria-label="Horizontal AI project gallery" tabindex="0">
+<div id="project-gallery-track" class="project-gallery" role="region" aria-label="Horizontal project gallery" tabindex="0">
 
-<!-- Project 1: Drone Delivery Route Optimisation -->
+<!-- Project 1: Qantra – Multimodal RAG Chunk Evaluation -->
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-primary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-primary via-tertiary to-surface-container"></div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">Python · Data Mining · HuggingFace</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p1_meta">ENSIA · Research · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors" data-i18n="p1_title">
+  Qantra — Multimodal RAG Chunk Evaluation
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p1_b1">Evaluated document chunk quality inside a multimodal RAG pipeline using data mining methods under academic supervision.</li>
+  <li data-i18n="p1_b2">Compared chunking strategies to improve retrieval relevance and published the dataset on HuggingFace.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary" data-i18n="p1_foot">Multimodal RAG · Dataset on HuggingFace</span>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</article>
+
+<!-- Project 2: VirusScope – Malware Detection -->
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-secondary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-secondary via-primary to-surface-container"></div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/25">XGBoost · LSTM · PyTorch · Sandbox</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p2_meta">Team of 5 · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors" data-i18n="p2_title">
+  VirusScope — Malware Detection Pipeline
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p2_b1">Collected and structured a malware &amp; benign binary dataset (published on HuggingFace) and built a full local pipeline.</li>
+  <li data-i18n="p2_b2">Achieved 98.4% static analysis accuracy and 97.9% behavioral detection accuracy using Cuckoo Sandbox.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-secondary-fixed" data-i18n="p2_foot">98.4% static · 97.9% sandbox detection</span>
+<a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</article>
+
+<!-- Project 3: Darija LLM Addiction Support Assistant -->
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-tertiary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-tertiary via-primary-container to-surface-container"></div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm border border-tertiary/25">NLP · LLM · Safety Guardrails</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p3_meta">ENSIA · In Progress</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-tertiary transition-colors" data-i18n="p3_title">
+  Darija LLM Assistant — Addiction Support
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p3_b1">Designing an Algerian-dialect (Darija) conversational assistant aligned with WHO and UNODC guidance.</li>
+  <li data-i18n="p3_b2">Defining agent safety rules and building the domain dataset for responsible supportive dialogue.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-tertiary" data-i18n="p3_foot">WHO / UNODC framed · Safety rules</span>
+<a class="font-label-sm text-label-sm text-tertiary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</article>
+
+<!-- Project 4: Drone Delivery Route Optimisation -->
 <article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-primary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
 <div class="h-1 w-full bg-gradient-to-r from-primary via-tertiary-container to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
 <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">Python · Optimisation · Data Visualisation</span>
-<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p4_meta">ENSIA · 2025</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
-              Drone Delivery Route Optimisation
-            </h3>
-<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
-  <li>Planned efficient delivery routes for drone fleets under real-world limits (load, battery, no-fly zones), tested on 4,000+ real GPS points.</li>
-  <li>The best method came within 8% of the ideal solution in a fraction of the time.</li>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors" data-i18n="p4_title">
+  Drone Delivery Route Optimisation
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p4_b1">Planned efficient delivery routes for drone fleets under real-world limits (load, battery, no-fly zones), tested on 4,000+ real GPS points.</li>
+  <li data-i18n="p4_b2">The best method came within 8% of the ideal solution in a fraction of the time.</li>
 </ul>
 </div>
 <div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
-<span class="font-label-sm text-label-sm text-tertiary">4,000+ GPS points · Within 8% of ideal</span>
+<span class="font-label-sm text-label-sm text-tertiary" data-i18n="p4_foot">4,000+ GPS points · Within 8% of ideal</span>
 <a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
-              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
 </article>
 
-<!-- Project 2: Phishing Email Detector -->
+<!-- Project 5: Navigui — Mobile App -->
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-secondary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-secondary via-tertiary to-surface-container"></div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/25">Flutter · Dart · REST API</span>
+<span class="font-label-sm text-label-sm text-primary shrink-0" data-i18n="p5_meta">Co-founder &amp; CEO · 2025–present</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors" data-i18n="p5_title">
+  Navigui — Mobile App
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p5_b1">Leading the design and development of a mobile app connecting users through profiles and smart matching.</li>
+  <li data-i18n="p5_b2">Guiding product design, architecture, and roadmap from initial concept to a working release.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-secondary-fixed" data-i18n="p5_foot">2025 – present · Cross-platform mobile</span>
+<a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</article>
+
+<!-- Project 6: Phishing Email Detector (Gmail Extension) -->
 <article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-secondary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
 <div class="h-1 w-full bg-gradient-to-r from-secondary via-primary to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/25">Python · Machine Learning · Extension</span>
-<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/25">Python · Flask · Random Forest · JS</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p6_meta">Team of 5 · 2025</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
-              Phishing Email Detector
-            </h3>
-<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
-  <li>Built an AI model that spots phishing emails with 98.5% accuracy.</li>
-  <li>Integrated the model directly into a browser extension so users can check emails right away.</li>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors" data-i18n="p6_title">
+  Phishing Email Detector (Gmail Extension)
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p6_b1">Trained a phishing classifier reaching 98.5% accuracy (0.979 F1 score) across 777 test emails.</li>
+  <li data-i18n="p6_b2">Packaged with a Flask API and Gmail browser extension showing live confidence scores.</li>
 </ul>
 </div>
 <div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
-<span class="font-label-sm text-label-sm text-secondary-fixed">98.5% accuracy · Browser extension</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed" data-i18n="p6_foot">98.5% accuracy · F1 0.979 · Gmail</span>
 <a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
-              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
 </article>
 
-<!-- Project 3: Network Anomaly Detection -->
+<!-- Project 7: Network Traffic Prediction & Anomaly Detection -->
 <article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-tertiary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
 <div class="h-1 w-full bg-gradient-to-r from-tertiary via-surface-variant to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm border border-tertiary/25">Python · Machine Learning · Dashboard</span>
-<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm border border-tertiary/25">PyTorch · XGBoost · LSTM · Dash · OMNeT++</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p7_meta">Team of 4 · 2025</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-tertiary transition-colors">
-              Network Anomaly Detection
-            </h3>
-<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
-  <li>Compared multiple AI models to catch unusual network activity as it happens.</li>
-  <li>Built a live monitoring dashboard to display alerts clearly.</li>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-tertiary transition-colors" data-i18n="p7_title">
+  Network Traffic &amp; Anomaly Detection
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p7_b1">Classifies 5 types of network congestion and predicts short-term traffic with LSTM &amp; XGBoost.</li>
+  <li data-i18n="p7_b2">Built a real-time Dash/Plotly monitoring dashboard with live anomaly alerts.</li>
 </ul>
 </div>
 <div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
-<span class="font-label-sm text-label-sm text-outline">Live monitoring dashboard</span>
+<span class="font-label-sm text-label-sm text-outline" data-i18n="p7_foot">5 congestion classes · Live dashboard</span>
 <a class="font-label-sm text-label-sm text-tertiary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
-              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
 </article>
 
-<!-- Project 4: IntelliCanteen -->
+<!-- Project 8: IntelliCanteen -->
 <article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-primary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
 <div class="h-1 w-full bg-gradient-to-r from-primary via-secondary to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">Python · Machine Learning · Data Visualisation</span>
-<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">Python · Machine Learning · Visualisation</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0" data-i18n="p8_meta">ENSIA · 2025</span>
 </div>
-<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
-              IntelliCanteen
-            </h3>
-<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
-  <li>Predicts daily canteen attendance using historical and calendar data.</li>
-  <li>Includes an interactive dashboard showing 7-day forecasts.</li>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors" data-i18n="p8_title">
+  IntelliCanteen — Attendance Forecasting
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p8_b1">Predicts daily canteen attendance using historical records and academic calendar signals.</li>
+  <li data-i18n="p8_b2">Includes an interactive dashboard showing 7-day forecasts and confidence intervals.</li>
 </ul>
 </div>
 <div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
-<span class="font-label-sm text-label-sm text-primary">7-day attendance forecasts</span>
+<span class="font-label-sm text-label-sm text-primary" data-i18n="p8_foot">7-day forecasts &amp; confidence bands</span>
 <a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
-              GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+</a>
+</div>
+</article>
+
+<!-- Project 9: Atidal Travel Agency Website -->
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-primary-container/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-primary-container via-primary to-surface-container"></div>
+<div class="p-space-lg">
+<div class="flex items-center justify-between gap-2 mb-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">React · JavaScript · REST API</span>
+<span class="font-label-sm text-label-sm text-primary shrink-0" data-i18n="p9_meta">Freelance · 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors" data-i18n="p9_title">
+  Atidal Travel Agency Website
+</h3>
+<ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc ps-5">
+  <li data-i18n="p9_b1">Built a clean, user-friendly booking website interface tailored for a travel agency.</li>
+  <li data-i18n="p9_b2">Focused on responsive layouts and intuitive trip browsing connected to backend REST APIs.</li>
+</ul>
+</div>
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
+<span class="font-label-sm text-label-sm text-outline" data-i18n="p9_foot">Responsive React booking UI</span>
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
+  GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
 </article>
@@ -525,111 +663,17 @@ body::after {
 </div>
 </div>
 
-<!-- Gallery Pagination Dots -->
+<!-- Gallery Pagination Dots (9 Projects) -->
 <div id="gallery-dots" class="flex items-center justify-center gap-1 mt-3" role="tablist" aria-label="Choose project slide">
-  <button type="button" class="gallery-dot" role="tab" aria-selected="true" aria-label="Slide 1: Drone Delivery Route Optimisation"></button>
-  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 2: Phishing Email Detector"></button>
-  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 3: Network Anomaly Detection"></button>
-  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 4: IntelliCanteen"></button>
-</div>
-</div>
-</section>
-
-<!-- ========================================================================= -->
-<!-- EXPERIENCE & SOFTWARE APPS                                                -->
-<!-- ========================================================================= -->
-<section class="w-full px-gutter lg:px-margin py-16 bg-surface-container-low/75 backdrop-blur-md border-t border-outline-variant/20 relative z-10" id="software-systems">
-<div class="max-w-7xl mx-auto">
-<div class="mb-space-lg flex flex-col md:flex-row md:items-end justify-between gap-3">
-<div>
-<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase block mb-1" data-i18n="exp_tag">
-          // Experience &amp; Apps
-        </span>
-<h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="exp_title">
-          Real-World Products &amp; Internships
-        </h2>
-</div>
-<span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-lg border border-primary/30 bg-surface-container text-primary font-label-sm text-label-sm self-start md:self-auto"><span class="material-symbols-outlined text-[16px]">work</span> <span data-i18n="exp_badge">Internships, Startup &amp; Freelance</span></span>
-</div>
-
-<div class="space-y-space-lg">
-  <!-- Featured Experience: CAAR Internship (Full Width) -->
-  <div class="p-space-lg rounded-xl bg-surface-container/95 border border-primary/35 flex flex-col justify-between hover:border-primary/70 transition-colors duration-200 group relative overflow-hidden">
-    <div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-primary via-tertiary to-secondary"></div>
-    <div>
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-space-sm">
-        <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/30 font-semibold">
-          Django · React · SQL · Docker · AI Assistant
-        </span>
-        <span class="font-label-sm text-label-sm text-secondary-fixed font-semibold">
-          Sept – Oct 2026 (23 working days)
-        </span>
-      </div>
-      <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
-        IT Support Platform — Intern, CAAR (Algerian insurance &amp; reinsurance company)
-      </h3>
-      <ul class="space-y-1.5 font-body-md text-body-md text-on-surface-variant list-disc pl-5 mb-space-md">
-        <li>Built, with one teammate, a web platform that replaced email-based IT support, giving staff a clear way to report, track, and resolve problems.</li>
-        <li>Added an AI assistant that suggests how technicians can fix each request.</li>
-        <li>Worked closely with the IT team through daily check-ins, delivered a final demo, and wrote user and deployment guides, all within 23 working days.</li>
-      </ul>
-    </div>
-    <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
-      <span class="font-label-sm text-label-sm text-outline">CAAR IT Department · Internship</span>
-      <span class="font-label-sm text-label-sm text-secondary-fixed flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">lock</span> Internal Project</span>
-    </div>
-  </div>
-
-  <!-- 2-Column Row: Navigui + Atidal -->
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
-    <!-- App 1: Navigui -->
-    <div class="p-space-lg rounded-xl bg-surface-container/95 border border-outline-variant/30 flex flex-col justify-between hover:border-secondary/60 transition-colors duration-200 group">
-      <div>
-        <div class="flex items-center justify-between gap-2 mb-space-sm">
-          <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/20">
-            Flutter · Mobile App · Leadership
-          </span>
-          <span class="font-label-sm text-label-sm text-primary shrink-0">Co-founder &amp; CEO</span>
-        </div>
-        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
-          Navigui — Mobile App
-        </h3>
-        <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
-          Lead the design and development of a mobile app that connects users through profiles and smart matching, taking it from the first idea to a working version.
-        </p>
-      </div>
-      <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
-        <span class="font-label-sm text-label-sm text-outline">2025 – present</span>
-        <a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
-          GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- App 2: Atidal Travel Agency Website -->
-    <div class="p-space-lg rounded-xl bg-surface-container/95 border border-outline-variant/30 flex flex-col justify-between hover:border-primary-container/60 transition-colors duration-200 group">
-      <div>
-        <div class="flex items-center justify-between gap-2 mb-space-sm">
-          <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-container font-label-sm text-label-sm border border-primary-container/20">
-            React · Web Design · Freelance
-          </span>
-          <span class="font-label-sm text-label-sm text-primary shrink-0">Freelance · 2025</span>
-        </div>
-        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
-          Atidal Travel Agency Website
-        </h3>
-        <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
-          Built a clean, user-friendly booking website interface for a travel agency.
-        </p>
-      </div>
-      <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
-        <span class="font-label-sm text-label-sm text-outline">Freelance · 2025</span>
-        <a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
-          GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
-        </a>
-      </div>
-    </div>
-  </div>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="true" aria-label="Slide 1: Qantra Multimodal RAG"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 2: VirusScope Malware Detection"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 3: Darija LLM Addiction Assistant"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 4: Drone Delivery Route Optimisation"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 5: Navigui Mobile App"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 6: Phishing Email Detector"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 7: Network Traffic & Anomaly Detection"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 8: IntelliCanteen"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 9: Atidal Travel Agency Website"></button>
 </div>
 </div>
 </section>
@@ -666,11 +710,11 @@ body::after {
       <!-- Top HUD Controls -->
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Pond atmosphere preset">
-          <button type="button" data-nagomi-weather="moonlight" aria-pressed="true" class="nagomi-hud-btn">Moonlight</button>
-          <button type="button" data-nagomi-weather="deep-clear" aria-pressed="false" class="nagomi-hud-btn">Deep Clear</button>
-          <button type="button" data-nagomi-weather="sunny" aria-pressed="false" class="nagomi-hud-btn">Sunny</button>
-          <button type="button" data-nagomi-weather="sunset" aria-pressed="false" class="nagomi-hud-btn">Sunset</button>
-          <button type="button" data-nagomi-weather="rain" aria-pressed="false" class="nagomi-hud-btn">Rain</button>
+          <button type="button" data-nagomi-weather="moonlight" aria-pressed="true" class="nagomi-hud-btn" data-i18n="pond_w_moonlight">Moonlight</button>
+          <button type="button" data-nagomi-weather="deep-clear" aria-pressed="false" class="nagomi-hud-btn" data-i18n="pond_w_deep_clear">Deep Clear</button>
+          <button type="button" data-nagomi-weather="sunny" aria-pressed="false" class="nagomi-hud-btn" data-i18n="pond_w_sunny">Sunny</button>
+          <button type="button" data-nagomi-weather="sunset" aria-pressed="false" class="nagomi-hud-btn" data-i18n="pond_w_sunset">Sunset</button>
+          <button type="button" data-nagomi-weather="rain" aria-pressed="false" class="nagomi-hud-btn" data-i18n="pond_w_rain">Rain</button>
         </div>
 
         <div class="flex flex-wrap items-center gap-1.5">
@@ -699,7 +743,7 @@ body::after {
               <span class="material-symbols-outlined text-primary text-[20px]">smart_toy</span>
               <span class="font-headline-sm text-body-lg text-on-surface font-semibold" data-i18n="qa_header">Portfolio Q&amp;A</span>
             </div>
-            <span class="px-2 py-0.5 rounded text-[11px] font-mono text-secondary-fixed bg-surface-container-high/90 border border-secondary/30">CV Assistant</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-mono text-secondary-fixed bg-surface-container-high/90 border border-secondary/30" data-i18n="qa_assistant_badge">CV Assistant</span>
           </div>
 
           <div class="mb-space-md">
@@ -741,7 +785,7 @@ body::after {
           <form class="mt-space-md flex items-center gap-2 border-t border-outline-variant/30 pt-3" onsubmit="handleRecruiterSubmit(event)">
             <div class="relative flex-1">
               <label for="recruiter-input" class="sr-only">Ask a question about Malak's CV</label>
-              <input autocomplete="off" class="w-full bg-surface-container-lowest/95 border border-outline-variant/45 rounded-xl px-4 py-2.5 text-on-surface font-code-md text-[13px] placeholder:text-outline/70 focus:border-primary transition-colors" id="recruiter-input" placeholder="Ask a question (e.g., 'CAAR internship', 'Flutter', 'Contact')..." type="text"/>
+              <input autocomplete="off" class="w-full bg-surface-container-lowest/95 border border-outline-variant/45 rounded-xl px-4 py-2.5 text-on-surface font-code-md text-[13px] placeholder:text-outline/70 focus:border-primary transition-colors" id="recruiter-input" placeholder="Ask a question (e.g., 'CAAR internship', 'Qantra', 'Contact')..." data-i18n-placeholder="qa_input_placeholder" type="text"/>
             </div>
             <button type="submit" aria-label="Send question" class="px-4 py-2.5 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed transition-colors flex items-center justify-center shrink-0">
               <span class="material-symbols-outlined text-[18px]">send</span>
@@ -821,7 +865,7 @@ body::after {
                 </a>
               </div>
             </div>
-            <button type="button" onclick="copyEmailAddress()" id="copy-email-btn" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-colors shrink-0">
+            <button type="button" onclick="copyEmailAddress()" id="copy-email-btn" data-i18n="copy_btn" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-colors shrink-0">
               Copy
             </button>
           </div>
@@ -833,23 +877,32 @@ body::after {
               </div>
               <div>
                 <span class="font-label-sm text-[10px] text-primary/85 uppercase tracking-wider block" data-i18n="contact_phone_label">PHONE</span>
-                <span class="font-code-md text-xs text-on-surface block">+213 551 37 75 47</span>
-                <span class="font-label-sm text-[10px] text-outline block">ENSIA · Algeria</span>
+                <span class="font-code-md text-xs text-on-surface block" dir="ltr">+213 551 37 75 47</span>
+                <span class="font-label-sm text-[10px] text-outline block" data-i18n="contact_loc_label">ENSIA · Algeria</span>
               </div>
             </div>
 
-            <a href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download class="p-3.5 rounded-xl bg-gradient-to-br from-[#ffb7c5]/20 via-primary/15 to-[#181326] border border-[#ffb7c5]/40 hover:border-[#ffb7c5] transition-colors flex items-center justify-between group">
+            <div class="p-3.5 rounded-xl bg-gradient-to-br from-[#ffb7c5]/20 via-primary/15 to-[#181326] border border-[#ffb7c5]/40 flex flex-col justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
-                <div class="w-9 h-9 rounded-lg bg-[#ffb7c5] text-[#1a0f18] flex items-center justify-center font-bold shrink-0">
-                  <span class="material-symbols-outlined text-[20px]">download</span>
+                <div class="w-8 h-8 rounded-lg bg-[#ffb7c5] text-[#1a0f18] flex items-center justify-center font-bold shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">download</span>
                 </div>
                 <div>
-                  <span class="font-label-sm text-[10px] text-[#ffb7c5] uppercase tracking-wider block font-semibold">RESUME</span>
-                  <span class="font-code-md text-xs text-on-surface block" data-i18n="contact_cv_btn">Download CV (PDF)</span>
+                  <span class="font-label-sm text-[10px] text-[#ffb7c5] uppercase tracking-wider block font-semibold" data-i18n="contact_resume_label">RESUME / CV (PDF)</span>
+                  <span class="font-code-md text-[11px] text-on-surface-variant block" data-i18n="contact_cv_choose">Choose version:</span>
                 </div>
               </div>
-              <span class="material-symbols-outlined text-[#ffb7c5] text-[18px]">arrow_outward</span>
-            </a>
+              <div class="flex items-center gap-2">
+                <a href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download class="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-[#ffb7c5] text-[#1a0f18] font-label-sm text-[11px] font-bold hover:opacity-90 transition-opacity">
+                  <span data-i18n="contact_cv_en">English CV</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+                </a>
+                <a href="Mezigheche_MalakYasmine_CV_FR.pdf" target="_blank" rel="noopener noreferrer" download class="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-surface-container-high border border-[#ffb7c5]/45 text-[#ffb7c5] font-label-sm text-[11px] font-bold hover:bg-[#ffb7c5]/15 transition-colors">
+                  <span data-i18n="contact_cv_fr">French CV</span>
+                  <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -898,14 +951,14 @@ body::after {
                 <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_name_label" for="sender-name">
                   Your Name
                 </label>
-                <input id="sender-name" name="name" type="text" required autocomplete="name" aria-describedby="error-name" placeholder="Your name or organization" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55"/>
+                <input id="sender-name" name="name" type="text" required autocomplete="name" aria-describedby="error-name" placeholder="Your name or organization" data-i18n-placeholder="form_name_placeholder" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55"/>
                 <p id="error-name" class="field-error hidden" role="alert"></p>
               </div>
               <div>
                 <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_email_label" for="sender-email">
                   Your Email
                 </label>
-                <input id="sender-email" name="email" type="email" required autocomplete="email" aria-describedby="error-email" placeholder="name@company.com" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55"/>
+                <input id="sender-email" name="email" type="email" required autocomplete="email" aria-describedby="error-email" placeholder="name@company.com" data-i18n-placeholder="form_email_placeholder" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55"/>
                 <p id="error-email" class="field-error hidden" role="alert"></p>
               </div>
             </div>
@@ -915,7 +968,7 @@ body::after {
               <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_msg_label" for="sender-message">
                 Message
               </label>
-              <textarea id="sender-message" name="message" rows="4" required minlength="10" aria-describedby="error-message" placeholder="Write your message here (at least 10 characters)..." class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55 resize-y"></textarea>
+              <textarea id="sender-message" name="message" rows="4" required minlength="10" aria-describedby="error-message" placeholder="Write your message here (at least 10 characters)..." data-i18n-placeholder="form_msg_placeholder" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55 resize-y"></textarea>
               <p id="error-message" class="field-error hidden" role="alert"></p>
             </div>
 
@@ -935,16 +988,19 @@ body::after {
 
         <!-- Bottom Direct Links -->
         <div class="mt-space-lg pt-space-md border-t border-[#ffb7c5]/20 flex flex-wrap items-center justify-between gap-4">
-          <span class="font-label-sm text-[11px] text-outline uppercase tracking-widest">Links</span>
+          <span class="font-label-sm text-[11px] text-outline uppercase tracking-widest" data-i18n="contact_links_label">Links</span>
           <div class="flex flex-wrap items-center gap-space-md">
             <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-[#ffb7c5] transition-colors" href="https://github.com/malakneedshelp" rel="noopener noreferrer" target="_blank">
               <span class="material-symbols-outlined text-[16px]">code</span> GitHub (malakneedshelp)
             </a>
             <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:malak.yasmine.mezigheche@ensia.edu.dz">
-              <span class="material-symbols-outlined text-[16px]">alternate_email</span> Email
+              <span class="material-symbols-outlined text-[16px]">alternate_email</span> <span data-i18n="contact_link_email">Email</span>
             </a>
             <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download>
-              <span class="material-symbols-outlined text-[16px]">description</span> CV (PDF)
+              <span class="material-symbols-outlined text-[16px]">description</span> <span data-i18n="cv_btn_en">CV EN</span>
+            </a>
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="Mezigheche_MalakYasmine_CV_FR.pdf" target="_blank" rel="noopener noreferrer" download>
+              <span class="material-symbols-outlined text-[16px]">description</span> <span data-i18n="cv_btn_fr">CV FR</span>
             </a>
           </div>
         </div>
@@ -984,12 +1040,13 @@ body::after {
     }
     const btn = document.getElementById('copy-email-btn');
     if (btn) {
-      const oldText = btn.textContent;
-      btn.textContent = "Copied!";
+      const copiedLabel = currentLang === 'fr' ? 'Copié !' : currentLang === 'ar' ? 'تم النسخ!' : 'Copied!';
+      btn.textContent = copiedLabel;
       btn.className = "px-2.5 py-1 rounded-lg bg-[#ffb7c5] text-[#1a0f18] font-label-sm text-[11px] font-bold transition-colors shrink-0";
       if (typeof triggerSakuraBloomBurst === 'function') triggerSakuraBloomBurst(4);
       setTimeout(() => {
-        btn.textContent = oldText;
+        const dict = I18N_DICT[currentLang] || I18N_DICT.en;
+        btn.textContent = dict.copy_btn || 'Copy';
         btn.className = "px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-colors shrink-0";
       }, 2200);
     }
@@ -1006,35 +1063,35 @@ body::after {
         shard: "1 OF 6 · AI & MACHINE LEARNING",
         level: "Core AI Skills",
         title: "AI & Machine Learning",
-        desc: "Building smart models that detect risks, forecast demand, and assist users with everyday decisions.",
-        tags: ["Python", "Machine Learning", "Deep Learning (PyTorch)", "NLP"],
+        desc: "Building smart models that detect malware & phishing, model network anomalies, evaluate RAG chunks, and support users in Algerian Darija.",
+        tags: ["Python", "PyTorch", "XGBoost", "LSTM", "Random Forest", "NLP & LLMs", "HuggingFace"],
         proofTitle: "Used In:",
-        proofDesc: "Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day attendance forecasting."
+        proofDesc: "VirusScope malware detection (98.4% static / 97.9% sandbox), Phishing Detector (98.5% accuracy), Darija LLM Addiction Assistant, and IntelliCanteen."
       },
       2: {
         shard: "2 OF 6 · OPTIMISATION & DATA",
         level: "Decision & Analytics",
         title: "Optimisation & Data Analysis",
-        desc: "Solving route planning and resource problems under real-world constraints, paired with clear visual dashboards.",
-        tags: ["Optimisation", "Data Visualisation", "Data Mining", "Python"],
+        desc: "Solving route planning under real constraints and applying data mining & visualisation to extract actionable insights.",
+        tags: ["Optimisation", "Data Mining", "Data Visualisation", "Dash / Plotly", "OMNeT++", "Python"],
         proofTitle: "Used In:",
-        proofDesc: "Drone Delivery Route Optimisation tested on 4,000+ real GPS points, coming within 8% of the ideal solution in a fraction of the time."
+        proofDesc: "Qantra multimodal RAG chunk evaluation (published on HuggingFace) and Drone Route Optimisation on 4,000+ GPS points (<8% of optimal)."
       },
       3: {
         shard: "3 OF 6 · WEB & DATABASES",
         level: "Web Development",
         title: "Web Apps, Databases & Tools",
-        desc: "Designing and shipping practical web platforms from database structure to user interface and deployment.",
-        tags: ["Django", "React", "SQL", "Docker", "Git"],
+        desc: "Designing and shipping full-stack web platforms from PostgreSQL schemas and REST APIs to React UIs and Docker/Nginx deployment.",
+        tags: ["Django REST", "React", "Flask", "PostgreSQL / SQL", "Docker & Nginx", "Git"],
         proofTitle: "Used In:",
-        proofDesc: "CAAR IT Support Platform (built in 23 working days with an AI fix assistant) and Atidal Travel Agency booking interface."
+        proofDesc: "CAAR IT Support Platform (4 roles, Groq AI, JWT & Google OAuth2 in 23 days) and Atidal Travel Agency booking interface."
       },
       4: {
         shard: "4 OF 6 · MOBILE APPS",
         level: "Product & Mobile",
         title: "Mobile App Design & Development",
-        desc: "Taking a mobile product from early concept and user flows to a working cross-platform app.",
-        tags: ["Flutter", "App Design", "Smart Matching", "Mobile UI"],
+        desc: "Taking a mobile product from early concept and user flows to a working cross-platform app connected to REST APIs.",
+        tags: ["Flutter", "Dart", "REST APIs", "App Design", "Smart Matching"],
         proofTitle: "Used In:",
         proofDesc: "Navigui (Co-founder & CEO, 2025 – present), connecting users through profiles and smart matching."
       },
@@ -1062,37 +1119,37 @@ body::after {
         shard: "1 SUR 6 · IA & MACHINE LEARNING",
         level: "Compétences IA",
         title: "Intelligence Artificielle & Machine Learning",
-        desc: "Conception de modèles intelligents pour détecter les risques, anticiper la demande et assister les utilisateurs.",
-        tags: ["Python", "Machine Learning", "Deep Learning (PyTorch)", "NLP"],
+        desc: "Conception de modèles pour détecter malwares et phishing, prévoir le trafic, évaluer des pipelines RAG et dialoguer en darija.",
+        tags: ["Python", "PyTorch", "XGBoost", "LSTM", "Random Forest", "NLP & LLM", "HuggingFace"],
         proofTitle: "Appliqué dans :",
-        proofDesc: "Détecteur de phishing (98,5% de précision), Détection d'anomalies réseau et prévisions à 7 jours IntelliCanteen."
+        proofDesc: "VirusScope (98,4 % statique / 97,9 % sandbox), Détecteur de phishing (98,5 %), Assistant LLM en darija et IntelliCanteen."
       },
       2: {
         shard: "2 SUR 6 · OPTIMISATION & DONNÉES",
         level: "Décision & Analyse",
         title: "Optimisation & Analyse de Données",
-        desc: "Résolution de problèmes de tournées et d'allocation sous contraintes réelles avec tableaux de bord visuels.",
-        tags: ["Optimisation", "Visualisation de données", "Data Mining", "Python"],
+        desc: "Résolution de problèmes de tournées sous contraintes réelles, fouille de données et tableaux de bord visuels.",
+        tags: ["Optimisation", "Data Mining", "Visualisation de données", "Dash / Plotly", "OMNeT++", "Python"],
         proofTitle: "Appliqué dans :",
-        proofDesc: "Optimisation de tournées de drones testée sur 4 000+ points GPS réels, à moins de 8% de la solution idéale."
+        proofDesc: "Qantra (évaluation de segments pour RAG multimodal sur HuggingFace) et tournées de drones sur 4 000+ points GPS (<8 % de l'optimal)."
       },
       3: {
         shard: "3 SUR 6 · WEB & BASES DE DONNÉES",
         level: "Développement Web",
         title: "Applications Web, SQL & Outils",
-        desc: "Conception et déploiement complet de plateformes web pratiques, de la base de données à l'interface.",
-        tags: ["Django", "React", "SQL", "Docker", "Git"],
+        desc: "Conception et déploiement complet de plateformes web, de PostgreSQL et APIs REST jusqu'à React et Docker/Nginx.",
+        tags: ["Django REST", "React", "Flask", "PostgreSQL / SQL", "Docker & Nginx", "Git"],
         proofTitle: "Appliqué dans :",
-        proofDesc: "Plateforme de support IT chez CAAR (réalisée en 23 jours ouvrables avec assistant IA) et site de réservation Atidal."
+        proofDesc: "Plateforme support IT CAAR (4 rôles, API Groq, JWT & Google OAuth2 en 23 jours) et interface Atidal Travel."
       },
       4: {
         shard: "4 SUR 6 · APPLICATIONS MOBILES",
         level: "Produit & Mobile",
         title: "Conception & Développement Mobile",
-        desc: "Pilotage d'un produit mobile depuis l'idée initiale et les parcours utilisateurs jusqu'à une version fonctionnelle.",
-        tags: ["Flutter", "Conception d'app", "Mise en relation intelligente", "UI Mobile"],
+        desc: "Pilotage d'un produit mobile de l'idée initiale et des parcours utilisateurs jusqu'à une version fonctionnelle connectée.",
+        tags: ["Flutter", "Dart", "API REST", "Conception d'app", "Matching intelligent"],
         proofTitle: "Appliqué dans :",
-        proofDesc: "Navigui (Co-fondatrice & CEO, 2025 – présent), connectant les utilisateurs via profils et matching intelligent."
+        proofDesc: "Navigui (Co-fondatrice & CEO, 2025 – en cours), connectant les utilisateurs via profils et matching intelligent."
       },
       5: {
         shard: "5 SUR 6 · LEADERSHIP & COMMUNICATION",
@@ -1107,7 +1164,7 @@ body::after {
         shard: "6 SUR 6 · FORMATION & LANGUES",
         level: "ENSIA · Algérie",
         title: "Formation & Langues",
-        desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5) à l'ENSIA (2022 – présent), après un Baccalauréat Mathématiques (Mention Très Bien, 2022).",
+        desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5) à l'ENSIA (2022 – en cours), après un Baccalauréat Mathématiques (Mention Très Bien, 2022).",
         tags: ["Arabe (Natif)", "Anglais (Courant)", "Français (B2)", "IHM", "Robotique Mobile", "Génie Logiciel"],
         proofTitle: "Cours ENSIA :",
         proofDesc: "Machine Learning, Deep Learning, NLP, Optimisation, Robotique Mobile, IHM, Réseaux sans fil, Data Mining, Génie Logiciel."
@@ -1118,35 +1175,35 @@ body::after {
         shard: "1 من 6 · الذكاء الاصطناعي والتعلم الآلي",
         level: "مهارات أساسية",
         title: "الذكاء الاصطناعي والتعلم الآلي",
-        desc: "بناء نماذج ذكية لاكتشاف المخاطر والتنبؤ بالطلب ومساعدة المستخدمين في القرارات اليومية.",
-        tags: ["Python", "التعلم الآلي", "التعلم العميق (PyTorch)", "معالجة اللغة"],
+        desc: "بناء نماذج ذكية لاكتشاف البرمجيات الخبيثة والتصيد، مراقبة الشبكات، تقييم أنظمة RAG، ومساعدة المستخدمين بالدارجة.",
+        tags: ["Python", "PyTorch", "XGBoost", "LSTM", "Random Forest", "معالجة اللغة", "HuggingFace"],
         proofTitle: "مُطبق في:",
-        proofDesc: "كاشف رسائل التصيد (دقة 98.5%)، كشف شذوذ الشبكة، والتنبؤ بحضور المطعم الجامعي لمدة 7 أيام."
+        proofDesc: "VirusScope (دقة 98.4% تحليل ثابت و97.9% سلوكي)، كاشف التصيد (98.5%)، مساعد الإدمان بالدارجة، وIntelliCanteen."
       },
       2: {
         shard: "2 من 6 · الاستمثال والبيانات",
         level: "تحليل واتخاذ القرار",
         title: "الاستمثال وتحليل البيانات",
-        desc: "حل مسائل التخطيط وتوزيع الموارد تحت القيود الواقعية مع لوحات عرض بصرية واضحة.",
-        tags: ["الاستمثال", "تصوير البيانات", "التنقيب في البيانات", "Python"],
+        desc: "حل مسائل المسارات تحت القيود الواقعية وتطبيق التنقيب وتصوير البيانات لاستخلاص رؤى واضحة.",
+        tags: ["الاستمثال", "التنقيب في البيانات", "تصوير البيانات", "Dash / Plotly", "OMNeT++", "Python"],
         proofTitle: "مُطبق في:",
-        proofDesc: "تحسين مسارات طائرات التوصيل على أكثر من 4000 نقطة GPS حقيقية بدقة ضمن 8% من الحل المثالي."
+        proofDesc: "مشروع Qantra لتقييم مقاطع RAG متعدد الوسائط على HuggingFace، وتوجيه الطائرات على 4000+ نقطة GPS."
       },
       3: {
         shard: "3 من 6 · الويب وقواعد البيانات",
         level: "تطوير الويب",
         title: "تطبيقات الويب وقواعد البيانات",
-        desc: "تصميم وتنفيذ منصات ويب عملية من هيكل قاعدة البيانات إلى واجهة المستخدم والنشر.",
-        tags: ["Django", "React", "SQL", "Docker", "Git"],
+        desc: "تصميم ونشر منصات ويب متكاملة من قواعد بيانات PostgreSQL وواجهات REST إلى React وDocker/Nginx.",
+        tags: ["Django REST", "React", "Flask", "PostgreSQL / SQL", "Docker & Nginx", "Git"],
         proofTitle: "مُطبق في:",
-        proofDesc: "منصة الدعم التقني في CAAR خلال 23 يوم عمل مع مساعد ذكاء اصطناعي، وواجهة حجز وكالة Atidal."
+        proofDesc: "منصة الدعم التقني في CAAR (4 أدوار، ذكاء اصطناعي Groq، وJWT/OAuth2 خلال 23 يوم عمل) وموقع وكالة Atidal."
       },
       4: {
         shard: "4 من 6 · تطبيقات الهاتف",
         level: "المنتج والهاتف",
         title: "تصميم وتطوير تطبيقات الهاتف",
-        desc: "قيادة منتج هاتف من الفكرة الأولية وتدفقات المستخدمين إلى نسخة عملية متعددة المنصات.",
-        tags: ["Flutter", "تصميم التطبيقات", "المطابقة الذكية", "واجهة الهاتف"],
+        desc: "قيادة منتج هاتف من الفكرة الأولية وتدفقات المستخدمين إلى نسخة عملية متصلة بواجهات برمجة التطبيقات.",
+        tags: ["Flutter", "Dart", "REST API", "تصميم التطبيقات", "المطابقة الذكية"],
         proofTitle: "مُطبق في:",
         proofDesc: "Navigui (شريكة مؤسسة ومديرة تنفيذية، 2025 – الآن) لربط المستخدمين عبر الملفات والمطابقة الذكية."
       },
@@ -1177,10 +1234,17 @@ body::after {
     const data = langSet[id];
     if (!data) return;
 
-    document.querySelectorAll('.plate-shard-btn').forEach(btn => {
-      const active = Number(btn.getAttribute('data-shard')) === id;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', String(active));
+    const plateStage = document.getElementById('kintsugi-plate-stage');
+    if (plateStage) {
+      plateStage.classList.add('has-active');
+    }
+
+    document.querySelectorAll('.kintsugi-shard-layer, .kintsugi-shard-label, .kintsugi-hit-path').forEach(el => {
+      const active = Number(el.getAttribute('data-shard')) === id;
+      el.classList.toggle('is-active', active);
+      if (el.hasAttribute('aria-pressed')) {
+        el.setAttribute('aria-pressed', String(active));
+      }
     });
 
     for (let i = 1; i <= 6; i++) {
@@ -1189,9 +1253,9 @@ body::after {
         const active = i === id;
         btn.setAttribute('aria-pressed', String(active));
         if (active) {
-          btn.className = "px-3 py-1 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold transition-colors";
+          btn.className = "px-3 py-1.5 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold transition-colors";
         } else {
-          btn.className = "px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-colors";
+          btn.className = "px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-colors";
         }
       }
     }
@@ -1210,13 +1274,14 @@ body::after {
         const tagsContainer = document.getElementById('skill-tags');
         if (tagsContainer) {
           tagsContainer.innerHTML = data.tags.map(t =>
-            `<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary border border-primary/20 text-label-sm font-label-sm font-mono">${t}</span>`
+            `<span class="px-3 py-1 rounded-full bg-white/5 text-primary border border-primary/25 text-[11px] font-label-sm font-mono">${t}</span>`
           ).join('');
         }
         card.style.opacity = '1';
       }, 80);
     }
   }
+  window.selectPlatePiece = selectPlatePiece;
 
   // =========================================================================
   // MULTI-LANGUAGE TRANSLATION SYSTEM (ENGLISH / FRANÇAIS / العربية)
@@ -1228,10 +1293,11 @@ body::after {
     en: {
       header_sub: "AI Engineering Student · ENSIA",
       nav_tech: "Skills",
-      nav_lab: "AI Projects",
-      nav_sys: "Experience &amp; Apps",
+      nav_lab: "Experience &amp; Projects",
       nav_recruiter: "Ask About Me",
       nav_contact: "Contact",
+      cv_btn_en: "CV EN",
+      cv_btn_fr: "CV FR",
       hero_badge: "MALAK YASMINE MEZIGHECHE · 4th-Year AI Engineering Student · ENSIA",
       hero_title: "Turning Real Problems Into <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>Working Solutions.</span>",
       hero_prose: "Fourth-year AI engineering student at <span class='text-primary font-medium'>ENSIA</span> interested in human-centered AI, interdisciplinary research, and socially impactful technology. I turn real problems into working solutions, from smart prediction tools to mobile and web apps. Currently seeking an internship.",
@@ -1250,28 +1316,101 @@ body::after {
       skills_tag: "Skills &amp; Background",
       skills_title: "Skills, Tools &amp; Education",
       skills_hint: "Select any shard on the plate or category below to inspect details.",
+      shard_lbl_1: "AI &amp; ML",
+      shard_lbl_2: "Optimisation",
+      shard_lbl_3: "Web &amp; SQL",
+      shard_lbl_4: "Mobile",
+      shard_lbl_5: "Leadership",
+      shard_lbl_6: "Education",
+      shard_btn_1: "1. AI &amp; ML",
+      shard_btn_2: "2. Optimisation",
+      shard_btn_3: "3. Web &amp; DBs",
+      shard_btn_4: "4. Mobile",
+      shard_btn_5: "5. Leadership",
+      shard_btn_6: "6. Education",
       skills_card_tools_label: "Skills &amp; Tools",
+      skills_card_meta: "ENSIA · 4th Year (Bac+5)",
       skills_see_projects: "See Projects",
       skills_summary_ai_title: "AI &amp; Data",
-      skills_summary_ai_body: "Python, Machine Learning, Deep Learning (PyTorch), optimisation, data visualisation, data mining.",
+      skills_summary_ai_body: "Python, Machine Learning, Deep Learning (PyTorch, LSTM, XGBoost), NLP &amp; LLMs, optimisation, data mining &amp; visualisation.",
       skills_summary_sw_title: "Software &amp; Systems",
-      skills_summary_sw_body: "Mobile apps (Flutter), web development (React, Django), databases (SQL), Docker, Git.",
+      skills_summary_sw_body: "Mobile apps (Flutter, Dart), web development (React, Django REST, Flask), PostgreSQL / SQL, Docker, Nginx, Git.",
       skills_summary_soft_title: "People &amp; Languages",
       skills_summary_soft_body: "Leadership, teamwork, explaining technical work to non-technical users, documentation · Arabic (native), English (fluent), French (B2).",
-      projects_tag: "AI &amp; Data Projects",
-      projects_title: "Turning Data Into Useful Tools",
-      projects_sub: "Scroll, swipe, or use the controls to browse ENSIA AI projects.",
-      exp_tag: "// Experience &amp; Apps",
-      exp_title: "Real-World Products &amp; Internships",
-      exp_badge: "Internships, Startup &amp; Freelance",
+      projects_tag: "Experience &amp; Projects",
+      projects_title: "Real-World Experience &amp; AI Projects",
+      projects_sub: "Featured internship plus scrollable AI, research, mobile, and web builds.",
+      exp_badge: "Internships, Startup, Research &amp; Freelance",
+      caar_stack: "Django REST · PostgreSQL · React · Docker · Groq AI",
+      caar_dates: "Sept – Oct 2026 (23 working days)",
+      caar_title: "IT Support Platform — Intern, CAAR (Algerian insurance &amp; reinsurance company)",
+      caar_b1: "Built, with one teammate, a 4-role web platform replacing email-based IT support so staff can report, track, and resolve requests clearly.",
+      caar_b2: "Added a Groq-powered AI assistant that suggests fixes for technicians, secured with JWT &amp; Google OAuth2 and deployed with Docker &amp; Nginx.",
+      caar_b3: "Worked closely with the IT team through daily check-ins, delivered a final demo, and wrote user and deployment guides within 23 working days.",
+      caar_footer_left: "CAAR IT Department · Internship",
+      caar_footer_right: "Internal Project",
+      gallery_bar_label: "Scroll, swipe, or use arrows to explore all 9 projects",
+      p1_meta: "ENSIA · Research · 2025",
+      p1_title: "Qantra — Multimodal RAG Chunk Evaluation",
+      p1_b1: "Evaluated document chunk quality inside a multimodal RAG pipeline using data mining methods under academic supervision.",
+      p1_b2: "Compared chunking strategies to improve retrieval relevance and published the dataset on HuggingFace.",
+      p1_foot: "Multimodal RAG · Dataset on HuggingFace",
+      p2_meta: "Team of 5 · 2025",
+      p2_title: "VirusScope — Malware Detection Pipeline",
+      p2_b1: "Collected and structured a malware &amp; benign binary dataset (published on HuggingFace) and built a full local pipeline.",
+      p2_b2: "Achieved 98.4% static analysis accuracy and 97.9% behavioral detection accuracy using Cuckoo Sandbox.",
+      p2_foot: "98.4% static · 97.9% sandbox detection",
+      p3_meta: "ENSIA · In Progress",
+      p3_title: "Darija LLM Assistant — Addiction Support",
+      p3_b1: "Designing an Algerian-dialect (Darija) conversational assistant aligned with WHO and UNODC guidance.",
+      p3_b2: "Defining agent safety rules and building the domain dataset for responsible supportive dialogue.",
+      p3_foot: "WHO / UNODC framed · Safety rules",
+      p4_meta: "ENSIA · 2025",
+      p4_title: "Drone Delivery Route Optimisation",
+      p4_b1: "Planned efficient delivery routes for drone fleets under real-world limits (load, battery, no-fly zones), tested on 4,000+ real GPS points.",
+      p4_b2: "The best method came within 8% of the ideal solution in a fraction of the time.",
+      p4_foot: "4,000+ GPS points · Within 8% of ideal",
+      p5_meta: "Co-founder &amp; CEO · 2025–present",
+      p5_title: "Navigui — Mobile App",
+      p5_b1: "Leading the design and development of a mobile app connecting users through profiles and smart matching.",
+      p5_b2: "Guiding product design, architecture, and roadmap from initial concept to a working release.",
+      p5_foot: "2025 – present · Cross-platform mobile",
+      p6_meta: "Team of 5 · 2025",
+      p6_title: "Phishing Email Detector (Gmail Extension)",
+      p6_b1: "Trained a phishing classifier reaching 98.5% accuracy (0.979 F1 score) across 777 test emails.",
+      p6_b2: "Packaged with a Flask API and Gmail browser extension showing live confidence scores.",
+      p6_foot: "98.5% accuracy · F1 0.979 · Gmail",
+      p7_meta: "Team of 4 · 2025",
+      p7_title: "Network Traffic &amp; Anomaly Detection",
+      p7_b1: "Classifies 5 types of network congestion and predicts short-term traffic with LSTM &amp; XGBoost.",
+      p7_b2: "Built a real-time Dash/Plotly monitoring dashboard with live anomaly alerts.",
+      p7_foot: "5 congestion classes · Live dashboard",
+      p8_meta: "ENSIA · 2025",
+      p8_title: "IntelliCanteen — Attendance Forecasting",
+      p8_b1: "Predicts daily canteen attendance using historical records and academic calendar signals.",
+      p8_b2: "Includes an interactive dashboard showing 7-day forecasts and confidence intervals.",
+      p8_foot: "7-day forecasts &amp; confidence bands",
+      p9_meta: "Freelance · 2025",
+      p9_title: "Atidal Travel Agency Website",
+      p9_b1: "Built a clean, user-friendly booking website interface tailored for a travel agency.",
+      p9_b2: "Focused on responsive layouts and intuitive trip browsing connected to backend REST APIs.",
+      p9_foot: "Responsive React booking UI",
       recruiter_tag: "Quick Q&amp;A · Interactive Koi Pond",
       recruiter_title: "Ask About My Background",
       recruiter_status: "Click or tap the pond around the console to create ripples and call the koi",
+      pond_w_moonlight: "Moonlight",
+      pond_w_deep_clear: "Deep Clear",
+      pond_w_sunny: "Sunny",
+      pond_w_sunset: "Sunset",
+      pond_w_rain: "Rain",
       qa_pond_scatter: "Scatter",
       qa_pond_pause: "Pause",
+      qa_pond_resume: "Resume",
       qa_pond_toggle_view: "Pond View",
+      qa_pond_show_qa: "Show Q&amp;A",
       qa_pond_hint: "Tip: Click anywhere on the water to attract the koi, or switch to Pond View",
       qa_header: "Portfolio Q&amp;A",
+      qa_assistant_badge: "CV Assistant",
       qa_quick_prompts: "Popular Questions (Click to Ask):",
       q_why_hire: "About Malak",
       q_caar: "CAAR Internship",
@@ -1280,31 +1419,50 @@ body::after {
       q_stack: "Skills &amp; Languages",
       q_contact: "Internship &amp; Contact",
       bot_greeting_title: "Hi! Ask me anything about Malak's CV.",
-      bot_greeting_body: "Click one of the topics above or type a question below about her ENSIA education, CAAR internship, Navigui app, or AI projects.",
+      bot_greeting_body: "Click one of the topics above or type a question below about her ENSIA education, CAAR internship, Navigui, Qantra, VirusScope, or Darija LLM projects.",
+      qa_input_placeholder: "Ask a question (e.g., 'CAAR', 'Qantra', 'VirusScope', 'Contact')...",
       contact_tag: "Get in Touch",
       contact_title: "Open to Meaningful Internships &amp; Collaborations.",
       contact_subtitle: "Seeking an internship to apply my AI and software skills, collaborate across disciplines, and contribute to meaningful projects.",
       contact_email_label: "EMAIL",
+      copy_btn: "Copy",
       contact_phone_label: "PHONE",
-      contact_cv_btn: "Download CV (PDF)",
+      contact_loc_label: "ENSIA · Algeria",
+      contact_resume_label: "RESUME / CV (PDF)",
+      contact_cv_choose: "Choose version:",
+      contact_cv_en: "English CV",
+      contact_cv_fr: "French CV",
       form_header: "Send a Message",
       form_intent_label: "Topic",
       intent_research: "Internship",
       intent_eng: "Research / Project",
       intent_startup: "General",
       form_name_label: "Your Name",
+      form_name_placeholder: "Your name or organization",
       form_email_label: "Your Email",
+      form_email_placeholder: "name@company.com",
       form_msg_label: "Message",
+      form_msg_placeholder: "Write your message here (at least 10 characters)...",
       form_petal_note: "Direct delivery via FormSubmit with email fallback",
-      form_submit_btn: "Send Message"
+      form_submit_btn: "Send Message",
+      contact_links_label: "Links",
+      contact_link_email: "Email",
+      footer_role: "Fourth-year AI engineering student · ENSIA",
+      footer_copy: "© 2026 Malak Yasmine Mezigheche",
+      footer_open: "Open to internships",
+      footer_nav_skills: "Skills",
+      footer_nav_projects: "Experience &amp; Projects",
+      footer_nav_qa: "Q&amp;A · Pond",
+      footer_nav_contact: "Contact"
     },
     fr: {
       header_sub: "Étudiante Ingénieure en IA · ENSIA",
       nav_tech: "Compétences",
-      nav_lab: "Projets IA",
-      nav_sys: "Expérience &amp; Apps",
+      nav_lab: "Expérience &amp; Projets",
       nav_recruiter: "Questions",
       nav_contact: "Contact",
+      cv_btn_en: "CV EN",
+      cv_btn_fr: "CV FR",
       hero_badge: "MALAK YASMINE MEZIGHECHE · 4ème Année Génie IA · ENSIA",
       hero_title: "Transformer des Problèmes Réels en <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>Solutions Concrètes.</span>",
       hero_prose: "Étudiante en 4ème année d'ingénierie en intelligence artificielle à l'<span class='text-primary font-medium'>ENSIA</span>, passionnée par l'IA centrée sur l'humain, la recherche interdisciplinaire et la technologie à impact social — des outils de prédiction aux applications mobiles et web.",
@@ -1312,39 +1470,112 @@ body::after {
       hero_btn_qa: "Questions Rapides",
       hero_btn_plate: "Compétences &amp; Formation",
       card1_label: "FORMATION",
-      card1_sub: "ENSIA · 2022–présent",
+      card1_sub: "ENSIA · 2022–en cours",
       card1_desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5), après un Baccalauréat Mathématiques (Mention Très Bien).",
       card2_label: "STAGE",
       card2_sub: "CAAR · Sept – Oct 2026",
-      card2_desc: "Création d'une plateforme web de support IT avec assistant IA de suggestions en 23 jours ouvrables.",
+      card2_desc: "Création d'une plateforme web de support IT avec assistant IA de suggestions en 23 jours ouvrés.",
       card3_label: "LEADERSHIP",
       card3_sub: "Navigui · Co-fondatrice &amp; CEO",
       card3_desc: "Direction de la conception et du développement d'une application mobile de mise en relation intelligente.",
       skills_tag: "Compétences &amp; Parcours",
       skills_title: "Compétences, Formation &amp; Outils",
       skills_hint: "Sélectionnez un fragment de l'assiette ou une catégorie ci-dessous pour voir les détails.",
+      shard_lbl_1: "IA &amp; ML",
+      shard_lbl_2: "Optimisation",
+      shard_lbl_3: "Web &amp; SQL",
+      shard_lbl_4: "Mobile",
+      shard_lbl_5: "Leadership",
+      shard_lbl_6: "Formation",
+      shard_btn_1: "1. IA &amp; ML",
+      shard_btn_2: "2. Optimisation",
+      shard_btn_3: "3. Web &amp; BD",
+      shard_btn_4: "4. Mobile",
+      shard_btn_5: "5. Leadership",
+      shard_btn_6: "6. Formation",
       skills_card_tools_label: "Compétences &amp; Outils",
+      skills_card_meta: "ENSIA · 4ème Année (Bac+5)",
       skills_see_projects: "Voir les Projets",
       skills_summary_ai_title: "IA &amp; Données",
-      skills_summary_ai_body: "Python, Machine Learning, Deep Learning (PyTorch), optimisation, visualisation de données, data mining.",
+      skills_summary_ai_body: "Python, Machine Learning, Deep Learning (PyTorch, LSTM, XGBoost), NLP &amp; LLM, optimisation, data mining &amp; visualisation.",
       skills_summary_sw_title: "Logiciel &amp; Systèmes",
-      skills_summary_sw_body: "Applications mobiles (Flutter), web (React, Django), bases de données (SQL), Docker, Git.",
+      skills_summary_sw_body: "Applications mobiles (Flutter, Dart), web (React, Django REST, Flask), PostgreSQL / SQL, Docker, Nginx, Git.",
       skills_summary_soft_title: "Humain &amp; Langues",
       skills_summary_soft_body: "Leadership, travail d'équipe, vulgarisation technique, documentation · Arabe (natif), Anglais (courant), Français (B2).",
-      projects_tag: "Projets IA &amp; Données",
-      projects_title: "Transformer les Données en Outils Utiles",
-      projects_sub: "Faites défiler, glissez ou utilisez les boutons pour parcourir les projets ENSIA.",
-      exp_tag: "// Expérience &amp; Applications",
-      exp_title: "Produits Réels &amp; Stages",
-      exp_badge: "Stages, Startup &amp; Freelance",
+      projects_tag: "Expérience &amp; Projets",
+      projects_title: "Expérience Terrain &amp; Projets IA",
+      projects_sub: "Stage chez CAAR puis galerie interactive de projets IA, recherche, mobile et web.",
+      exp_badge: "Stage, Startup, Recherche &amp; Freelance",
+      caar_stack: "Django REST · PostgreSQL · React · Docker · API Groq",
+      caar_dates: "Sept – Oct 2026 (23 jours ouvrés)",
+      caar_title: "Plateforme de Support IT — Stagiaire, CAAR (Compagnie Algérienne d'Assurance et de Réassurance)",
+      caar_b1: "Conception en binôme d'une plateforme web à 4 rôles remplaçant le support par e-mail pour signaler, suivre et résoudre les incidents.",
+      caar_b2: "Intégration d'un assistant IA (API Groq) proposant des pistes de résolution, avec JWT &amp; Google OAuth2 et déploiement Docker / Nginx.",
+      caar_b3: "Points quotidiens avec l'équipe IT, démonstration finale et rédaction des guides utilisateur et déploiement en 23 jours ouvrés.",
+      caar_footer_left: "Direction IT CAAR · Stage",
+      caar_footer_right: "Projet Interne",
+      gallery_bar_label: "Faites défiler, glissez ou utilisez les flèches pour explorer les 9 projets",
+      p1_meta: "ENSIA · Recherche · 2025",
+      p1_title: "Qantra — Évaluation de segments pour RAG multimodal",
+      p1_b1: "Évaluation de la qualité des segments de documents dans un pipeline RAG multimodal par des méthodes de fouille de données.",
+      p1_b2: "Analyse comparative de stratégies de découpage pour améliorer la pertinence ; dataset publié sur HuggingFace.",
+      p1_foot: "RAG multimodal · Dataset sur HuggingFace",
+      p2_meta: "Équipe de 5 · 2025",
+      p2_title: "VirusScope — Détection de malwares",
+      p2_b1: "Collecte et structuration du dataset de binaires (publié sur HuggingFace) avec pipeline complet déployé localement.",
+      p2_b2: "Analyse statique à 98,4 % de précision et analyse comportementale en Cuckoo Sandbox à 97,9 % de détection.",
+      p2_foot: "98,4 % statique · 97,9 % en sandbox",
+      p3_meta: "ENSIA · Projet en cours",
+      p3_title: "Assistant LLM en darija — Accompagnement addictions",
+      p3_b1: "Conception d'un assistant conversationnel en dialecte algérien (darija), cadré par les recommandations de l'OMS et de l'ONUDC.",
+      p3_b2: "Définition des règles de sécurité de l'agent et construction du jeu de données.",
+      p3_foot: "Cadre OMS / ONUDC · Règles de sécurité",
+      p4_meta: "ENSIA · 2025",
+      p4_title: "Optimisation de tournées de drones",
+      p4_b1: "Planification de tournées sous contraintes réelles (charge, batterie, zones interdites), testée sur plus de 4 000 points GPS.",
+      p4_b2: "La meilleure approche atteint moins de 8 % de la solution optimale en une fraction du temps.",
+      p4_foot: "4 000+ points GPS · <8 % de l'optimal",
+      p5_meta: "Co-fondatrice &amp; CEO · 2025–en cours",
+      p5_title: "Navigui — Application Mobile",
+      p5_b1: "Direction de la conception et du développement d'une application mobile de mise en relation via profils et matching intelligent.",
+      p5_b2: "Pilotage de l'architecture produit et de la feuille de route de l'idée initiale au prototype fonctionnel.",
+      p5_foot: "2025 – en cours · Mobile multi-plateforme",
+      p6_meta: "Équipe de 5 · 2025",
+      p6_title: "Détecteur d'e-mails de phishing (extension Gmail)",
+      p6_b1: "Modèle Random Forest à 98,5 % de précision (score F1 de 0,979) évalué sur 777 e-mails de test.",
+      p6_b2: "Intégré via une API Flask dans une extension navigateur affichant un score de confiance directement dans Gmail.",
+      p6_foot: "98,5 % précision · F1 0,979 · Gmail",
+      p7_meta: "Équipe de 4 · 2025",
+      p7_title: "Prédiction du trafic réseau &amp; détection d'anomalies",
+      p7_b1: "Classification de 5 types de congestion réseau et prédiction du trafic à court terme par LSTM &amp; XGBoost.",
+      p7_b2: "Tableau de bord Dash/Plotly en temps réel avec alertes d'anomalies et simulation OMNeT++.",
+      p7_foot: "5 classes de congestion · Tableau de bord",
+      p8_meta: "ENSIA · 2025",
+      p8_title: "IntelliCanteen — Prévision de fréquentation",
+      p8_b1: "Prévision de la fréquentation quotidienne d'une cantine à partir de données historiques et calendaires.",
+      p8_b2: "Tableau de bord interactif avec prévisions à 7 jours et intervalles de confiance.",
+      p8_foot: "Prévisions à 7 jours &amp; intervalles",
+      p9_meta: "Freelance · 2025",
+      p9_title: "Site web d'agence de voyage Atidal",
+      p9_b1: "Conception d'une interface claire et intuitive de réservation de voyages en React et JavaScript.",
+      p9_b2: "Mise en page réactive et navigation fluide connectée aux APIs REST.",
+      p9_foot: "Interface React de réservation",
       recruiter_tag: "Questions Rapides · Bassin Koï Interactif",
       recruiter_title: "Questions sur Mon Parcours",
       recruiter_status: "Cliquez dans l'eau autour de la console pour créer des ondes et attirer les carpes koï",
+      pond_w_moonlight: "Clair de lune",
+      pond_w_deep_clear: "Eau claire",
+      pond_w_sunny: "Ensoleillé",
+      pond_w_sunset: "Crépuscule",
+      pond_w_rain: "Pluie",
       qa_pond_scatter: "Disperser",
       qa_pond_pause: "Pause",
+      qa_pond_resume: "Reprendre",
       qa_pond_toggle_view: "Vue Bassin",
+      qa_pond_show_qa: "Afficher Q&amp;R",
       qa_pond_hint: "Astuce : cliquez sur l'eau pour attirer les koï ou passez en Vue Bassin",
       qa_header: "Assistant CV Rapide",
+      qa_assistant_badge: "Assistant CV",
       qa_quick_prompts: "Questions fréquentes (Cliquez pour demander) :",
       q_why_hire: "À propos de Malak",
       q_caar: "Stage chez CAAR",
@@ -1353,31 +1584,50 @@ body::after {
       q_stack: "Compétences &amp; Langues",
       q_contact: "Stage &amp; Contact",
       bot_greeting_title: "Bonjour ! Posez-moi vos questions sur le CV de Malak.",
-      bot_greeting_body: "Choisissez un sujet ci-dessus ou tapez une question ci-dessous sur l'ENSIA, CAAR, Navigui ou ses projets IA.",
+      bot_greeting_body: "Choisissez un sujet ci-dessus ou tapez une question ci-dessous sur l'ENSIA, CAAR, Navigui, Qantra, VirusScope ou l'assistant darija.",
+      qa_input_placeholder: "Posez une question (ex : 'CAAR', 'Qantra', 'VirusScope', 'Contact')...",
       contact_tag: "Contact",
       contact_title: "Ouverte aux Stages &amp; Collaborations Utiles.",
       contact_subtitle: "À la recherche d'un stage pour appliquer mes compétences en IA et développement, collaborer entre disciplines et contribuer à des projets utiles.",
       contact_email_label: "EMAIL",
+      copy_btn: "Copier",
       contact_phone_label: "TÉLÉPHONE",
-      contact_cv_btn: "Télécharger le CV (PDF)",
+      contact_loc_label: "ENSIA · Algérie",
+      contact_resume_label: "CURRICULUM VITAE (PDF)",
+      contact_cv_choose: "Choisir la version :",
+      contact_cv_en: "CV Anglais",
+      contact_cv_fr: "CV Français",
       form_header: "Envoyer un Message",
       form_intent_label: "Sujet",
       intent_research: "Stage",
-      intent_eng: "Projet / Collaboration",
+      intent_eng: "Projet / Recherche",
       intent_startup: "Général",
       form_name_label: "Votre Nom",
+      form_name_placeholder: "Votre nom ou organisation",
       form_email_label: "Votre Email",
+      form_email_placeholder: "nom@entreprise.com",
       form_msg_label: "Message",
+      form_msg_placeholder: "Écrivez votre message ici (10 caractères minimum)...",
       form_petal_note: "Envoi direct via FormSubmit avec solution email de secours",
-      form_submit_btn: "Envoyer le Message"
+      form_submit_btn: "Envoyer le Message",
+      contact_links_label: "Liens",
+      contact_link_email: "Email",
+      footer_role: "Étudiante en 4ème année d'ingénierie en IA · ENSIA",
+      footer_copy: "© 2026 Malak Yasmine Mezigheche",
+      footer_open: "Ouverte aux stages",
+      footer_nav_skills: "Compétences",
+      footer_nav_projects: "Expérience &amp; Projets",
+      footer_nav_qa: "Q&amp;R · Bassin",
+      footer_nav_contact: "Contact"
     },
     ar: {
       header_sub: "طالبة هندسة ذكاء اصطناعي · ENSIA",
       nav_tech: "المهارات",
-      nav_lab: "مشاريع الذكاء الاصطناعي",
-      nav_sys: "الخبرة والتطبيقات",
+      nav_lab: "الخبرة والمشاريع",
       nav_recruiter: "اسأل عني",
       nav_contact: "تواصل",
+      cv_btn_en: "CV EN",
+      cv_btn_fr: "CV FR",
       hero_badge: "ملاك ياسمين مزيغش · السنة الرابعة هندسة ذكاء اصطناعي · ENSIA",
       hero_title: "تحويل المشكلات الواقعية إلى <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>حلول عملية فعالة.</span>",
       hero_prose: "طالبة في السنة الرابعة في هندسة الذكاء الاصطناعي بالمدرسة الوطنية العليا (<span class='text-primary font-medium'>ENSIA</span>)، مهتمة بالذكاء الاصطناعي المتمحور حول الإنسان، البحث متعدد التخصصات، والتقنية ذات الأثر الاجتماعي — من أدوات التنبؤ إلى تطبيقات الهاتف والويب.",
@@ -1396,28 +1646,101 @@ body::after {
       skills_tag: "المهارات والخلفية",
       skills_title: "المهارات، الأدوات والتكوين",
       skills_hint: "اختر أي قطعة من اللوحة أو فئة أدناه لعرض التفاصيل.",
+      shard_lbl_1: "الذكاء الآلي",
+      shard_lbl_2: "الاستمثال",
+      shard_lbl_3: "الويب والبيانات",
+      shard_lbl_4: "تطبيقات الهاتف",
+      shard_lbl_5: "القيادة",
+      shard_lbl_6: "التكوين",
+      shard_btn_1: "1. الذكاء الآلي",
+      shard_btn_2: "2. الاستمثال",
+      shard_btn_3: "3. الويب والبيانات",
+      shard_btn_4: "4. الهاتف",
+      shard_btn_5: "5. القيادة",
+      shard_btn_6: "6. التكوين",
       skills_card_tools_label: "المهارات والأدوات",
+      skills_card_meta: "ENSIA · السنة الرابعة (باك+5)",
       skills_see_projects: "عرض المشاريع",
       skills_summary_ai_title: "الذكاء الاصطناعي والبيانات",
-      skills_summary_ai_body: "Python، التعلم الآلي، التعلم العميق (PyTorch)، الاستمثال، تصوير البيانات، التنقيب.",
+      skills_summary_ai_body: "Python، التعلم الآلي، التعلم العميق (PyTorch، LSTM، XGBoost)، معالجة اللغات الطبيعية، الاستمثال، التنقيب وتصوير البيانات.",
       skills_summary_sw_title: "البرمجيات والأنظمة",
-      skills_summary_sw_body: "تطبيقات الهاتف (Flutter)، تطوير الويب (React، Django)، قواعد البيانات (SQL)، Docker، Git.",
+      skills_summary_sw_body: "تطبيقات الهاتف (Flutter، Dart)، تطوير الويب (React، Django REST، Flask)، PostgreSQL / SQL، Docker، Nginx، Git.",
       skills_summary_soft_title: "المهارات الشخصية واللغات",
       skills_summary_soft_body: "القيادة، العمل الجماعي، تبسيط الجوانب التقنية، التوثيق · العربية (أم)، الإنجليزية (بطلاقة)، الفرنسية (B2).",
-      projects_tag: "مشاريع الذكاء الاصطناعي والبيانات",
-      projects_title: "تحويل البيانات إلى أدوات مفيدة",
-      projects_sub: "مرّر أو اسحب أو استخدم الأزرار لتصفح مشاريع ENSIA.",
-      exp_tag: "// الخبرة والتطبيقات",
-      exp_title: "الخبرة المهنية والتطبيقات",
-      exp_badge: "تربص · شركة ناشئة · عمل حر",
+      projects_tag: "الخبرة والمشاريع",
+      projects_title: "الخبرة الميدانية ومشاريع الذكاء الاصطناعي",
+      projects_sub: "تربص شركة CAAR متبوعًا بمعرض تفاعلي لمشاريع الذكاء الاصطناعي والبحث والهاتف والويب.",
+      exp_badge: "تربص · شركة ناشئة · بحث · عمل حر",
+      caar_stack: "Django REST · PostgreSQL · React · Docker · Groq AI",
+      caar_dates: "سبتمبر – أكتوبر 2026 (23 يوم عمل)",
+      caar_title: "منصة الدعم التقني — متربصة في CAAR (الشركة الجزائرية للتأمين وإعادة التأمين)",
+      caar_b1: "تطوير منصة ويب بأربعة أدوار بالتعاون مع زميل لتحل محل طلبات البريد الإلكتروني وتمكن الموظفين من تتبع المشاكل وحلها.",
+      caar_b2: "دمج مساعد ذكاء اصطناعي (Groq API) يقترح حلولًا للتقنيين، مع حماية JWT وGoogle OAuth2 ونشر عبر Docker وNginx.",
+      caar_b3: "تنسيق يومي مع فريق تقنية المعلومات وتقديم عرض نهائي وكتابة أدلة الاستخدام والنشر خلال 23 يوم عمل.",
+      caar_footer_left: "قسم تقنية المعلومات CAAR · تربص",
+      caar_footer_right: "مشروع داخلي",
+      gallery_bar_label: "مرّر أو اسحب أو استخدم الأسهم لاستكشاف المشاريع التسعة",
+      p1_meta: "ENSIA · بحث · 2025",
+      p1_title: "Qantra — تقييم المقاطع لنظام RAG متعدد الوسائط",
+      p1_b1: "تقييم جودة مقاطع الوثائق داخل نظام RAG متعدد الوسائط باستخدام أساليب التنقيب في البيانات تحت إشراف أكاديمي.",
+      p1_b2: "مقارنة استراتيجيات التقطيع لتحسين دقة الاسترجاع ونشر مجموعة البيانات على HuggingFace.",
+      p1_foot: "RAG متعدد الوسائط · مجموعة بيانات على HuggingFace",
+      p2_meta: "فريق من 5 · 2025",
+      p2_title: "VirusScope — كشف البرمجيات الخبيثة",
+      p2_b1: "جمع وهيكلة مجموعة بيانات ملفات خبيثة وسليمة (منشورة على HuggingFace) وبناء نظام تحليل محلي متكامل.",
+      p2_b2: "تحقيق دقة 98.4% في التحليل الثابت و97.9% في الكشف السلوكي داخل Cuckoo Sandbox.",
+      p2_foot: "98.4% تحليل ثابت · 97.9% في Sandbox",
+      p3_meta: "ENSIA · قيد التطوير",
+      p3_title: "مساعد LLM بالدارجة — دعم المتعافين من الإدمان",
+      p3_b1: "تصميم مساعد محادثة باللهجة الجزائرية (الدارجة) مؤطر بتوصيات منظمة الصحة العالمية ومكتب الأمم المتحدة (ONUDC).",
+      p3_b2: "تحديد قواعد أمان الوكيل الذكي وبناء مجموعة بيانات متخصصة للحوار الداعم المسؤول.",
+      p3_foot: "إطار WHO / UNODC · قواعد أمان",
+      p4_meta: "ENSIA · 2025",
+      p4_title: "تحسين مسارات طائرات التوصيل",
+      p4_b1: "تخطيط مسارات فعالة لطائرات التوصيل وفق قيود واقعية (الحمولة، البطارية، المناطق المحظورة) على أكثر من 4000 نقطة GPS.",
+      p4_b2: "حققت أفضل طريقة نتائج ضمن هامش 8% من الحل المثالي في وقت وجيز.",
+      p4_foot: "أكثر من 4000 نقطة GPS · ضمن 8% من المثالي",
+      p5_meta: "شريكة مؤسسة ومديرة · 2025–الآن",
+      p5_title: "Navigui — تطبيق هاتف",
+      p5_b1: "قيادة تصميم وتطوير تطبيق هاتف يربط المستخدمين عبر الملفات الشخصية والمطابقة الذكية.",
+      p5_b2: "توجيه تصميم المنتج والبنية التقنية وخارطة الطريق من الفكرة الأولى إلى نسخة عملية.",
+      p5_foot: "2025 – الآن · تطبيق متعدد المنصات",
+      p6_meta: "فريق من 5 · 2025",
+      p6_title: "كاشف رسائل التصيد الإلكتروني (إضافة Gmail)",
+      p6_b1: "تدريب نموذج تصنيف التصيد بدقة 98.5% (مقياس F1 قدره 0.979) على 777 رسالة اختبارية.",
+      p6_b2: "دمج النموذج عبر واجهة Flask داخل إضافة متصفح تعرض نسبة الثقة مباشرة داخل Gmail.",
+      p6_foot: "دقة 98.5% · F1 0.979 · Gmail",
+      p7_meta: "فريق من 4 · 2025",
+      p7_title: "التنبؤ بحركة الشبكة وكشف الشذوذ",
+      p7_b1: "تصنيف 5 أنواع من ازدحام الشبكة والتنبؤ بالحركة قصيرة المدى باستخدام LSTM وXGBoost.",
+      p7_b2: "بناء لوحة مراقبة فورية باستخدام Dash/Plotly مع تنبيهات لحظية ومحاكاة OMNeT++.",
+      p7_foot: "5 فئات للازدحام · لوحة مراقبة فورية",
+      p8_meta: "ENSIA · 2025",
+      p8_title: "IntelliCanteen — التنبؤ بالإقبال على المطعم",
+      p8_b1: "التنبؤ بالحضور اليومي في المطعم الجامعي اعتمادًا على السجلات التاريخية والتقويم الدراسي.",
+      p8_b2: "يتضمن لوحة تحكم تفاعلية تعرض توقعات لـ 7 أيام مع مجالات الثقة.",
+      p8_foot: "توقعات 7 أيام ومجالات الثقة",
+      p9_meta: "عمل حر · 2025",
+      p9_title: "موقع وكالة السفر Atidal",
+      p9_b1: "بناء واجهة حجز رحلات واضحة وسهلة الاستخدام مخصصة لوكالة سفر باستخدام React وJavaScript.",
+      p9_b2: "التركيز على التصميم المتجاوب وتجربة تصفح سلسة مرتبطة بواجهات REST API.",
+      p9_foot: "واجهة حجز متجاوبة بـ React",
       recruiter_tag: "إجابات سريعة · بركة الكوي التفاعلية",
       recruiter_title: "اسأل عن مساري المهني",
       recruiter_status: "انقر على الماء حول الصندوق لإحداث تموجات وجذب أسماك الكوي",
+      pond_w_moonlight: "ضوء القمر",
+      pond_w_deep_clear: "ماء صافي",
+      pond_w_sunny: "مشمس",
+      pond_w_sunset: "غروب",
+      pond_w_rain: "مطر",
       qa_pond_scatter: "تفريق",
       qa_pond_pause: "إيقاف",
+      qa_pond_resume: "تشغيل",
       qa_pond_toggle_view: "عرض البركة",
+      qa_pond_show_qa: "إظهار الأسئلة",
       qa_pond_hint: "نصيحة: انقر على الماء لجذب الأسماك أو بدّل إلى عرض البركة",
       qa_header: "مساعد السيرة الذاتية",
+      qa_assistant_badge: "مساعد السيرة",
       qa_quick_prompts: "أسئلة شائعة (اضغط للسؤال):",
       q_why_hire: "نبذة عن ملاك",
       q_caar: "تربص شركة CAAR",
@@ -1426,23 +1749,41 @@ body::after {
       q_stack: "المهارات واللغات",
       q_contact: "التربص والتواصل",
       bot_greeting_title: "مرحبًا! اسألني أي شيء عن السيرة الذاتية لملاك.",
-      bot_greeting_body: "اختر سؤالًا أعلاه أو اكتب سؤالك أدناه حول الدراسة في ENSIA، التربص في CAAR، مشروع Navigui، أو مشاريع الذكاء الاصطناعي.",
+      bot_greeting_body: "اختر موضوعًا أعلاه أو اكتب سؤالك أدناه حول ENSIA، CAAR، Navigui، Qantra، VirusScope أو مساعد الدارجة.",
+      qa_input_placeholder: "اكتب سؤالك (مثل: 'CAAR'، 'Qantra'، 'VirusScope'، 'تواصل')...",
       contact_tag: "تواصل معي",
       contact_title: "منفتحة لفرص التربص والتعاون الهادف.",
       contact_subtitle: "أبحث عن تربص لتطبيق مهاراتي في الذكاء الاصطناعي والبرمجة، والتعاون عبر التخصصات، والمساهمة في مشاريع هادفة.",
       contact_email_label: "البريد الإلكتروني",
+      copy_btn: "نسخ",
       contact_phone_label: "الهاتف",
-      contact_cv_btn: "تحميل السيرة الذاتية (PDF)",
+      contact_loc_label: "ENSIA · الجزائر",
+      contact_resume_label: "السيرة الذاتية (PDF)",
+      contact_cv_choose: "اختر النسخة:",
+      contact_cv_en: "السيرة بالإنجليزية",
+      contact_cv_fr: "السيرة بالفرنسية",
       form_header: "إرسال رسالة",
       form_intent_label: "الموضوع",
       intent_research: "فرصة تربص",
-      intent_eng: "مشروع / تعاون",
+      intent_eng: "مشروع / بحث",
       intent_startup: "عام",
       form_name_label: "الاسم",
+      form_name_placeholder: "الاسم أو المؤسسة",
       form_email_label: "البريد الإلكتروني",
+      form_email_placeholder: "name@company.com",
       form_msg_label: "الرسالة",
+      form_msg_placeholder: "اكتب رسالتك هنا (10 أحرف على الأقل)...",
       form_petal_note: "إرسال مباشر عبر FormSubmit مع خيار البريد البديل",
-      form_submit_btn: "إرسال الرسالة"
+      form_submit_btn: "إرسال الرسالة",
+      contact_links_label: "روابط",
+      contact_link_email: "البريد",
+      footer_role: "طالبة في السنة الرابعة هندسة ذكاء اصطناعي · ENSIA",
+      footer_copy: "© 2026 ملاك ياسمين مزيغش",
+      footer_open: "متاحة لفرص التربص",
+      footer_nav_skills: "المهارات",
+      footer_nav_projects: "الخبرة والمشاريع",
+      footer_nav_qa: "أسئلة · البركة",
+      footer_nav_contact: "تواصل"
     }
   };
 
@@ -1464,14 +1805,16 @@ body::after {
       }
     });
 
+    const dir = lang === 'ar' ? 'rtl' : 'ltr';
     const mainEl = document.querySelector('main');
-    if (lang === 'ar') {
-      if (mainEl) mainEl.setAttribute('dir', 'rtl');
-      document.documentElement.lang = 'ar';
-    } else {
-      if (mainEl) mainEl.setAttribute('dir', 'ltr');
-      document.documentElement.lang = lang;
-    }
+    const footerEl = document.querySelector('footer');
+    if (mainEl) mainEl.setAttribute('dir', dir);
+    if (footerEl) footerEl.setAttribute('dir', dir);
+    document.documentElement.lang = lang;
+
+    // Keep spatial 2D plate stage in LTR coordinates while labels inside translate cleanly
+    const plateStage = document.getElementById('kintsugi-plate-stage');
+    if (plateStage) plateStage.setAttribute('dir', 'ltr');
 
     const dict = I18N_DICT[lang];
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -1480,8 +1823,34 @@ body::after {
         el.innerHTML = dict[key];
       }
     });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (dict[key]) {
+        el.setAttribute('placeholder', dict[key]);
+      }
+    });
+
+    const pauseBtn = document.getElementById('nagomi-pause-btn');
+    if (pauseBtn) {
+      const isPaused = pauseBtn.getAttribute('aria-pressed') === 'true';
+      const pauseLbl = pauseBtn.querySelector('[data-pond-pause-label]');
+      if (pauseLbl) pauseLbl.innerHTML = isPaused ? dict.qa_pond_resume : dict.qa_pond_pause;
+    }
+
+    const qaToggleBtn = document.getElementById('nagomi-toggle-qa-btn');
+    if (qaToggleBtn) {
+      const isCollapsed = qaToggleBtn.getAttribute('aria-pressed') === 'true';
+      const qaLbl = qaToggleBtn.querySelector('[data-qa-toggle-label]');
+      if (qaLbl) qaLbl.innerHTML = isCollapsed ? dict.qa_pond_show_qa : dict.qa_pond_toggle_view;
+    }
 
     selectPlatePiece(currentPlatePieceId);
+    if (typeof window.syncPlateExplodeLabel === 'function') {
+      window.syncPlateExplodeLabel();
+    }
+    if (typeof window.syncProjectGallery === 'function') {
+      window.syncProjectGallery();
+    }
   }
 
   // =========================================================================
@@ -1492,42 +1861,42 @@ body::after {
       en: "<b>Profile Summary — Malak Yasmine Mezigheche:</b><br>" +
           "• <b>Education</b>: 4th-year AI engineering student at ENSIA (Engineering Cycle Bac+5, 2022–present); Baccalauréat in Mathematics with Very Good distinction (2022).<br>" +
           "• <b>Mindset</b>: Interested in human-centered AI, interdisciplinary research, and socially impactful technology.<br>" +
-          "• <b>Practical Experience</b>: Built an IT support platform with an AI fix assistant during an internship at CAAR, and leads the Navigui mobile app as Co-founder &amp; CEO.<br>" +
+          "• <b>Practical Experience</b>: Built a 4-role IT support platform with Groq AI at CAAR, leads Navigui (Co-founder &amp; CEO), and builds ML/NLP projects (Qantra, VirusScope, Darija LLM).<br>" +
           "• <b>Languages</b>: Arabic (native), English (fluent), French (B2).",
       fr: "<b>Résumé du Profil — Malak Yasmine Mezigheche :</b><br>" +
-          "• <b>Formation</b> : Étudiante en 4ème année d'ingénierie en IA à l'ENSIA (Bac+5, 2022–présent) ; Baccalauréat Mathématiques mention Très Bien (2022).<br>" +
+          "• <b>Formation</b> : Étudiante en 4ème année d'ingénierie en IA à l'ENSIA (Bac+5, 2022–en cours) ; Baccalauréat Mathématiques mention Très Bien (2022).<br>" +
           "• <b>Approche</b> : Passionnée par l'IA centrée sur l'humain, la recherche interdisciplinaire et la technologie à impact social.<br>" +
-          "• <b>Expérience concrète</b> : A développé une plateforme de support IT avec assistant IA chez CAAR, et co-dirige l'application mobile Navigui.<br>" +
+          "• <b>Expérience concrète</b> : Plateforme support IT à 4 rôles avec API Groq chez CAAR, direction de Navigui (Co-fondatrice &amp; CEO), et projets ML/NLP (Qantra, VirusScope, assistant Darija).<br>" +
           "• <b>Langues</b> : Arabe (natif), Anglais (courant), Français (B2).",
       ar: "<b>ملخص الملف — ملاك ياسمين مزيغش:</b><br>" +
           "• <b>التكوين</b>: طالبة في السنة الرابعة بهندسة الذكاء الاصطناعي في ENSIA (2022–الآن)، بكالوريا رياضيات بتقدير جيد جدًا (2022).<br>" +
           "• <b>التوجه</b>: مهتمة بالذكاء الاصطناعي المتمحور حول الإنسان والبحث متعدد التخصصات والتقنية ذات الأثر الاجتماعي.<br>" +
-          "• <b>الخبرة</b>: طورت منصة دعم تقني مع مساعد ذكاء اصطناعي في شركة CAAR، وتقود تطبيق Navigui كشريكة مؤسسة ومديرة تنفيذية.<br>" +
+          "• <b>الخبرة</b>: طورت منصة دعم تقني بـ 4 أدوار مع ذكاء اصطناعي في CAAR، تقود تطبيق Navigui، وتنجز مشاريع تعلم آلي ومعالجة لغات مثل Qantra وVirusScope ومساعد الدارجة.<br>" +
           "• <b>اللغات</b>: العربية (لغة أم)، الإنجليزية (بطلاقة)، الفرنسية (B2)."
     },
     caar_internship: {
       en: "<b>IT Support Platform — Intern at CAAR (Sept – Oct 2026):</b><br>" +
-          "• Built a web platform with one teammate to replace email-based IT support so staff can clearly report, track, and resolve problems.<br>" +
-          "• Added an AI assistant that suggests how technicians can fix each request.<br>" +
-          "• Worked closely with the IT team through daily check-ins, gave a final demo, and wrote user and deployment guides — all within 23 working days.",
+          "• Built a 4-role web platform (Django REST, PostgreSQL, React) with one teammate to replace email-based IT support.<br>" +
+          "• Added a Groq-powered AI assistant suggesting fixes, secured with JWT &amp; Google OAuth2, deployed with Docker &amp; Nginx.<br>" +
+          "• Worked closely with the IT team through daily check-ins, delivered a final demo, and wrote user &amp; deployment guides in 23 working days.",
       fr: "<b>Plateforme de Support IT — Stage chez CAAR (Sept – Oct 2026) :</b><br>" +
-          "• Conception en binôme d'une plateforme web remplaçant le support IT par email pour signaler, suivre et résoudre les incidents clairement.<br>" +
-          "• Intégration d'un assistant IA suggérant des solutions aux techniciens pour chaque demande.<br>" +
-          "• Points quotidiens avec l'équipe IT, démonstration finale et rédaction des guides utilisateur et de déploiement en 23 jours ouvrables.",
+          "• Conception en binôme d'une plateforme à 4 rôles (Django REST, PostgreSQL, React) remplaçant le support par e-mail.<br>" +
+          "• Intégration d'un assistant IA (API Groq), authentification JWT &amp; Google OAuth2 et déploiement Docker / Nginx.<br>" +
+          "• Points quotidiens, démo finale et guides utilisateur/déploiement livrés en 23 jours ouvrés.",
       ar: "<b>منصة الدعم التقني — تربص في شركة CAAR (سبتمبر – أكتوبر 2026):</b><br>" +
-          "• بناء منصة ويب بالتعاون مع زميل لتحل محل طلبات البريد الإلكتروني، مما أتاح متابعة المشاكل وحلها بوضوح.<br>" +
-          "• إضافة مساعد ذكاء اصطناعي يقترح حلولًا للتقنيين لكل طلب.<br>" +
-          "• العمل اليومي مع فريق تقنية المعلومات وتقديم عرض نهائي وكتابة أدلة الاستخدام والنشر خلال 23 يوم عمل."
+          "• بناء منصة ويب بـ 4 أدوار (Django REST، PostgreSQL، React) لتحل محل طلبات البريد الإلكتروني.<br>" +
+          "• دمج مساعد ذكاء اصطناعي (Groq API) وحماية JWT وGoogle OAuth2 ونشر عبر Docker وNginx.<br>" +
+          "• العمل اليومي مع الفريق وتقديم العرض النهائي وكتابة أدلة الاستخدام والنشر خلال 23 يوم عمل."
     },
     navigui_startup: {
       en: "<b>Navigui — Mobile App (Co-founder &amp; CEO, 2025 – present):</b><br>" +
-          "• Leading the design and development of a mobile app (built with Flutter) that connects users through profiles and smart matching.<br>" +
-          "• Driving the product from initial idea to a working version.",
-      fr: "<b>Navigui — Application Mobile (Co-fondatrice &amp; CEO, 2025 – présent) :</b><br>" +
-          "• Direction de la conception et du développement d'une application mobile (Flutter) mettant en relation les utilisateurs via des profils et une mise en relation intelligente.<br>" +
+          "• Leading the design and development of a cross-platform mobile app (Flutter, Dart, REST API) that connects users through profiles and smart matching.<br>" +
+          "• Driving the product from initial idea to a working build.",
+      fr: "<b>Navigui — Application Mobile (Co-fondatrice &amp; CEO, 2025 – en cours) :</b><br>" +
+          "• Direction de la conception et du développement d'une application mobile (Flutter, Dart, API REST) de mise en relation par profils et matching intelligent.<br>" +
           "• Pilotage du produit de l'idée initiale jusqu'à une version fonctionnelle.",
       ar: "<b>Navigui — تطبيق هاتف (شريكة مؤسسة ومديرة تنفيذية، 2025 – الآن):</b><br>" +
-          "• قيادة تصميم وتطوير تطبيق هاتف باستخدام Flutter يربط المستخدمين عبر الملفات الشخصية والمطابقة الذكية.<br>" +
+          "• قيادة تصميم وتطوير تطبيق هاتف (Flutter، Dart، REST API) يربط المستخدمين عبر الملفات الشخصية والمطابقة الذكية.<br>" +
           "• نقل المشروع من الفكرة الأولى إلى نسخة عملية."
     },
     drone_optimization: {
@@ -1536,47 +1905,64 @@ body::after {
           "• Tested on 4,000+ real GPS points; the best method came within 8% of the ideal solution in a fraction of the time.",
       fr: "<b>Optimisation de Tournées de Drones (Projet ENSIA, 2025) :</b><br>" +
           "• Planification de tournées efficaces sous contraintes réelles (charge, batterie, zones interdites).<br>" +
-          "• Testé sur plus de 4 000 points GPS réels : la meilleure méthode atteint moins de 8% de la solution idéale en une fraction du temps.",
+          "• Testé sur plus de 4 000 points GPS réels : la meilleure méthode atteint moins de 8 % de la solution idéale en une fraction du temps.",
       ar: "<b>تحسين مسارات طائرات التوصيل (مشروع ENSIA، 2025):</b><br>" +
           "• تخطيط مسارات فعالة لأساطيل الطائرات وفق قيود واقعية (الحمولة، البطارية، ومناطق حظر الطيران).<br>" +
-          "• تم الاختبار على أكثر من 4000 نقطة GPS حقيقية، وحققت أفضل طريقة دقة ضمن 8% من الحل المثالي في جزء بسيط من الوقت."
+          "• تم الاختبار على أكثر من 4000 نقطة GPS حقيقية، وحققت أفضل طريقة دقة ضمن 8% من الحل المثالي."
+    },
+    research_ml_projects: {
+      en: "<b>Research &amp; Cybersecurity AI Projects (ENSIA · 2025):</b><br>" +
+          "• <b>Qantra (Multimodal RAG)</b>: Evaluated document chunk quality via data mining under academic supervision; dataset published on HuggingFace.<br>" +
+          "• <b>VirusScope (Team of 5)</b>: Binary malware dataset on HuggingFace + local pipeline reaching 98.4% static accuracy and 97.9% sandbox detection (Cuckoo Sandbox).<br>" +
+          "• <b>Darija LLM Addiction Assistant (In Progress)</b>: Algerian-dialect supportive chatbot framed by WHO/UNODC guidelines with safety rules.<br>" +
+          "• <b>Phishing Detector (Team of 5)</b>: 98.5% accuracy (0.979 F1) on 777 test emails with Flask API &amp; Gmail extension.",
+      fr: "<b>Projets de Recherche &amp; Sécurité IA (ENSIA · 2025) :</b><br>" +
+          "• <b>Qantra (RAG multimodal)</b> : Évaluation de segments par data mining sous encadrement académique ; dataset publié sur HuggingFace.<br>" +
+          "• <b>VirusScope (équipe de 5)</b> : Dataset de binaires sur HuggingFace + pipeline local : 98,4 % de précision statique et 97,9 % en sandbox (Cuckoo).<br>" +
+          "• <b>Assistant LLM Darija (en cours)</b> : Assistant en dialecte algérien cadré par l'OMS et l'ONUDC avec règles de sécurité.<br>" +
+          "• <b>Détecteur de phishing (équipe de 5)</b> : 98,5 % de précision (F1 de 0,979) sur 777 e-mails + API Flask &amp; extension Gmail.",
+      ar: "<b>مشاريع البحث والأمن بالذكاء الاصطناعي (ENSIA · 2025):</b><br>" +
+          "• <b>Qantra</b>: تقييم مقاطع الوثائق لنظام RAG متعدد الوسائط بالتنقيب في البيانات، مع نشر مجموعة البيانات على HuggingFace.<br>" +
+          "• <b>VirusScope (فريق من 5)</b>: مجموعة بيانات برمجيات على HuggingFace مع نظام محلي حقق 98.4% تحليل ثابت و97.9% سلوكي.<br>" +
+          "• <b>مساعد الدارجة للإدمان (قيد التطوير)</b>: روبوت محادثة بالدارجة الجزائرية وفق توصيات WHO وONUDC مع قواعد أمان.<br>" +
+          "• <b>كاشف التصيد</b>: دقة 98.5% (F1 0.979) على 777 رسالة اختبارية مع إضافة Gmail."
     },
     stack_skills: {
-      en: "<b>Skills &amp; Languages (from CV):</b><br>" +
-          "• <b>AI &amp; Data</b>: Python, Machine Learning, Deep Learning (PyTorch), optimisation, data visualisation.<br>" +
-          "• <b>Software</b>: Mobile apps (Flutter), web (React, Django), databases (SQL), Docker, Git.<br>" +
-          "• <b>Personal</b>: Leadership, teamwork, explaining technical work to non-technical users, documentation.<br>" +
+      en: "<b>Skills &amp; Languages (from EN &amp; FR CVs):</b><br>" +
+          "• <b>AI &amp; Data</b>: Python, Machine Learning, Deep Learning (PyTorch, LSTM, XGBoost, Random Forest), NLP &amp; LLMs, optimisation, data mining &amp; visualisation.<br>" +
+          "• <b>Software</b>: Mobile apps (Flutter, Dart), web (React, Django REST, Flask), PostgreSQL/SQL, Docker, Nginx, Git.<br>" +
+          "• <b>Personal</b>: Leadership, teamwork, explaining technical work clearly, documentation.<br>" +
           "• <b>Languages</b>: Arabic (native), English (fluent), French (B2).",
-      fr: "<b>Compétences &amp; Langues (CV) :</b><br>" +
-          "• <b>IA &amp; Données</b> : Python, Machine Learning, Deep Learning (PyTorch), optimisation, visualisation de données.<br>" +
-          "• <b>Logiciel</b> : Applications mobiles (Flutter), web (React, Django), bases de données (SQL), Docker, Git.<br>" +
-          "• <b>Humain</b> : Leadership, travail d'équipe, vulgarisation technique auprès d'utilisateurs non-techniques, documentation.<br>" +
+      fr: "<b>Compétences &amp; Langues (CV EN &amp; FR) :</b><br>" +
+          "• <b>IA &amp; Données</b> : Python, Machine Learning, Deep Learning (PyTorch, LSTM, XGBoost, Random Forest), NLP &amp; LLM, optimisation, data mining &amp; visualisation.<br>" +
+          "• <b>Logiciel</b> : Mobile (Flutter, Dart), web (React, Django REST, Flask), PostgreSQL/SQL, Docker, Nginx, Git.<br>" +
+          "• <b>Humain</b> : Leadership, travail d'équipe, vulgarisation technique, documentation.<br>" +
           "• <b>Langues</b> : Arabe (natif), Anglais (courant), Français (B2).",
       ar: "<b>المهارات واللغات:</b><br>" +
-          "• <b>الذكاء الاصطناعي والبيانات</b>: Python، التعلم الآلي، التعلم العميق (PyTorch)، الاستمثال، وتصوير البيانات.<br>" +
-          "• <b>البرمجيات</b>: تطبيقات الهاتف (Flutter)، الويب (React، Django)، قواعد البيانات (SQL)، Docker، Git.<br>" +
-          "• <b>المهارات الشخصية</b>: القيادة، العمل الجماعي، تبسيط المواضيع التقنية، وكتابة التوثيق.<br>" +
+          "• <b>الذكاء الاصطناعي والبيانات</b>: Python، التعلم الآلي، التعلم العميق (PyTorch، LSTM، XGBoost)، معالجة اللغات، الاستمثال والتنقيب.<br>" +
+          "• <b>البرمجيات</b>: الهاتف (Flutter، Dart)، الويب (React، Django REST، Flask)، PostgreSQL/SQL، Docker، Nginx، Git.<br>" +
+          "• <b>المهارات الشخصية</b>: القيادة، العمل الجماعي، التبسيط التقني، والتوثيق.<br>" +
           "• <b>اللغات</b>: العربية (لغة أم)، الإنجليزية (بطلاقة)، الفرنسية (B2)."
     },
     contact_availability: {
-      en: "<b>Contact &amp; CV:</b><br>" +
+      en: "<b>Contact &amp; CVs:</b><br>" +
           "• <b>Status</b>: Seeking an internship to apply AI and software skills, collaborate across disciplines, and contribute to meaningful projects.<br>" +
           "• <b>Email</b>: <a href='mailto:malak.yasmine.mezigheche@ensia.edu.dz' class='text-primary underline'>malak.yasmine.mezigheche@ensia.edu.dz</a><br>" +
           "• <b>Phone</b>: +213 551 37 75 47<br>" +
-          "• <b>GitHub</b>: <a href='https://github.com/malakneedshelp' target='_blank' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
-          "• <b>CV</b>: <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' class='text-primary underline'>Malak Yasmine Mezigheche CV.pdf</a>",
-      fr: "<b>Contact &amp; CV :</b><br>" +
+          "• <b>GitHub</b>: <a href='https://github.com/malakneedshelp' target='_blank' rel='noopener noreferrer' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
+          "• <b>CVs</b>: <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' rel='noopener noreferrer' class='text-primary underline'>English CV (PDF)</a> · <a href='Mezigheche_MalakYasmine_CV_FR.pdf' target='_blank' rel='noopener noreferrer' class='text-secondary underline'>French CV (PDF)</a>",
+      fr: "<b>Contact &amp; CVs :</b><br>" +
           "• <b>Statut</b> : À la recherche d'un stage pour appliquer mes compétences, collaborer entre disciplines et contribuer à des projets utiles.<br>" +
           "• <b>Email</b> : <a href='mailto:malak.yasmine.mezigheche@ensia.edu.dz' class='text-primary underline'>malak.yasmine.mezigheche@ensia.edu.dz</a><br>" +
           "• <b>Téléphone</b> : +213 551 37 75 47<br>" +
-          "• <b>GitHub</b> : <a href='https://github.com/malakneedshelp' target='_blank' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
-          "• <b>CV</b> : <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' class='text-primary underline'>Malak Yasmine Mezigheche CV.pdf</a>",
+          "• <b>GitHub</b> : <a href='https://github.com/malakneedshelp' target='_blank' rel='noopener noreferrer' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
+          "• <b>CVs</b> : <a href='Mezigheche_MalakYasmine_CV_FR.pdf' target='_blank' rel='noopener noreferrer' class='text-primary underline'>CV Français (PDF)</a> · <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' rel='noopener noreferrer' class='text-secondary underline'>CV Anglais (PDF)</a>",
       ar: "<b>معلومات التواصل والسيرة الذاتية:</b><br>" +
           "• <b>الحالة</b>: أبحث عن تربص لتطبيق مهاراتي والمساهمة في مشاريع هادفة.<br>" +
           "• <b>البريد</b>: <a href='mailto:malak.yasmine.mezigheche@ensia.edu.dz' class='text-primary underline'>malak.yasmine.mezigheche@ensia.edu.dz</a><br>" +
           "• <b>الهاتف</b>: +213 551 37 75 47<br>" +
-          "• <b>GitHub</b>: <a href='https://github.com/malakneedshelp' target='_blank' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
-          "• <b>السيرة الذاتية</b>: <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' class='text-primary underline'>Malak Yasmine Mezigheche CV.pdf</a>"
+          "• <b>GitHub</b>: <a href='https://github.com/malakneedshelp' target='_blank' rel='noopener noreferrer' class='text-secondary underline'>github.com/malakneedshelp</a><br>" +
+          "• <b>السيرة الذاتية</b>: <a href='Malak Yasmine Mezigheche CV.pdf' target='_blank' rel='noopener noreferrer' class='text-primary underline'>النسخة الإنجليزية (PDF)</a> · <a href='Mezigheche_MalakYasmine_CV_FR.pdf' target='_blank' rel='noopener noreferrer' class='text-secondary underline'>النسخة الفرنسية (PDF)</a>"
     }
   };
 
@@ -1590,6 +1976,7 @@ body::after {
       caar_internship: { en: "What did she build during her CAAR internship?", fr: "Qu'a-t-elle réalisé durant son stage chez CAAR ?", ar: "ماذا أنجزت خلال تربص شركة CAAR؟" },
       navigui_startup: { en: "What is Navigui?", fr: "Qu'est-ce que Navigui ?", ar: "ما هو تطبيق Navigui؟" },
       drone_optimization: { en: "Tell me about the Drone Delivery Route Optimisation project.", fr: "Parlez-moi du projet d'optimisation de tournées de drones.", ar: "أخبرني عن مشروع توجيه طائرات التوصيل." },
+      research_ml_projects: { en: "What about Qantra, VirusScope, and the Darija LLM assistant?", fr: "Parlez-moi de Qantra, VirusScope et de l'assistant Darija.", ar: "أخبرني عن Qantra وVirusScope ومساعد الدارجة." },
       stack_skills: { en: "What skills and languages does she have?", fr: "Quelles sont ses compétences et langues ?", ar: "ما هي مهاراتها ولغاتها؟" },
       contact_availability: { en: "How can I contact her or download her CV?", fr: "Comment la contacter ou télécharger son CV ?", ar: "كيف يمكن التواصل معها أو تحميل سيرتها الذاتية؟" }
     };
@@ -1602,14 +1989,17 @@ body::after {
     e.preventDefault();
     const input = document.getElementById('recruiter-input');
     if (!input || !input.value.trim()) return;
-    const query = input.value.trim().toLowerCase();
+    const rawQuery = input.value.trim();
+    const query = rawQuery.toLowerCase();
     input.value = '';
 
     let matchedKey = 'why_hire';
-    if (query.includes('caar') || query.includes('stage') || query.includes('internship') || query.includes('assurance') || query.includes('insurance') || query.includes('support') || query.includes('تربص')) {
+    if (query.includes('caar') || query.includes('stage') || query.includes('internship') || query.includes('assurance') || query.includes('insurance') || query.includes('support') || query.includes('groq') || query.includes('تربص')) {
       matchedKey = 'caar_internship';
-    } else if (query.includes('navigui') || query.includes('startup') || query.includes('ceo') || query.includes('mobile') || query.includes('flutter') || query.includes('app')) {
+    } else if (query.includes('navigui') || query.includes('startup') || query.includes('ceo') || query.includes('mobile') || query.includes('flutter') || query.includes('dart')) {
       matchedKey = 'navigui_startup';
+    } else if (query.includes('qantra') || query.includes('rag') || query.includes('virus') || query.includes('malware') || query.includes('cuckoo') || query.includes('sandbox') || query.includes('darija') || query.includes('addict') || query.includes('oms') || query.includes('unodc') || query.includes('phish') || query.includes('hugging') || query.includes('llm')) {
+      matchedKey = 'research_ml_projects';
     } else if (query.includes('drone') || query.includes('route') || query.includes('gps') || query.includes('optim') || query.includes('tournée') || query.includes('طائرات')) {
       matchedKey = 'drone_optimization';
     } else if (query.includes('skill') || query.includes('compétence') || query.includes('python') || query.includes('django') || query.includes('react') || query.includes('pytorch') || query.includes('docker') || query.includes('sql') || query.includes('lang') || query.includes('مهار')) {
@@ -1622,7 +2012,7 @@ body::after {
 
     const entry = RECRUITER_KNOWLEDGE[matchedKey];
     const answer = entry[currentLang] || entry['en'];
-    postRecruiterMessage(query, answer);
+    postRecruiterMessage(rawQuery, answer);
   }
 
   function postRecruiterMessage(question, answerHtml) {
@@ -2100,7 +2490,8 @@ body::after {
       setLanguage(savedLang);
     }
   });
-</script></main><footer class="w-full bg-surface-container-lowest/95 border-t border-outline-variant/30 py-space-xl relative z-10"><div class="w-full px-gutter lg:px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="max-w-xl text-center md:text-left"><p class="font-headline-sm text-body-md text-tertiary italic mb-space-xs">Fourth-year AI engineering student · ENSIA</p><p class="font-label-sm text-label-sm text-outline">© 2026 Malak Yasmine Mezigheche</p></div><div class="flex flex-col sm:flex-row items-center gap-space-lg"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container border border-outline-variant/40"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-secondary-fixed">Open to internships</span></div><nav class="flex flex-wrap items-center justify-center gap-space-md" aria-label="Footer navigation"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#technical-foundation">Skills</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#lab-projects">Projects</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#recruiter-chamber">Q&amp;A · Pond</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#contact-portal">Contact</a></nav></div></div></footer>
+</script></main><footer class="w-full bg-surface-container-lowest/95 border-t border-outline-variant/30 py-space-xl relative z-10"><div class="w-full px-gutter lg:px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="max-w-xl text-center md:text-start"><p class="font-headline-sm text-body-md text-tertiary italic mb-space-xs" data-i18n="footer_role">Fourth-year AI engineering student · ENSIA</p><p class="font-label-sm text-label-sm text-outline" data-i18n="footer_copy">© 2026 Malak Yasmine Mezigheche</p></div><div class="flex flex-col sm:flex-row items-center gap-space-lg"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container border border-outline-variant/40"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-secondary-fixed" data-i18n="footer_open">Open to internships</span></div><nav class="flex flex-wrap items-center justify-center gap-space-md" aria-label="Footer navigation"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#technical-foundation" data-i18n="footer_nav_skills">Skills</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#lab-projects" data-i18n="footer_nav_projects">Experience &amp; Projects</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#recruiter-chamber" data-i18n="footer_nav_qa">Q&amp;A · Pond</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#contact-portal" data-i18n="footer_nav_contact">Contact</a></nav></div></div></footer>
 <script src="assets/nagomi/nagomi-pond.js" defer></script>
+<script src="assets/skills-plate.js" defer></script>
 <script src="assets/portfolio-ui.js" defer></script>
 </body></html>

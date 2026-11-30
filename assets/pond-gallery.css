@@ -54,30 +54,180 @@ html {
   background: rgba(242, 202, 80, 0.55);
 }
 
-/* Restrained Interactive Kintsugi Plate Shards */
-.plate-shard-btn {
-  --tx: 0px;
-  --ty: 0px;
-  background: transparent;
-  border: none;
+/* ========================================================================= */
+/* SEPARATE REAL CERAMIC SHARD KINTSUGI PLATE                                */
+/* ========================================================================= */
+.kintsugi-plate-stage {
+  position: relative;
+  width: min(100%, 430px);
+  aspect-ratio: 736 / 695;
+  margin-inline: auto;
+  overflow: visible;
+  user-select: none;
+}
+
+.kintsugi-under-aura {
+  position: absolute;
+  inset: 8%;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(242, 202, 80, 0.24) 0%, rgba(170, 206, 191, 0.1) 45%, transparent 72%);
+  filter: blur(20px);
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.7;
+  transition: opacity 0.35s ease;
+}
+
+.kintsugi-plate-stage.is-exploded .kintsugi-under-aura {
+  opacity: 1;
+}
+
+.kintsugi-shard-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 4;
   transform: translate3d(0, 0, 0) scale(1);
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), filter 0.25s ease;
+  transform-origin: center center;
+  opacity: 0.96;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5));
+  transition:
+    transform 0.44s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.32s ease,
+    opacity 0.28s ease;
+  will-change: transform;
 }
 
-.plate-shard-btn:hover,
-.plate-shard-btn:focus-visible,
-.plate-shard-btn.is-active {
-  transform: translate3d(var(--tx), var(--ty), 0) scale(1.04);
-  filter: drop-shadow(0 0 14px rgba(242, 202, 80, 0.55));
-  z-index: 30;
+/* Center diamond shard scales slightly when selected so it visibly elevates */
+.kintsugi-shard-layer[data-shard="3"] {
+  --active-scale: 1.06;
 }
 
-.plate-shard-btn.is-active > span {
-  background: #f2ca50 !important;
-  color: #241a00 !important;
-  border-color: #ffe088 !important;
+/* Dim inactive shards subtly when another piece separates */
+.kintsugi-plate-stage.has-active .kintsugi-shard-layer:not(.is-active) {
+  opacity: 0.74;
+}
+
+/* Separate all pieces gently in Exploded View */
+.kintsugi-plate-stage.is-exploded .kintsugi-shard-layer {
+  transform: translate3d(calc(var(--sep-x, 0px) * 0.65), calc(var(--sep-y, 0px) * 0.65), 0) scale(1);
+  opacity: 0.88;
+}
+
+/* Active / Hovered shard physically slides apart along its real fracture direction */
+.kintsugi-shard-layer.is-active,
+.kintsugi-plate-stage.is-exploded .kintsugi-shard-layer.is-active {
+  z-index: 16;
+  opacity: 1;
+  transform: translate3d(calc(var(--sep-x, 0px) * 1.15), calc(var(--sep-y, 0px) * 1.15), 0) scale(var(--active-scale, 1.035));
+  filter:
+    drop-shadow(0 18px 28px rgba(0, 0, 0, 0.72))
+    drop-shadow(0 0 18px rgba(242, 202, 80, 0.52));
+}
+
+.kintsugi-hit-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.kintsugi-hit-path {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 3px;
+  pointer-events: all;
+  cursor: pointer;
+  transition: fill 0.22s ease, stroke 0.22s ease;
+}
+
+.kintsugi-hit-path:hover,
+.kintsugi-hit-path:focus-visible {
+  fill: rgba(242, 202, 80, 0.08);
+  stroke: rgba(242, 202, 80, 0.65);
+  outline: none;
+}
+
+.kintsugi-hit-path.is-active {
+  fill: rgba(242, 202, 80, 0.05);
+  stroke: rgba(242, 202, 80, 0.45);
+}
+
+.kintsugi-shard-label {
+  position: absolute;
+  left: var(--cx, 50%);
+  top: var(--cy, 50%);
+  transform: translate(-50%, -50%);
+  z-index: 25;
+  padding: 0.22rem 0.62rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(242, 202, 80, 0.45);
+  background: rgba(12, 13, 29, 0.88);
+  color: #e1e0f9;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition:
+    transform 0.44s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.kintsugi-plate-stage.is-exploded .kintsugi-shard-label:not(.is-active) {
+  transform: translate(
+    calc(-50% + var(--sep-x, 0px) * 0.65),
+    calc(-50% + var(--sep-y, 0px) * 0.65)
+  );
+}
+
+.kintsugi-shard-label.is-active {
+  z-index: 28;
+  background: #f2ca50;
+  color: #241a00;
+  border-color: #ffe088;
   font-weight: 600;
-  box-shadow: 0 0 16px rgba(242, 202, 80, 0.55);
+  box-shadow: 0 0 18px rgba(242, 202, 80, 0.6);
+  transform: translate(
+    calc(-50% + var(--sep-x, 0px) * 1.15),
+    calc(-50% + var(--sep-y, 0px) * 1.15)
+  );
+}
+
+#skill-display-card {
+  border-radius: 1.1rem;
+  border-color: rgba(242, 202, 80, 0.32);
+  background: linear-gradient(155deg, rgba(28, 30, 48, 0.94) 0%, rgba(15, 16, 32, 0.95) 100%);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.48);
+}
+
+#skill-desc {
+  max-width: 62ch;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .kintsugi-plate-stage {
+    width: min(100%, 320px);
+  }
+
+  .kintsugi-shard-label {
+    font-size: 9.5px;
+    padding: 0.16rem 0.48rem;
+  }
 }
 
 /* ========================================================================= */
