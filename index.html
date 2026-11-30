@@ -1,29 +1,29 @@
 <!DOCTYPE html>
 
 <html class="dark scroll-smooth" lang="en"><head>
-<title>Malak Yasmine Mezigheche — AI Engineering Student | ENSIA</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
-
-/* Robust Full-Bleed Background with high opacity */
+<title>Malak Yasmine Mezigheche — AI Engineering Student | ENSIA</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+/* Clean Single Background Layer tuned for high text contrast */
 body::before {
   content: '';
   position: fixed;
   inset: 0;
-  background-image: url('assets/background.png'), url('background.png');
+  background-image: url('assets/background.png');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
-  opacity: 0.85;
+  opacity: 0.44;
   z-index: 0;
   pointer-events: none;
-  filter: contrast(1.1) brightness(0.88);
+  filter: contrast(1.06) brightness(0.84);
 }
 
 body::after {
   content: '';
   position: fixed;
   inset: 0;
-  background: radial-gradient(circle at 50% 25%, rgba(12, 13, 29, 0.35) 0%, rgba(12, 13, 29, 0.78) 100%);
+  background: radial-gradient(circle at 50% 25%, rgba(12, 13, 29, 0.46) 0%, rgba(12, 13, 29, 0.86) 100%);
   z-index: 1;
   pointer-events: none;
 }
@@ -31,60 +31,27 @@ body::after {
 #petal-ambient-canvas {
   position: fixed;
   inset: 0;
-  z-index: 2 !important;
+  z-index: 2;
   pointer-events: none;
-  display: block !important;
-  opacity: 1 !important;
-}
-
-/* Interactive Plate Shards styling */
-.plate-shard-btn {
-  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease, box-shadow 0.3s ease;
-  will-change: transform;
-}
-.plate-shard-btn:hover, .plate-shard-btn.active {
-  filter: drop-shadow(0 0 18px rgba(242, 202, 80, 0.95)) brightness(1.2);
-  z-index: 30;
-}
-
-/* Sakura Bonsai Sanctuary Theme & Animations */
-@keyframes sakuraFloatGlow {
-  0%, 100% {
-    box-shadow: 0 0 35px rgba(255, 183, 197, 0.14), 0 0 60px rgba(242, 202, 80, 0.08), inset 0 0 25px rgba(255, 183, 197, 0.05);
-    border-color: rgba(255, 183, 197, 0.38);
-  }
-  50% {
-    box-shadow: 0 0 55px rgba(255, 183, 197, 0.28), 0 0 80px rgba(242, 202, 80, 0.14), inset 0 0 35px rgba(255, 183, 197, 0.1);
-    border-color: rgba(255, 183, 197, 0.68);
-  }
+  display: block;
 }
 
 .sakura-sanctuary-card {
-  animation: sakuraFloatGlow 5s ease-in-out infinite;
-  background: radial-gradient(circle at 20% 25%, rgba(46, 24, 36, 0.88) 0%, rgba(22, 18, 36, 0.94) 60%, rgba(16, 15, 30, 0.96) 100%);
-}
-
-.sakura-shimmer-bar::after {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: linear-gradient(90deg, transparent, rgba(255, 183, 197, 0.9), rgba(242, 202, 80, 0.9), transparent);
-  transform: translateX(-100%);
-  animation: goldShimmer 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  background: radial-gradient(circle at 20% 25%, rgba(46, 24, 36, 0.88) 0%, rgba(22, 18, 36, 0.94) 60%, rgba(16, 15, 30, 0.97) 100%);
 }
 
 .sakura-input {
-  background: rgba(14, 12, 24, 0.78);
-  border: 1px solid rgba(255, 183, 197, 0.25);
-  transition: all 0.3s ease;
+  background: rgba(14, 12, 24, 0.82);
+  border: 1px solid rgba(255, 183, 197, 0.28);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
+
 .sakura-input:focus {
   border-color: #ffb7c5;
-  box-shadow: 0 0 18px rgba(255, 183, 197, 0.28), 0 0 6px rgba(242, 202, 80, 0.2);
+  box-shadow: 0 0 0 3px rgba(255, 183, 197, 0.18);
   outline: none;
 }
 
-/* Subtle, Chill Unboxed Sakura Bonsai Breeze */
 @keyframes bonsaiGentleBreeze {
   0%, 100% {
     transform: rotate(calc(-0.3deg + var(--rustle-deg, 0deg)));
@@ -97,66 +64,16 @@ body::after {
 .bonsai-single-img {
   transform-origin: 50% 88%;
   animation: bonsaiGentleBreeze 7.5s ease-in-out infinite;
-  filter: drop-shadow(0 20px 28px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 22px rgba(255, 183, 197, 0.12));
+  filter: drop-shadow(0 20px 28px rgba(0, 0, 0, 0.72)) drop-shadow(0 0 22px rgba(255, 183, 197, 0.1));
   transition: transform 0.35s ease-out;
   will-change: transform;
 }
 
-@layer base { 
-  html, body { margin: 0; padding: 0; } 
-  body { overscroll-behavior: none; } 
-  main > :first-child { margin-top: 0 !important; } 
-  main > :last-child { margin-bottom: 0 !important; } 
-} 
-::-webkit-scrollbar { display: none; }
-
-/* Enhanced Kintsugi & Jasmine Animations */
-@keyframes goldShimmer {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(200%); }
-}
-
-@keyframes goldGlowPulse {
-  0%, 100% {
-    box-shadow: 0 0 15px rgba(242, 202, 80, 0.15), inset 0 0 10px rgba(242, 202, 80, 0.05);
-    border-color: rgba(242, 202, 80, 0.35);
-  }
-  50% {
-    box-shadow: 0 0 32px rgba(242, 202, 80, 0.4), inset 0 0 18px rgba(242, 202, 80, 0.2);
-    border-color: rgba(242, 202, 80, 0.75);
-  }
-}
-
-@keyframes crtScan {
-  0% { background-position: 0 0; }
-  100% { background-position: 0 100%; }
-}
-
-@keyframes terminalBlink {
-  0%, 49% { opacity: 1; }
-  50%, 100% { opacity: 0; }
-}
-
-.gold-shimmer-bar::after {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
-  background: linear-gradient(90deg, transparent, rgba(255, 235, 150, 0.8), transparent);
-  transform: translateX(-100%);
-  animation: goldShimmer 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-}
-
-.gold-pulse-glow {
-  animation: goldGlowPulse 4s ease-in-out infinite;
-}
-
-.crt-lines {
-  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.32) 50%);
-  background-size: 100% 4px;
-}
-
-.terminal-caret {
-  animation: terminalBlink 1s infinite;
+@layer base {
+  html, body { margin: 0; padding: 0; }
+  body { overscroll-behavior-y: none; }
+  main > :first-child { margin-top: 0 !important; }
+  main > :last-child { margin-bottom: 0 !important; }
 }
 
 /* Nav Link Underline Expansion */
@@ -171,278 +88,267 @@ body::after {
   width: 0;
   height: 1.5px;
   background: #f2ca50;
-  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1), left 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
-  box-shadow: 0 0 8px rgba(242,202,80,0);
+  transition: width 0.25s ease, left 0.25s ease;
 }
-.nav-link-hover:hover::after {
+.nav-link-hover:hover::after,
+.nav-link-hover:focus-visible::after {
   width: 100%;
   left: 0;
-  box-shadow: 0 0 10px rgba(242,202,80,0.8);
 }
+</style>
+<link rel="stylesheet" href="assets/pond-gallery.css"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-container": "#d4af37", "on-secondary-container": "#9cc0b1", "surface-container-high": "#28283b", "secondary-fixed-dim": "#aacebf", "secondary-container": "#2e4f44", "on-tertiary-container": "#4e451a", "surface-dim": "#111223", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "secondary": "#aacebf", "on-background": "#e1e0f9", "on-secondary": "#15362c", "tertiary-container": "#c0b37d", "background": "#111223", "surface-container-lowest": "#0c0d1d", "surface-tint": "#e9c349", "tertiary-fixed-dim": "#d4c78f", "on-primary": "#3c2f00", "surface": "#111223", "primary-fixed-dim": "#e9c349", "surface-variant": "#323346", "error-container": "#93000a", "outline-variant": "#4d4635", "primary": "#f2ca50", "surface-container": "#1d1e30", "error": "#ffb4ab", "on-tertiary-fixed": "#211b00", "on-tertiary-fixed-variant": "#4f471b", "inverse-surface": "#e1e0f9", "tertiary-fixed": "#f1e3a9", "on-error-container": "#ffdad6", "on-secondary-fixed": "#002117", "on-primary-fixed-variant": "#574500", "on-surface": "#e1e0f9", "inverse-on-surface": "#2e2f41", "secondary-fixed": "#c6ebdb", "surface-bright": "#37384a", "surface-container-highest": "#323346", "on-tertiary": "#383006", "outline": "#99907c", "tertiary": "#dccf96", "on-secondary-fixed-variant": "#2c4d42", "inverse-primary": "#735c00", "on-surface-variant": "#d0c5af", "on-primary-container": "#554300", "surface-container-low": "#191a2b", "on-error": "#690005" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1.5rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-xl": "3rem", "space-md": "1rem", "space-lg": "1.75rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin": "3rem" }, "fontFamily": { "display-lg-mobile": [ "Playfair Display" ], "body-lg": [ "Inter" ], "headline-sm": [ "Playfair Display" ], "headline-lg-mobile": [ "Playfair Display" ], "body-md": [ "Inter" ], "label-sm": [ "JetBrains Mono" ], "headline-lg": [ "Playfair Display" ], "display-lg": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "body-sm": [ "Inter" ], "label-lg": [ "JetBrains Mono" ], "code-md": [ "JetBrains Mono" ] }, "fontSize": { "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "fontWeight": "500" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "500" } ], "display-lg": [ "56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "headline-md": [ "24px", { "lineHeight": "32px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-lg": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.06em", "fontWeight": "500" } ], "code-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ] } } } };</script></head><body class="font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary relative bg-[#0c0d1d] min-h-screen overflow-x-hidden">
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
-/* Ripple effect container */
-.ripple-surface {
-  position: relative;
-  overflow: hidden;
-}
-.gold-ripple {
-  position: absolute;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(242,202,80,0.4) 60%, transparent 100%);
-  transform: scale(0);
-  animation: rippleAnimation 0.6s linear;
-  pointer-events: none;
-}
-@keyframes rippleAnimation {
-  to {
-    transform: scale(4);
-    opacity: 0;
-  }
-}
+<!-- Ambient Jasmine Petals Floating Canvas (behind content, margin-weighted) -->
+<canvas aria-hidden="true" class="pointer-events-none fixed inset-0 z-[2] w-full h-full" id="petal-ambient-canvas"></canvas>
 
-/* 3D tilt card transitions */
-.interactive-tilt-card {
-  transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.3s ease, border-color 0.3s ease;
-  will-change: transform;
-}
+<header class="fixed top-0 left-0 right-0 z-50 bg-background/85 backdrop-blur-md border-b border-primary-container/20 transition-colors duration-300">
+  <div class="h-20 w-full px-gutter lg:px-margin flex items-center justify-between gap-4">
+    <a href="#main-content" class="flex items-center gap-space-md group">
+      <img alt="Malak Yasmine Logo" class="h-8 w-auto object-contain transition-transform duration-300 group-hover:scale-105" src="assets/kintsugi_jasmine_logo.png"/>
+      <div class="flex flex-col">
+        <span class="font-headline-sm text-headline-sm text-on-surface tracking-wide group-hover:text-primary transition-colors">Malak Yasmine</span>
+        <span class="font-label-sm text-label-sm text-outline tracking-wider hidden sm:block" data-i18n="header_sub">AI Engineering Student · ENSIA</span>
+      </div>
+    </a>
 
-@media (prefers-reduced-motion: reduce) {
-  *, ::before, ::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-  /* Canvas enabled */
-}
-</style><link rel="stylesheet" href="assets/pond-gallery.css"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-container": "#d4af37", "on-secondary-container": "#9cc0b1", "surface-container-high": "#28283b", "secondary-fixed-dim": "#aacebf", "secondary-container": "#2e4f44", "on-tertiary-container": "#4e451a", "surface-dim": "#111223", "on-primary-fixed": "#241a00", "primary-fixed": "#ffe088", "secondary": "#aacebf", "on-background": "#e1e0f9", "on-secondary": "#15362c", "tertiary-container": "#c0b37d", "background": "#111223", "surface-container-lowest": "#0c0d1d", "surface-tint": "#e9c349", "tertiary-fixed-dim": "#d4c78f", "on-primary": "#3c2f00", "surface": "#111223", "primary-fixed-dim": "#e9c349", "surface-variant": "#323346", "error-container": "#93000a", "outline-variant": "#4d4635", "primary": "#f2ca50", "surface-container": "#1d1e30", "error": "#ffb4ab", "on-tertiary-fixed": "#211b00", "on-tertiary-fixed-variant": "#4f471b", "inverse-surface": "#e1e0f9", "tertiary-fixed": "#f1e3a9", "on-error-container": "#ffdad6", "on-secondary-fixed": "#002117", "on-primary-fixed-variant": "#574500", "on-surface": "#e1e0f9", "inverse-on-surface": "#2e2f41", "secondary-fixed": "#c6ebdb", "surface-bright": "#37384a", "surface-container-highest": "#323346", "on-tertiary": "#383006", "outline": "#99907c", "tertiary": "#dccf96", "on-secondary-fixed-variant": "#2c4d42", "inverse-primary": "#735c00", "on-surface-variant": "#d0c5af", "on-primary-container": "#554300", "surface-container-low": "#191a2b", "on-error": "#690005" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1.5rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-xl": "3rem", "space-md": "1rem", "space-lg": "1.75rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "margin": "3rem" }, "fontFamily": { "display-lg-mobile": [ "Playfair Display" ], "body-lg": [ "Inter" ], "headline-sm": [ "Playfair Display" ], "headline-lg-mobile": [ "Playfair Display" ], "body-md": [ "Inter" ], "label-sm": [ "JetBrains Mono" ], "headline-lg": [ "Playfair Display" ], "display-lg": [ "Playfair Display" ], "headline-md": [ "Playfair Display" ], "body-sm": [ "Inter" ], "label-lg": [ "JetBrains Mono" ], "code-md": [ "JetBrains Mono" ] }, "fontSize": { "display-lg-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "fontWeight": "500" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "fontWeight": "500" } ], "display-lg": [ "56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "headline-md": [ "24px", { "lineHeight": "32px", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "label-lg": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.06em", "fontWeight": "500" } ], "code-md": [ "14px", { "lineHeight": "22px", "fontWeight": "400" } ] } } } };</script></head><body class="font-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary relative bg-[#0c0d1d] min-h-screen">
-<!-- 1. Full-Bleed Fixed Background Layer (z-0) -->
-<div id="site-background-wrap" class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
-  <img id="site-background-img" src="assets/background.png" alt="Atmospheric Background" class="w-full h-full object-cover object-center" style="opacity: 0.82; filter: contrast(1.12) brightness(0.88);" />
-  <div id="site-background-overlay"></div>
-</div>
+    <nav class="hidden lg:flex items-center gap-space-lg" aria-label="Primary Navigation">
+      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#technical-foundation" data-i18n="nav_tech">Skills</a>
+      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#lab-projects" data-i18n="nav_lab">AI Projects</a>
+      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#software-systems" data-i18n="nav_sys">Experience &amp; Apps</a>
+      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#recruiter-chamber" data-i18n="nav_recruiter">Ask About Me</a>
+      <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" href="#contact-portal" data-i18n="nav_contact">Contact</a>
+    </nav>
 
-<!-- 2. Ambient Jasmine Petals Floating Canvas (z-1: on top of background, behind page text/cards at z-10) -->
-<canvas aria-hidden="true" class="pointer-events-none fixed inset-0 z-[1] w-full h-full" id="petal-ambient-canvas"></canvas>
-<canvas aria-hidden="true" id="koi-pond-canvas" class="koi-pond-canvas"></canvas>
+    <div class="flex items-center gap-space-sm sm:gap-space-md">
+      <div class="hidden md:flex items-center gap-space-sm">
+        <a aria-label="GitHub Profile" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-high transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-[18px]">code</span></a>
+        <a aria-label="Contact Section" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-high transition-colors" href="#contact-portal"><span class="material-symbols-outlined text-[18px]">mail</span></a>
+      </div>
 
+      <!-- Multi-Language Switcher (EN / FR / AR) -->
+      <div class="inline-flex items-center p-0.5 rounded-lg bg-surface-container border border-primary/30 text-label-sm font-label-sm shadow-sm" id="lang-switch-group" role="group" aria-label="Language switcher">
+        <button type="button" onclick="setLanguage('en')" id="btn-lang-en" aria-pressed="true" class="px-2 py-0.5 rounded text-[11px] font-semibold bg-primary text-on-primary transition-colors">EN</button>
+        <button type="button" onclick="setLanguage('fr')" id="btn-lang-fr" aria-pressed="false" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-colors">FR</button>
+        <button type="button" onclick="setLanguage('ar')" id="btn-lang-ar" aria-pressed="false" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-colors">عربي</button>
+      </div>
 
-<header class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-primary-container/20 transition-all duration-300"><div class="h-20 w-full px-gutter lg:px-margin flex items-center justify-between"><div class="flex items-center gap-space-md group cursor-pointer"><img alt="Malak Yasmine Logo" class="h-8 w-auto object-contain transition-transform duration-500 group-hover:rotate-12 group-hover:scale-105" src="assets/kintsugi_jasmine_logo.png"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-wide group-hover:text-primary transition-colors">Malak Yasmine</span><span class="font-label-sm text-label-sm text-outline tracking-wider hidden sm:block" data-i18n="header_sub">AI Engineering Student · ENSIA</span></div></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary border-b border-primary font-label-lg">
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="technical-foundation" href="#technical-foundation" data-i18n="nav_tech">Skills</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="ai-ml-lab" href="#lab-projects" data-i18n="nav_lab">AI Projects</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="software-crafts" href="#software-systems" data-i18n="nav_sys">Experience &amp; Apps</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="ascii-terminal" href="#recruiter-chamber" data-i18n="nav_recruiter">Ask About Me</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs nav-link-hover" data-path="contact" href="#contact-portal" data-i18n="nav_contact">Contact</a>
-</nav><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm"><a aria-label="GitHub Profile" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-high transition-all hover:scale-105" href="https://github.com/malakneedshelp" target="_blank"><span class="material-symbols-outlined text-[18px]">code</span></a><a aria-label="Contact" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-high transition-all hover:scale-105" href="#contact-portal"><span class="material-symbols-outlined text-[18px]">mail</span></a></div><!-- Multi-Language Switcher (EN / FR / AR) -->
-<div class="inline-flex items-center p-0.5 rounded-lg bg-surface-container border border-primary/30 text-label-sm font-label-sm shadow-sm" id="lang-switch-group">
-  <button onclick="setLanguage('en')" id="btn-lang-en" class="px-2 py-0.5 rounded text-[11px] font-semibold bg-primary text-on-primary transition-all">EN</button>
-  <button onclick="setLanguage('fr')" id="btn-lang-fr" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-all">FR</button>
-  <button onclick="setLanguage('ar')" id="btn-lang-ar" class="px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-all">عربي</button>
-</div>
+      <a class="hidden sm:inline-flex items-center px-space-md py-space-xs rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download>CV (PDF)</a>
 
-<a class="px-space-md py-space-xs rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_0_12px_rgba(212,175,55,0.15)] hover:shadow-[0_0_20px_rgba(242,202,80,0.35)] transform hover:-translate-y-0.5 active:translate-y-0" data-path="resume" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" download>CV (PDF)</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_0_10px_rgba(242,202,80,0.4)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-transparent min-h-screen relative z-10 overflow-hidden"><div class="flex flex-col w-full relative overflow-hidden selection:bg-primary selection:text-on-primary">
+      <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="lg:hidden w-9 h-9 rounded-lg bg-surface-container border border-outline-variant/40 text-on-surface flex items-center justify-center hover:border-primary hover:text-primary transition-colors">
+        <span class="material-symbols-outlined text-[20px]">menu</span>
+      </button>
+    </div>
+  </div>
 
-<!-- Subtle Atmospheric Gradient Sprinkles -->
-<div class="pointer-events-none absolute -top-40 left-1/4 w-[700px] h-[700px] rounded-full bg-primary/5 blur-[140px]"></div>
-<div class="pointer-events-none absolute top-[900px] right-[-100px] w-[600px] h-[600px] rounded-full bg-secondary-container/20 blur-[130px]"></div>
-<div class="pointer-events-none absolute top-[2200px] left-[-150px] w-[500px] h-[500px] rounded-full bg-primary-container/10 blur-[120px]"></div>
+  <!-- Responsive Mobile/Tablet Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-outline-variant/25 bg-surface-container-lowest/95 backdrop-blur-md px-gutter py-space-md">
+    <nav class="flex flex-col gap-2" aria-label="Mobile Navigation">
+      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#technical-foundation" data-i18n="nav_tech">Skills</a>
+      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#lab-projects" data-i18n="nav_lab">AI Projects</a>
+      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#software-systems" data-i18n="nav_sys">Experience &amp; Apps</a>
+      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#recruiter-chamber" data-i18n="nav_recruiter">Ask About Me</a>
+      <a class="px-3 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" href="#contact-portal" data-i18n="nav_contact">Contact</a>
+      <div class="pt-2 mt-1 border-t border-outline-variant/20 flex items-center justify-between gap-3">
+        <a class="px-3 py-2 rounded-lg border border-primary-container text-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download>CV (PDF)</a>
+        <a class="px-3 py-2 rounded-lg bg-surface-container text-secondary font-label-sm text-label-sm hover:text-primary transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="w-full pt-20 bg-transparent min-h-screen relative z-10 overflow-x-hidden">
+<div class="flex flex-col w-full relative selection:bg-primary selection:text-on-primary">
+
 <!-- ========================================================================= -->
-<!-- 1. HERO SECTION -->
+<!-- 1. HERO SECTION                                                           -->
 <!-- ========================================================================= -->
-<section class="relative w-full px-gutter lg:px-margin pt-space-xl pb-space-xl">
+<section class="relative w-full px-gutter lg:px-margin pt-14 pb-16 lg:pt-20 lg:pb-20">
 <div class="max-w-7xl mx-auto flex flex-col items-center text-center">
 <!-- Profile Badge -->
-<div class="inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container border border-primary/30 shadow-[0_0_20px_rgba(242,202,80,0.12)] mb-space-lg backdrop-blur-md hover:border-primary/60 transition-all hover:scale-105 duration-300 cursor-default gold-pulse-glow">
-<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+<div class="inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container/90 border border-primary/35 mb-space-lg backdrop-blur-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
 <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-semibold" data-i18n="hero_badge">Malak Yasmine Mezigheche · AI Engineering Student · ENSIA</span>
 </div>
 <!-- Main Master Headline -->
-<h1 class="font-display-lg text-display-lg text-on-surface max-w-5xl tracking-tight leading-none mb-space-md" data-i18n="hero_title">Human-Centered AI, <br class="hidden sm:inline"/><span class="bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic inline-block transition-transform duration-700 hover:scale-[1.01]">Built for Real Problems.</span></h1>
+<h1 class="font-display-lg text-display-lg-mobile sm:text-display-lg text-on-surface max-w-5xl tracking-tight leading-tight mb-space-md" data-i18n="hero_title">Human-Centered AI, <br class="hidden sm:inline"/><span class="bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic inline-block">Built for Real Problems.</span></h1>
 <!-- Sub-headline prose -->
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mb-space-xl text-center leading-relaxed" data-i18n="hero_prose">Fourth-year AI engineering student at <span class="text-primary font-medium">ENSIA</span> interested in human-centered AI, interdisciplinary research, and socially impactful technology. I turn real problems into working solutions, from smart prediction tools to mobile and web apps. Currently seeking an internship.</p>
+<p class="font-body-lg text-body-md sm:text-body-lg text-on-surface-variant max-w-3xl mb-space-xl text-center leading-relaxed" data-i18n="hero_prose">Fourth-year AI engineering student at <span class="text-primary font-medium">ENSIA</span> interested in human-centered AI, interdisciplinary research, and socially impactful technology. I turn real problems into working solutions, from smart prediction tools to mobile and web apps. Currently seeking an internship.</p>
 <!-- Action Cluster -->
 <div class="flex flex-wrap items-center justify-center gap-space-md mb-space-xl z-20">
-<a class="magnetic-btn px-space-lg py-space-sm rounded-lg bg-surface-container-high border border-primary text-primary font-label-lg text-label-lg tracking-wider hover:bg-primary hover:text-on-primary transition-all duration-300 shadow-[0_0_24px_rgba(242,202,80,0.2)] hover:shadow-[0_0_36px_rgba(242,202,80,0.45)] flex items-center gap-space-xs group transform hover:-translate-y-0.5" href="#lab-projects">
-<span class="material-symbols-outlined text-[18px] group-hover:rotate-45 transition-transform duration-300">auto_fix_high</span>
+<a class="px-space-lg py-space-sm rounded-lg bg-surface-container-high border border-primary text-primary font-label-lg text-label-lg tracking-wider hover:bg-primary hover:text-on-primary transition-colors duration-200 flex items-center gap-space-xs group" href="#lab-projects">
+<span class="material-symbols-outlined text-[18px]">auto_fix_high</span>
           <span data-i18n="hero_btn_explore">View Projects</span>
         </a>
-<a class="magnetic-btn px-space-lg py-space-sm rounded-lg bg-surface-container border border-secondary/30 text-secondary hover:text-on-surface hover:border-secondary transition-all duration-300 font-label-lg text-label-lg tracking-wider flex items-center gap-space-xs group transform hover:-translate-y-0.5 hover:shadow-[0_0_24px_rgba(170,206,191,0.2)]" href="#recruiter-chamber">
-<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">forum</span>
+<a class="px-space-lg py-space-sm rounded-lg bg-surface-container border border-secondary/35 text-secondary hover:text-on-surface hover:border-secondary transition-colors duration-200 font-label-lg text-label-lg tracking-wider flex items-center gap-space-xs" href="#recruiter-chamber">
+<span class="material-symbols-outlined text-[18px]">forum</span>
           <span data-i18n="hero_btn_qa">Ask About Me</span>
         </a>
-<a class="magnetic-btn px-space-md py-space-sm text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg tracking-wider flex items-center gap-space-xs group" href="#technical-foundation">
-<span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">token</span>
+<a class="px-space-md py-space-sm text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg tracking-wider flex items-center gap-space-xs" href="#technical-foundation">
+<span class="material-symbols-outlined text-[18px]">token</span>
           <span data-i18n="hero_btn_plate">Skills &amp; Education</span>
         </a>
 </div>
 <!-- Summary Highlights -->
-<div class="w-full grid grid-cols-1 md:grid-cols-3 gap-space-md max-w-4xl text-left">
-<div class="interactive-tilt-card p-space-md rounded-xl bg-surface-container border border-outline-variant/30 relative overflow-hidden hover:border-primary/60 transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(242,202,80,0.12)]">
-<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-primary to-transparent gold-shimmer-bar"></div>
-<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1 group-hover:text-primary transition-colors" data-i18n="card1_label">EDUCATION</span>
+<div class="w-full grid grid-cols-1 md:grid-cols-3 gap-space-md max-w-5xl text-left">
+<div class="p-space-md rounded-xl bg-surface-container/90 border border-outline-variant/30 relative overflow-hidden hover:border-primary/60 transition-colors duration-200">
+<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-primary/80 to-transparent"></div>
+<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1" data-i18n="card1_label">EDUCATION</span>
 <div class="flex items-baseline gap-space-xs mb-1">
-<span class="font-display-lg text-headline-lg text-primary font-bold transition-transform duration-300 group-hover:scale-105 inline-block">ENSIA</span>
+<span class="font-display-lg text-headline-lg text-primary font-bold">ENSIA</span>
 <span class="font-label-sm text-label-sm text-secondary-fixed" data-i18n="card1_sub">Bac+5 · 2022–present</span>
 </div>
 <p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n="card1_desc">Engineering Cycle in Artificial Intelligence, Algeria. Baccalauréat in Mathematics (Very Good distinction).</p>
 </div>
-<div class="interactive-tilt-card p-space-md rounded-xl bg-surface-container border border-outline-variant/30 relative overflow-hidden hover:border-secondary/60 transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(170,206,191,0.12)]">
-<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-secondary to-transparent gold-shimmer-bar"></div>
-<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1 group-hover:text-secondary transition-colors" data-i18n="card2_label">INTERNSHIP</span>
+<div class="p-space-md rounded-xl bg-surface-container/90 border border-outline-variant/30 relative overflow-hidden hover:border-secondary/60 transition-colors duration-200">
+<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-secondary/80 to-transparent"></div>
+<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1" data-i18n="card2_label">INTERNSHIP</span>
 <div class="flex items-baseline gap-space-xs mb-1">
-<span class="font-display-lg text-headline-lg text-secondary font-bold transition-transform duration-300 group-hover:scale-105 inline-block">CAAR</span>
+<span class="font-display-lg text-headline-lg text-secondary font-bold">CAAR</span>
 <span class="font-label-sm text-label-sm text-tertiary" data-i18n="card2_sub">Sept – Oct 2026</span>
 </div>
 <p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n="card2_desc">Built an IT support web platform with an AI assistant for staff and technicians in 23 working days.</p>
 </div>
-<div class="interactive-tilt-card p-space-md rounded-xl bg-surface-container border border-outline-variant/30 relative overflow-hidden hover:border-primary-container/60 transition-all duration-300 group hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(212,175,55,0.15)]">
-<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container to-transparent gold-shimmer-bar"></div>
-<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1 group-hover:text-primary transition-colors" data-i18n="card3_label">LEADERSHIP</span>
+<div class="p-space-md rounded-xl bg-surface-container/90 border border-outline-variant/30 relative overflow-hidden hover:border-primary-container/60 transition-colors duration-200">
+<div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container/80 to-transparent"></div>
+<span class="font-label-sm text-label-sm text-outline tracking-wider block mb-1" data-i18n="card3_label">LEADERSHIP</span>
 <div class="flex items-baseline gap-space-xs mb-1">
-<span class="font-display-lg text-headline-lg text-on-surface font-bold transition-transform duration-300 group-hover:scale-105 inline-block">Navigui</span>
+<span class="font-display-lg text-headline-lg text-on-surface font-bold">Navigui</span>
 <span class="font-label-sm text-label-sm text-primary" data-i18n="card3_sub">Co-founder &amp; CEO</span>
 </div>
 <p class="font-body-sm text-body-sm text-on-surface-variant" data-i18n="card3_desc">Leading the design and development of a mobile app connecting users through profiles and smart matching.</p>
 </div>
 </div>
 </div>
-</div>
 </section>
 <!-- ========================================================================= -->
-<!-- 2. INTERACTIVE ANIMATED ASCII ART CHAMBER (Terminal & Shimmering Canvas) -->
+<!-- SKILLS, TOOLS & EDUCATION: Interactive Kintsugi Plate                     -->
 <!-- ========================================================================= -->
-
-<!-- ========================================================================= -->
-<!-- 3. AI & MACHINE LEARNING RESEARCH LABORATORY (The 'Golden Seam' Projects) -->
-<!-- ========================================================================= -->
-
-<!-- ========================================================================= -->
-<!-- SKILLS, TOOLS & EDUCATION: Interactive Kintsugi Plate -->
-<!-- ========================================================================= -->
-<section class="w-full px-gutter lg:px-margin py-space-xl relative z-10" id="technical-foundation">
+<section class="w-full px-gutter lg:px-margin py-16 relative z-10 border-t border-outline-variant/20 bg-surface-container-low/55 backdrop-blur-sm" id="technical-foundation">
 <div class="max-w-7xl mx-auto">
   <!-- Section Title -->
-  <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+  <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-3">
     <div>
       <div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
-        <span class="material-symbols-outlined text-[16px] animate-pulse">token</span>
+        <span class="material-symbols-outlined text-[16px]">token</span>
         <span data-i18n="skills_tag">Skills &amp; Background</span>
       </div>
       <h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="skills_title">Skills, Tools &amp; Education</h2>
     </div>
-    <div class="font-label-sm text-label-sm text-secondary flex items-center gap-space-xs mt-2 md:mt-0">
-      <span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-      <span data-i18n="skills_hint">Hover or click a piece of the plate</span>
-    </div>
+    <p class="font-label-sm text-label-sm text-secondary" data-i18n="skills_hint">
+      Select any shard on the plate or category below to inspect details.
+    </p>
   </div>
 
   <!-- Interactive Dual-Panel Container -->
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
     
-    <!-- Left Column: The Interactive Separating Plate -->
+    <!-- Left Column: The Interactive Kintsugi Plate -->
     <div class="lg:col-span-6 flex flex-col items-center">
-      <div class="relative w-full max-w-[480px] aspect-square flex items-center justify-center p-4">
+      <div class="relative w-full max-w-[440px] aspect-square flex items-center justify-center p-2 sm:p-4">
         
-        <!-- Ambient Golden Aura behind Plate -->
-        <div class="absolute inset-0 rounded-full bg-primary/10 blur-3xl pointer-events-none animate-pulse" style="animation-duration: 4s;"></div>
-        
-        <!-- Plate Stage with Shards -->
-        <div class="relative w-[340px] sm:w-[400px] h-[340px] sm:h-[400px] rounded-full border border-primary/20 bg-surface-container-lowest/60 backdrop-blur-md shadow-[0_0_50px_rgba(242,202,80,0.15)] flex items-center justify-center overflow-visible group" id="plate-interactive-stage">
+        <!-- Plate Stage with Accessible Shard Buttons -->
+        <div class="relative w-[300px] sm:w-[390px] h-[300px] sm:h-[390px] rounded-full border border-primary/25 bg-surface-container-lowest/75 backdrop-blur-md shadow-[0_12px_40px_rgba(0,0,0,0.45)] flex items-center justify-center overflow-visible group" id="plate-interactive-stage">
           
-          <!-- Central Assembled Plate Image Base -->
-          <img src="assets/plate.jpg" alt="Kintsugi Ceramic Plate" class="absolute w-[86%] h-[86%] object-contain rounded-full opacity-90 transition-all duration-500 group-hover:scale-95 group-hover:opacity-40 pointer-events-none select-none shadow-inner" id="plate-base-img"/>
+          <!-- Central Assembled Kintsugi Ceramic Plate -->
+          <img src="assets/plate.jpg" alt="Kintsugi ceramic plate representing six skill domains" class="absolute w-[84%] h-[84%] object-contain rounded-full opacity-90 transition-opacity duration-300 group-hover:opacity-75 pointer-events-none select-none shadow-inner" id="plate-base-img"/>
           
-          <!-- Piece 1: Top (AI & Machine Learning) -->
-          <div class="plate-shard-btn absolute top-[3%] left-[28%] w-[44%] h-[32%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-t-full p-2 transition-all duration-300 hover:-translate-y-4 hover:scale-105 active:scale-95 group/shard"
-               onmouseenter="selectPlatePiece(1)" onclick="selectPlatePiece(1)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-primary text-primary font-label-sm text-[11px] shadow-[0_0_12px_rgba(242,202,80,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-primary group-hover/shard:text-on-primary transition-all">
+          <!-- Piece 1: Top (AI & ML) -->
+          <button type="button" data-shard="1" aria-pressed="true" style="--tx: 0px; --ty: -8px;"
+                  class="plate-shard-btn is-active absolute top-[4%] left-[29%] w-[42%] h-[28%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-t-full p-1"
+                  onclick="selectPlatePiece(1)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-primary/70 text-primary font-label-sm text-[11px] whitespace-nowrap">
               AI &amp; ML
             </span>
-          </div>
+          </button>
 
-          <!-- Piece 2: Top-Left (Optimisation & Data) -->
-          <div class="plate-shard-btn absolute top-[24%] left-[4%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-l-full p-2 transition-all duration-300 hover:-translate-x-4 hover:-translate-y-2 hover:scale-105 active:scale-95 group/shard"
-               onmouseenter="selectPlatePiece(2)" onclick="selectPlatePiece(2)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-secondary text-secondary font-label-sm text-[11px] shadow-[0_0_12px_rgba(170,206,191,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-secondary group-hover/shard:text-on-secondary transition-all">
-              Optimisation &amp; Data
+          <!-- Piece 2: Top-Left (Optimisation) -->
+          <button type="button" data-shard="2" aria-pressed="false" style="--tx: -8px; --ty: -4px;"
+                  class="plate-shard-btn absolute top-[25%] left-[3%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-l-full p-1"
+                  onclick="selectPlatePiece(2)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-secondary/70 text-secondary font-label-sm text-[11px] whitespace-nowrap">
+              Optimisation
             </span>
-          </div>
+          </button>
 
-          <!-- Piece 3: Top-Right (Web & Databases) -->
-          <div class="plate-shard-btn absolute top-[24%] right-[4%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-r-full p-2 transition-all duration-300 hover:translate-x-4 hover:-translate-y-2 hover:scale-105 active:scale-95 group/shard"
-               onmouseenter="selectPlatePiece(3)" onclick="selectPlatePiece(3)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-tertiary text-tertiary font-label-sm text-[11px] shadow-[0_0_12px_rgba(220,207,150,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-tertiary group-hover/shard:text-on-tertiary transition-all">
-              Web &amp; Databases
+          <!-- Piece 3: Top-Right (Web & SQL) -->
+          <button type="button" data-shard="3" aria-pressed="false" style="--tx: 8px; --ty: -4px;"
+                  class="plate-shard-btn absolute top-[25%] right-[3%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-r-full p-1"
+                  onclick="selectPlatePiece(3)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-tertiary/70 text-tertiary font-label-sm text-[11px] whitespace-nowrap">
+              Web &amp; SQL
             </span>
-          </div>
+          </button>
 
-          <!-- Piece 4: Bottom-Left (Mobile Apps) -->
-          <div class="plate-shard-btn absolute bottom-[18%] left-[8%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-bl-full p-2 transition-all duration-300 hover:-translate-x-4 hover:translate-y-3 hover:scale-105 active:scale-95 group/shard"
-               onmouseenter="selectPlatePiece(4)" onclick="selectPlatePiece(4)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-primary text-primary font-label-sm text-[11px] shadow-[0_0_12px_rgba(242,202,80,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-primary group-hover/shard:text-on-primary transition-all">
-              Mobile Apps
+          <!-- Piece 4: Bottom-Left (Mobile) -->
+          <button type="button" data-shard="4" aria-pressed="false" style="--tx: -8px; --ty: 6px;"
+                  class="plate-shard-btn absolute bottom-[19%] left-[5%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-bl-full p-1"
+                  onclick="selectPlatePiece(4)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-primary/70 text-primary font-label-sm text-[11px] whitespace-nowrap">
+              Mobile
             </span>
-          </div>
+          </button>
 
-          <!-- Piece 5: Bottom-Right (People & Leadership) -->
-          <div class="plate-shard-btn absolute bottom-[18%] right-[8%] w-[38%] h-[34%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-br-full p-2 transition-all duration-300 hover:translate-x-4 hover:translate-y-3 hover:scale-105 active:scale-95 group/shard"
-               onmouseenter="selectPlatePiece(5)" onclick="selectPlatePiece(5)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-secondary text-secondary font-label-sm text-[11px] shadow-[0_0_12px_rgba(170,206,191,0.5)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-secondary group-hover/shard:text-on-secondary transition-all">
-              People &amp; Leadership
+          <!-- Piece 5: Bottom-Right (Leadership) -->
+          <button type="button" data-shard="5" aria-pressed="false" style="--tx: 8px; --ty: 6px;"
+                  class="plate-shard-btn absolute bottom-[19%] right-[5%] w-[36%] h-[30%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-br-full p-1"
+                  onclick="selectPlatePiece(5)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-secondary/70 text-secondary font-label-sm text-[11px] whitespace-nowrap">
+              Leadership
             </span>
-          </div>
+          </button>
 
-          <!-- Piece 6: Bottom Center (Education & Languages) -->
-          <div class="plate-shard-btn absolute bottom-[3%] left-[28%] w-[44%] h-[28%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-b-full p-2 transition-all duration-300 hover:translate-y-4 hover:scale-105 active:scale-95 group/shard"
-               onmouseenter="selectPlatePiece(6)" onclick="selectPlatePiece(6)">
-            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/90 border border-outline text-on-surface font-label-sm text-[11px] shadow-[0_0_12px_rgba(255,255,255,0.2)] whitespace-nowrap backdrop-blur-sm group-hover/shard:bg-surface-bright group-hover/shard:text-primary transition-all">
-              Education &amp; Languages
+          <!-- Piece 6: Bottom Center (Education) -->
+          <button type="button" data-shard="6" aria-pressed="false" style="--tx: 0px; --ty: 8px;"
+                  class="plate-shard-btn absolute bottom-[4%] left-[29%] w-[42%] h-[25%] cursor-pointer z-20 flex flex-col items-center justify-center rounded-b-full p-1"
+                  onclick="selectPlatePiece(6)">
+            <span class="px-2.5 py-0.5 rounded-full bg-surface-dim/95 border border-outline/80 text-on-surface font-label-sm text-[11px] whitespace-nowrap">
+              Education
             </span>
-          </div>
+          </button>
 
-          <!-- Central Core Button -->
-          <div class="absolute w-16 h-16 rounded-full bg-surface-container-high/90 border-2 border-primary/60 flex items-center justify-center shadow-[0_0_20px_rgba(242,202,80,0.4)] z-10 pointer-events-none group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary text-[24px]">architecture</span>
+          <!-- Central Kintsugi Core -->
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-surface-container-high/95 border border-primary/60 flex items-center justify-center shadow-md z-10 pointer-events-none">
+            <span class="material-symbols-outlined text-primary text-[20px]">architecture</span>
           </div>
         </div>
       </div>
       
       <!-- Interactive Selector Pills Under Plate -->
-      <div class="flex flex-wrap items-center justify-center gap-1.5 mt-space-md max-w-md">
-        <button onclick="selectPlatePiece(1)" id="btn-shard-1" class="px-3 py-1 rounded-full bg-surface-container border border-primary/40 text-primary text-[12px] font-label-sm hover:bg-primary hover:text-on-primary transition-all">1. AI &amp; ML</button>
-        <button onclick="selectPlatePiece(2)" id="btn-shard-2" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-all">2. Optimisation</button>
-        <button onclick="selectPlatePiece(3)" id="btn-shard-3" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-tertiary hover:text-tertiary transition-all">3. Web &amp; DBs</button>
-        <button onclick="selectPlatePiece(4)" id="btn-shard-4" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-all">4. Mobile</button>
-        <button onclick="selectPlatePiece(5)" id="btn-shard-5" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-all">5. Leadership</button>
-        <button onclick="selectPlatePiece(6)" id="btn-shard-6" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-outline hover:text-on-surface transition-all">6. Education</button>
+      <div class="flex flex-wrap items-center justify-center gap-1.5 mt-space-sm max-w-lg" role="group" aria-label="Skill categories">
+        <button type="button" onclick="selectPlatePiece(1)" id="btn-shard-1" aria-pressed="true" class="px-3 py-1 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold transition-colors">1. AI &amp; ML</button>
+        <button type="button" onclick="selectPlatePiece(2)" id="btn-shard-2" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-colors">2. Optimisation</button>
+        <button type="button" onclick="selectPlatePiece(3)" id="btn-shard-3" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-tertiary hover:text-tertiary transition-colors">3. Web &amp; DBs</button>
+        <button type="button" onclick="selectPlatePiece(4)" id="btn-shard-4" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-colors">4. Mobile</button>
+        <button type="button" onclick="selectPlatePiece(5)" id="btn-shard-5" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-secondary hover:text-secondary transition-colors">5. Leadership</button>
+        <button type="button" onclick="selectPlatePiece(6)" id="btn-shard-6" aria-pressed="false" class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-outline hover:text-on-surface transition-colors">6. Education</button>
       </div>
     </div>
 
     <!-- Right Column: Dynamic Skills Display Card -->
     <div class="lg:col-span-6">
-      <div class="rounded-2xl bg-surface-container/90 border border-primary/40 p-space-lg shadow-[0_12px_40px_rgba(0,0,0,0.6),0_0_25px_rgba(242,202,80,0.12)] relative overflow-hidden backdrop-blur-md transition-all duration-500 hover:border-primary/80" id="skill-display-card">
-        <!-- Top Shimmer Line -->
-        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent gold-shimmer-bar"></div>
+      <div class="rounded-2xl bg-surface-container/95 border border-primary/35 p-space-lg shadow-[0_12px_36px_rgba(0,0,0,0.45)] relative overflow-hidden backdrop-blur-md transition-opacity duration-200" id="skill-display-card" aria-live="polite">
+        <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
         
-        <div class="flex items-center justify-between mb-space-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-space-sm">
           <div class="inline-flex items-center gap-space-xs px-2.5 py-0.5 rounded-full bg-surface-container-high border border-primary/30 text-primary font-label-sm text-label-sm" id="skill-badge">
-            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
             <span id="skill-shard-id">1 OF 6 · AI &amp; MACHINE LEARNING</span>
           </div>
-          <span class="font-code-md text-code-md text-secondary-fixed" id="skill-level">ENSIA Focus</span>
+          <span class="font-code-md text-xs text-secondary-fixed" id="skill-level">Core AI Skills</span>
         </div>
 
-        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs transition-colors" id="skill-title">
+        <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs" id="skill-title">
           AI &amp; Machine Learning
         </h3>
 
         <p class="font-body-md text-body-md text-on-surface-variant mb-space-md leading-relaxed" id="skill-desc">
-          Building practical prediction and classification tools that solve real problems cleanly and reliably.
+          Building smart models that detect risks, forecast demand, and assist users with everyday decisions.
         </p>
 
         <!-- Tools / Skills Pills -->
         <div class="mb-space-md">
-          <span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-space-xs">
+          <span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-space-xs" data-i18n="skills_card_tools_label">
             Skills &amp; Tools
           </span>
           <div class="flex flex-wrap gap-2" id="skill-tags">
@@ -453,57 +359,80 @@ body::after {
         </div>
 
         <!-- Where Used -->
-        <div class="p-space-sm rounded-xl bg-surface-container-lowest/80 border border-outline-variant/20 mb-space-md">
+        <div class="p-space-sm rounded-xl bg-surface-container-lowest/85 border border-outline-variant/25 mb-space-md">
           <div class="flex items-center gap-1.5 text-primary font-label-sm text-label-sm uppercase tracking-wide mb-1">
             <span class="material-symbols-outlined text-[16px]">verified</span>
-            <span id="skill-proof-title">Where I Applied This:</span>
+            <span id="skill-proof-title">Used In:</span>
           </div>
-          <p class="font-code-md text-[13px] text-on-surface-variant leading-relaxed" id="skill-proof-desc">
-            Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day demand forecasts.
+          <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" id="skill-proof-desc">
+            Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day attendance forecasting.
           </p>
         </div>
 
         <!-- Bottom Actions -->
         <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
           <span class="font-label-sm text-label-sm text-outline">ENSIA · 4th Year (Bac+5)</span>
-          <a href="#lab-projects" class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-transform hover:translate-x-1" id="skill-link">
-            See Projects <span class="material-symbols-outlined text-[14px]">arrow_downward</span>
+          <a href="#lab-projects" class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors" id="skill-link">
+            <span data-i18n="skills_see_projects">See Projects</span> <span class="material-symbols-outlined text-[14px]">arrow_downward</span>
           </a>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- At-a-Glance CV Skills Overview (Scannable Summary) -->
+  <div class="mt-space-xl grid grid-cols-1 md:grid-cols-3 gap-space-md">
+    <div class="p-space-md rounded-xl bg-surface-container/80 border border-outline-variant/25">
+      <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider block mb-1.5" data-i18n="skills_summary_ai_title">AI &amp; Data</span>
+      <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" data-i18n="skills_summary_ai_body">Python, Machine Learning, Deep Learning (PyTorch), optimisation, data visualisation, data mining.</p>
+    </div>
+    <div class="p-space-md rounded-xl bg-surface-container/80 border border-outline-variant/25">
+      <span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block mb-1.5" data-i18n="skills_summary_sw_title">Software &amp; Systems</span>
+      <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" data-i18n="skills_summary_sw_body">Mobile apps (Flutter), web development (React, Django), databases (SQL), Docker, Git.</p>
+    </div>
+    <div class="p-space-md rounded-xl bg-surface-container/80 border border-outline-variant/25">
+      <span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider block mb-1.5" data-i18n="skills_summary_soft_title">People &amp; Languages</span>
+      <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" data-i18n="skills_summary_soft_body">Leadership, teamwork, explaining technical work to non-technical users, documentation · Arabic (native), English (fluent), French (B2).</p>
+    </div>
+  </div>
 </div>
 </section>
 
-<section class="w-full px-gutter lg:px-margin py-space-xl" id="lab-projects">
+<section class="w-full px-gutter lg:px-margin py-16 relative z-10" id="lab-projects">
 <div class="max-w-7xl mx-auto">
-<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-4">
 <div>
 <div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
-<span class="material-symbols-outlined text-[16px] animate-pulse">hub</span>
+<span class="material-symbols-outlined text-[16px]">hub</span>
             <span data-i18n="projects_tag">AI &amp; Data Projects</span>
           </div>
 <h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="projects_title">Turning Data Into Useful Tools</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1" data-i18n="projects_sub">Scroll, swipe, or use the controls to browse ENSIA AI projects.</p>
 </div>
-<div class="font-label-sm text-label-sm text-secondary flex items-center gap-space-xs mt-2 md:mt-0">
-<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-          <span data-i18n="projects_sub">ENSIA Academic Projects · 2025</span>
-        </div>
+<div class="flex items-center gap-3 self-start md:self-end">
+  <span id="gallery-counter" class="font-label-sm text-label-sm text-tertiary tabular-nums">01 / 04</span>
+  <div class="flex items-center gap-2">
+    <button type="button" id="gallery-prev-btn" class="gallery-nav-btn" aria-label="Previous project" disabled>
+      <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+    </button>
+    <button type="button" id="gallery-next-btn" class="gallery-nav-btn" aria-label="Next project">
+      <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+    </button>
+  </div>
+</div>
 </div>
 
-<!-- Scrollable project gallery -->
-<div class="project-gallery" aria-label="Project gallery">
+<!-- Scrollable Horizontal Project Gallery -->
+<div id="project-gallery-shell" class="project-gallery-shell is-at-start">
+<div id="project-gallery-track" class="project-gallery" role="region" aria-label="Horizontal AI project gallery" tabindex="0">
 
 <!-- Project 1: Drone Delivery Route Optimisation -->
-<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-primary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(242,202,80,0.18)] backdrop-blur-md">
-<div class="h-1 w-full bg-gradient-to-r from-primary via-tertiary-container to-surface-container relative overflow-hidden">
-<div class="absolute inset-0 bg-white/40 gold-shimmer-bar"></div>
-</div>
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-primary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-primary via-tertiary-container to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/20">Python · Optimisation · Data Visualisation</span>
-<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">Python · Optimisation · Data Visualisation</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
 </div>
 <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
               Drone Delivery Route Optimisation
@@ -513,23 +442,21 @@ body::after {
   <li>The best method came within 8% of the ideal solution in a fraction of the time.</li>
 </ul>
 </div>
-<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
 <span class="font-label-sm text-label-sm text-tertiary">4,000+ GPS points · Within 8% of ideal</span>
-<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
               GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
-</div>
+</article>
 
 <!-- Project 2: Phishing Email Detector -->
-<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-secondary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(170,206,191,0.18)] backdrop-blur-md">
-<div class="h-1 w-full bg-gradient-to-r from-secondary via-primary to-surface-container relative overflow-hidden">
-<div class="absolute inset-0 bg-white/30 gold-shimmer-bar"></div>
-</div>
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-secondary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-secondary via-primary to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/20">Python · Machine Learning · Browser Extension</span>
-<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/25">Python · Machine Learning · Extension</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
 </div>
 <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
               Phishing Email Detector
@@ -539,23 +466,21 @@ body::after {
   <li>Integrated the model directly into a browser extension so users can check emails right away.</li>
 </ul>
 </div>
-<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
 <span class="font-label-sm text-label-sm text-secondary-fixed">98.5% accuracy · Browser extension</span>
-<a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+<a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
               GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
-</div>
+</article>
 
 <!-- Project 3: Network Anomaly Detection -->
-<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-tertiary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(220,207,150,0.18)] backdrop-blur-md">
-<div class="h-1 w-full bg-gradient-to-r from-tertiary via-surface-variant to-surface-container relative overflow-hidden">
-<div class="absolute inset-0 bg-white/30 gold-shimmer-bar"></div>
-</div>
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-tertiary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-tertiary via-surface-variant to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm border border-tertiary/20">Python · Machine Learning · Dashboard</span>
-<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm border border-tertiary/25">Python · Machine Learning · Dashboard</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
 </div>
 <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-tertiary transition-colors">
               Network Anomaly Detection
@@ -565,23 +490,21 @@ body::after {
   <li>Built a live monitoring dashboard to display alerts clearly.</li>
 </ul>
 </div>
-<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
 <span class="font-label-sm text-label-sm text-outline">Live monitoring dashboard</span>
-<a class="font-label-sm text-label-sm text-tertiary hover:text-white flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+<a class="font-label-sm text-label-sm text-tertiary hover:text-white flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
               GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
-</div>
+</article>
 
 <!-- Project 4: IntelliCanteen -->
-<div class="interactive-tilt-card rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-primary/70 transition-all duration-300 relative group overflow-hidden shadow-lg hover:shadow-[0_12px_32px_rgba(242,202,80,0.18)] backdrop-blur-md">
-<div class="h-1 w-full bg-gradient-to-r from-primary via-secondary to-surface-container relative overflow-hidden">
-<div class="absolute inset-0 bg-white/30 gold-shimmer-bar"></div>
-</div>
+<article class="gallery-card rounded-xl bg-surface-container/95 border border-outline-variant/35 flex flex-col justify-between hover:border-primary/70 relative group overflow-hidden shadow-lg backdrop-blur-md">
+<div class="h-1 w-full bg-gradient-to-r from-primary via-secondary to-surface-container"></div>
 <div class="p-space-lg">
 <div class="flex items-center justify-between gap-2 mb-space-sm">
-<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/20">Python · Machine Learning · Data Visualisation</span>
-<span class="font-label-sm text-label-sm text-outline">ENSIA · 2025</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/25">Python · Machine Learning · Data Visualisation</span>
+<span class="font-label-sm text-label-sm text-outline shrink-0">ENSIA · 2025</span>
 </div>
 <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
               IntelliCanteen
@@ -591,23 +514,33 @@ body::after {
   <li>Includes an interactive dashboard showing 7-day forecasts.</li>
 </ul>
 </div>
-<div class="px-space-lg py-space-sm bg-surface-container-high/50 border-t border-outline-variant/20 flex items-center justify-between">
+<div class="px-space-lg py-space-sm bg-surface-container-high/55 border-t border-outline-variant/20 flex items-center justify-between gap-2">
 <span class="font-label-sm text-label-sm text-primary">7-day attendance forecasts</span>
-<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-all group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors shrink-0" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
               GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
 </a>
 </div>
-</div>
+</article>
 
 </div>
 </div>
+
+<!-- Gallery Pagination Dots -->
+<div id="gallery-dots" class="flex items-center justify-center gap-1 mt-3" role="tablist" aria-label="Choose project slide">
+  <button type="button" class="gallery-dot" role="tab" aria-selected="true" aria-label="Slide 1: Drone Delivery Route Optimisation"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 2: Phishing Email Detector"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 3: Network Anomaly Detection"></button>
+  <button type="button" class="gallery-dot" role="tab" aria-selected="false" aria-label="Slide 4: IntelliCanteen"></button>
+</div>
+</div>
 </section>
+
 <!-- ========================================================================= -->
-<!-- 4. EXPERIENCE & SOFTWARE APPS (Clean, Jargon-Free CV Showcase) -->
+<!-- EXPERIENCE & SOFTWARE APPS                                                -->
 <!-- ========================================================================= -->
-<section class="w-full px-gutter lg:px-margin py-space-xl bg-surface-container-low/75 backdrop-blur-md border-t border-outline-variant/20" id="software-systems">
+<section class="w-full px-gutter lg:px-margin py-16 bg-surface-container-low/75 backdrop-blur-md border-t border-outline-variant/20 relative z-10" id="software-systems">
 <div class="max-w-7xl mx-auto">
-<div class="mb-space-lg flex flex-col md:flex-row md:items-end justify-between">
+<div class="mb-space-lg flex flex-col md:flex-row md:items-end justify-between gap-3">
 <div>
 <span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase block mb-1" data-i18n="exp_tag">
           // Experience &amp; Apps
@@ -616,20 +549,20 @@ body::after {
           Real-World Products &amp; Internships
         </h2>
 </div>
-<span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-lg border border-primary/30 bg-surface-container text-primary font-label-sm text-label-sm mt-3 md:mt-0 shadow-sm"><span class="material-symbols-outlined text-[16px]">work</span> <span data-i18n="exp_badge">Internships, Startup &amp; Freelance</span></span>
+<span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-lg border border-primary/30 bg-surface-container text-primary font-label-sm text-label-sm self-start md:self-auto"><span class="material-symbols-outlined text-[16px]">work</span> <span data-i18n="exp_badge">Internships, Startup &amp; Freelance</span></span>
 </div>
 
 <div class="space-y-space-lg">
   <!-- Featured Experience: CAAR Internship (Full Width) -->
-  <div class="interactive-tilt-card p-space-lg rounded-xl bg-surface-container/90 border border-primary/40 flex flex-col justify-between hover:border-primary transition-all duration-300 hover:shadow-[0_12px_35px_rgba(242,202,80,0.2)] group relative overflow-hidden backdrop-blur-md">
-    <div class="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-primary via-tertiary to-secondary gold-shimmer-bar"></div>
+  <div class="p-space-lg rounded-xl bg-surface-container/95 border border-primary/35 flex flex-col justify-between hover:border-primary/70 transition-colors duration-200 group relative overflow-hidden">
+    <div class="absolute top-0 left-0 h-[2px] w-full bg-gradient-to-r from-primary via-tertiary to-secondary"></div>
     <div>
       <div class="flex flex-wrap items-center justify-between gap-2 mb-space-sm">
         <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm border border-primary/30 font-semibold">
           Django · React · SQL · Docker · AI Assistant
         </span>
-        <span class="font-label-sm text-label-sm text-secondary-fixed flex items-center gap-1 font-semibold">
-          <span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-ping"></span> Sept – Oct 2026 (23 working days)
+        <span class="font-label-sm text-label-sm text-secondary-fixed font-semibold">
+          Sept – Oct 2026 (23 working days)
         </span>
       </div>
       <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
@@ -650,15 +583,13 @@ body::after {
   <!-- 2-Column Row: Navigui + Atidal -->
   <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
     <!-- App 1: Navigui -->
-    <div class="interactive-tilt-card p-space-lg rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-secondary/60 transition-all duration-300 hover:shadow-[0_12px_30px_rgba(170,206,191,0.12)] group backdrop-blur-md">
+    <div class="p-space-lg rounded-xl bg-surface-container/95 border border-outline-variant/30 flex flex-col justify-between hover:border-secondary/60 transition-colors duration-200 group">
       <div>
-        <div class="flex items-center justify-between mb-space-sm">
+        <div class="flex items-center justify-between gap-2 mb-space-sm">
           <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm border border-secondary/20">
             Flutter · Mobile App · Leadership
           </span>
-          <span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
-            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span> Co-founder &amp; CEO
-          </span>
+          <span class="font-label-sm text-label-sm text-primary shrink-0">Co-founder &amp; CEO</span>
         </div>
         <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-secondary transition-colors">
           Navigui — Mobile App
@@ -669,22 +600,20 @@ body::after {
       </div>
       <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
         <span class="font-label-sm text-label-sm text-outline">2025 – present</span>
-        <a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-transform group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+        <a class="font-label-sm text-label-sm text-secondary hover:text-white flex items-center gap-1 transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
           GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
         </a>
       </div>
     </div>
 
     <!-- App 2: Atidal Travel Agency Website -->
-    <div class="interactive-tilt-card p-space-lg rounded-xl bg-surface-container/90 border border-outline-variant/30 flex flex-col justify-between hover:border-primary-container/60 transition-all duration-300 hover:shadow-[0_12px_30px_rgba(212,175,55,0.15)] group backdrop-blur-md">
+    <div class="p-space-lg rounded-xl bg-surface-container/95 border border-outline-variant/30 flex flex-col justify-between hover:border-primary-container/60 transition-colors duration-200 group">
       <div>
-        <div class="flex items-center justify-between mb-space-sm">
+        <div class="flex items-center justify-between gap-2 mb-space-sm">
           <span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary-container font-label-sm text-label-sm border border-primary-container/20">
             React · Web Design · Freelance
           </span>
-          <span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
-            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span> Freelance · 2025
-          </span>
+          <span class="font-label-sm text-label-sm text-primary shrink-0">Freelance · 2025</span>
         </div>
         <h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs group-hover:text-primary transition-colors">
           Atidal Travel Agency Website
@@ -695,7 +624,7 @@ body::after {
       </div>
       <div class="flex items-center justify-between border-t border-outline-variant/20 pt-space-sm">
         <span class="font-label-sm text-label-sm text-outline">Freelance · 2025</span>
-        <a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-transform group-hover:translate-x-1" href="https://github.com/malakneedshelp" target="_blank">
+        <a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed flex items-center gap-1 transition-colors" href="https://github.com/malakneedshelp" target="_blank" rel="noopener noreferrer">
           GitHub <span class="material-symbols-outlined text-[14px]">arrow_outward</span>
         </a>
       </div>
@@ -704,147 +633,152 @@ body::after {
 </div>
 </div>
 </section>
+
 <!-- ========================================================================= -->
-<!-- QUICK Q&A WITH BLOOMING ASCII LILY BOUQUET -->
+<!-- QUICK Q&A ON INTERACTIVE NAGOMI KOI POND CONTAINER                        -->
 <!-- ========================================================================= -->
-<section class="w-full px-gutter lg:px-margin py-space-xl relative z-10" id="recruiter-chamber">
+<section class="w-full px-gutter lg:px-margin py-16 relative z-10 border-t border-outline-variant/20 bg-surface-container-low/55 backdrop-blur-sm" id="recruiter-chamber">
 <div class="max-w-7xl mx-auto">
-  
+
   <!-- Section Title -->
-  <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl">
+  <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-3">
     <div>
-      <div class="inline-flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
-        <span class="material-symbols-outlined text-[16px] animate-pulse">forum</span>
-        <span data-i18n="recruiter_tag">Quick Q&amp;A</span>
+      <div class="inline-flex items-center gap-space-xs text-secondary font-label-sm text-label-sm tracking-widest uppercase mb-space-xs">
+        <span class="material-symbols-outlined text-[16px]">water</span>
+        <span data-i18n="recruiter_tag">Quick Q&amp;A · Interactive Koi Pond</span>
       </div>
       <h2 class="font-headline-lg text-headline-lg text-on-surface" data-i18n="recruiter_title">
         Ask About My Background
       </h2>
     </div>
-    <div class="font-label-sm text-label-sm text-secondary flex items-center gap-space-xs mt-2 md:mt-0">
-      <span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
-      <span data-i18n="recruiter_status">Instant answers from my CV</span>
-    </div>
+    <p class="font-label-sm text-label-sm text-secondary" data-i18n="recruiter_status">
+      Click or tap the pond around the console to create ripples and call the koi
+    </p>
   </div>
 
-  <!-- Dual Split Grid: Left = ASCII Lily Bouquet, Right = Q&A Chat -->
-  <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
-    
-    <!-- Left Column: The Blooming ASCII Flower Bouquet -->
-    <div class="lg:col-span-5 flex flex-col">
-      <div class="relative w-full h-[460px] lg:h-full min-h-[460px] rounded-2xl bg-black border border-primary/40 shadow-[0_12px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(242,202,80,0.15)] overflow-hidden flex flex-col group">
-        <!-- Frame Titlebar -->
-        <div class="px-4 py-2.5 bg-surface-container/90 border-b border-primary/20 flex items-center justify-between backdrop-blur-md">
-          <div class="flex items-center gap-2">
-            <span class="w-2.5 h-2.5 rounded-full bg-error/70"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-primary/70"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-secondary/70"></span>
-            <span class="font-code-md text-xs text-primary font-mono ml-2">Blooming ASCII Lilies</span>
-          </div>
-          <span class="font-label-sm text-[10px] text-tertiary tracking-widest uppercase flex items-center gap-1">
-            <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span> Live
-          </span>
+  <!-- Dedicated Nagomi Koi Pond Stage Acting as Interactive Q&A Container -->
+  <div id="nagomi-pond-container" class="nagomi-qa-stage">
+    <canvas id="nagomi-pond-canvas" class="nagomi-pond-canvas" role="img" aria-label="Interactive Nagomi Three.js koi pond behind the Q&A console. Click or tap the water around the console to create ripples and gather the koi."></canvas>
+
+    <!-- Pond Overlay UI (pointer-events: none outside interactive pills/card so water receives clicks) -->
+    <div id="nagomi-qa-overlay" class="nagomi-qa-overlay flex flex-col justify-between min-h-[inherit] p-4 sm:p-6 lg:p-8 gap-6">
+
+      <!-- Top HUD Controls -->
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Pond atmosphere preset">
+          <button type="button" data-nagomi-weather="moonlight" aria-pressed="true" class="nagomi-hud-btn">Moonlight</button>
+          <button type="button" data-nagomi-weather="deep-clear" aria-pressed="false" class="nagomi-hud-btn">Deep Clear</button>
+          <button type="button" data-nagomi-weather="sunny" aria-pressed="false" class="nagomi-hud-btn">Sunny</button>
+          <button type="button" data-nagomi-weather="sunset" aria-pressed="false" class="nagomi-hud-btn">Sunset</button>
+          <button type="button" data-nagomi-weather="rain" aria-pressed="false" class="nagomi-hud-btn">Rain</button>
         </div>
-        
-        <!-- Embedded Lily Bouquet Canvas Frame -->
-        <iframe src="components/lily_bouquet.html" class="w-full flex-1 border-none bg-black" title="Blooming ASCII Lily Bouquet"></iframe>
-        
-        <!-- Bottom Caption -->
-        <div class="p-2.5 bg-surface-container-lowest/80 border-t border-outline-variant/20 flex items-center justify-between text-xs font-mono text-outline">
-          <span>ASCII Lily Bouquet</span>
-          <span class="text-primary font-semibold">ENSIA</span>
+
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" id="nagomi-scatter-btn" class="nagomi-hud-btn">
+            <span class="material-symbols-outlined text-[15px]">scatter_plot</span>
+            <span data-i18n="qa_pond_scatter">Scatter</span>
+          </button>
+          <button type="button" id="nagomi-pause-btn" class="nagomi-hud-btn" aria-pressed="false">
+            <span class="material-symbols-outlined text-[15px]">pause</span>
+            <span data-pond-pause-label data-i18n="qa_pond_pause">Pause</span>
+          </button>
+          <button type="button" id="nagomi-toggle-qa-btn" class="nagomi-hud-btn" aria-expanded="true" aria-pressed="false">
+            <span class="material-symbols-outlined text-[15px]">water</span>
+            <span data-qa-toggle-label data-i18n="qa_pond_toggle_view">Pond View</span>
+          </button>
         </div>
       </div>
-    </div>
 
-    <!-- Right Column: Simple Q&A Console -->
-    <div class="lg:col-span-7 flex flex-col">
-      <div class="rounded-2xl bg-surface-container/90 border border-primary/30 p-space-lg shadow-[0_12px_40px_rgba(0,0,0,0.6),0_0_25px_rgba(242,202,80,0.1)] flex flex-col justify-between h-full min-h-[460px] backdrop-blur-md relative overflow-hidden">
-        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-tertiary to-secondary gold-shimmer-bar"></div>
+      <!-- Centered Floating Translucent Q&A Console (surrounded by interactive pond water) -->
+      <div class="my-auto py-4 sm:py-8">
+        <div id="qa-console-card" class="nagomi-qa-card max-w-2xl mx-auto rounded-2xl border border-primary/35 p-space-md sm:p-space-lg shadow-[0_16px_48px_rgba(0,0,0,0.65)] relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-primary via-tertiary to-secondary"></div>
 
-        <div>
-          <!-- Console Header -->
           <div class="flex items-center justify-between pb-space-sm border-b border-outline-variant/30 mb-space-md">
             <div class="flex items-center gap-2">
               <span class="material-symbols-outlined text-primary text-[20px]">smart_toy</span>
               <span class="font-headline-sm text-body-lg text-on-surface font-semibold" data-i18n="qa_header">Portfolio Q&amp;A</span>
             </div>
-            <span class="px-2 py-0.5 rounded text-[11px] font-mono text-secondary-fixed bg-surface-container-high border border-secondary/30">Ready</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-mono text-secondary-fixed bg-surface-container-high/90 border border-secondary/30">CV Assistant</span>
           </div>
 
-          <!-- Quick Questions -->
           <div class="mb-space-md">
             <span class="font-label-sm text-[11px] text-outline uppercase tracking-wider block mb-space-xs" data-i18n="qa_quick_prompts">
               Popular Questions (Click to Ask):
             </span>
             <div class="flex flex-wrap gap-1.5" id="recruiter-quick-chips">
-              <button onclick="askRecruiterQ('why_hire')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-primary/30 hover:border-primary text-primary hover:bg-primary hover:text-on-primary text-[12px] font-label-sm transition-all shadow-sm">
+              <button type="button" onclick="askRecruiterQ('why_hire')" class="px-2.5 py-1 rounded-lg bg-surface-container-high/90 border border-primary/35 hover:border-primary text-primary hover:bg-primary hover:text-on-primary text-[12px] font-label-sm transition-colors">
                 <span data-i18n="q_why_hire">About Malak</span>
               </button>
-              <button onclick="askRecruiterQ('caar_internship')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-secondary/30 hover:border-secondary text-secondary hover:bg-secondary hover:text-on-secondary text-[12px] font-label-sm transition-all shadow-sm">
+              <button type="button" onclick="askRecruiterQ('caar_internship')" class="px-2.5 py-1 rounded-lg bg-surface-container-high/90 border border-secondary/35 hover:border-secondary text-secondary hover:bg-secondary hover:text-on-secondary text-[12px] font-label-sm transition-colors">
                 <span data-i18n="q_caar">CAAR Internship</span>
               </button>
-              <button onclick="askRecruiterQ('navigui_startup')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-tertiary/30 hover:border-tertiary text-tertiary hover:bg-tertiary hover:text-on-tertiary text-[12px] font-label-sm transition-all shadow-sm">
+              <button type="button" onclick="askRecruiterQ('navigui_startup')" class="px-2.5 py-1 rounded-lg bg-surface-container-high/90 border border-tertiary/35 hover:border-tertiary text-tertiary hover:bg-tertiary hover:text-on-tertiary text-[12px] font-label-sm transition-colors">
                 <span data-i18n="q_navigui">Navigui App</span>
               </button>
-              <button onclick="askRecruiterQ('drone_optimization')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-outline-variant/30 hover:border-primary text-on-surface hover:text-primary text-[12px] font-label-sm transition-all shadow-sm">
+              <button type="button" onclick="askRecruiterQ('drone_optimization')" class="px-2.5 py-1 rounded-lg bg-surface-container-high/90 border border-outline-variant/40 hover:border-primary text-on-surface hover:text-primary text-[12px] font-label-sm transition-colors">
                 <span data-i18n="q_drone">Drone Routing Project</span>
               </button>
-              <button onclick="askRecruiterQ('stack_skills')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-outline-variant/30 hover:border-secondary text-on-surface hover:text-secondary text-[12px] font-label-sm transition-all shadow-sm">
+              <button type="button" onclick="askRecruiterQ('stack_skills')" class="px-2.5 py-1 rounded-lg bg-surface-container-high/90 border border-outline-variant/40 hover:border-secondary text-on-surface hover:text-secondary text-[12px] font-label-sm transition-colors">
                 <span data-i18n="q_stack">Skills &amp; Languages</span>
               </button>
-              <button onclick="askRecruiterQ('contact_availability')" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-outline-variant/30 hover:border-tertiary text-on-surface hover:text-tertiary text-[12px] font-label-sm transition-all shadow-sm">
+              <button type="button" onclick="askRecruiterQ('contact_availability')" class="px-2.5 py-1 rounded-lg bg-surface-container-high/90 border border-outline-variant/40 hover:border-tertiary text-on-surface hover:text-tertiary text-[12px] font-label-sm transition-colors">
                 <span data-i18n="q_contact">Internship &amp; Contact</span>
               </button>
             </div>
           </div>
 
-          <!-- Chat Conversation Log -->
-          <div class="h-64 overflow-y-auto space-y-3 font-mono text-[13px] pr-2 rounded-xl bg-surface-container-lowest/80 p-3.5 border border-outline-variant/20 scroll-smooth" id="recruiter-chat-history">
-            <!-- Initial Greeting Message -->
+          <div class="h-56 sm:h-60 overflow-y-auto space-y-3 font-mono text-[13px] pr-2 rounded-xl bg-surface-container-lowest/85 p-3.5 border border-outline-variant/25 scroll-smooth" id="recruiter-chat-history" aria-live="polite">
             <div class="flex items-start gap-2.5">
               <div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">M</div>
-              <div class="bg-surface-container-high/80 rounded-xl p-3 border border-primary/20 text-on-surface leading-relaxed max-w-[90%]">
+              <div class="bg-surface-container-high/90 rounded-xl p-3 border border-primary/20 text-on-surface leading-relaxed max-w-[90%]">
                 <span class="text-primary font-bold block mb-1" data-i18n="bot_greeting_title">Hi! Ask me anything about Malak's CV.</span>
                 <span data-i18n="bot_greeting_body">Click one of the topics above or type a question below about her ENSIA education, CAAR internship, Navigui app, or AI projects.</span>
               </div>
             </div>
           </div>
+
+          <form class="mt-space-md flex items-center gap-2 border-t border-outline-variant/30 pt-3" onsubmit="handleRecruiterSubmit(event)">
+            <div class="relative flex-1">
+              <label for="recruiter-input" class="sr-only">Ask a question about Malak's CV</label>
+              <input autocomplete="off" class="w-full bg-surface-container-lowest/95 border border-outline-variant/45 rounded-xl px-4 py-2.5 text-on-surface font-code-md text-[13px] placeholder:text-outline/70 focus:border-primary transition-colors" id="recruiter-input" placeholder="Ask a question (e.g., 'CAAR internship', 'Flutter', 'Contact')..." type="text"/>
+            </div>
+            <button type="submit" aria-label="Send question" class="px-4 py-2.5 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed transition-colors flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]">send</span>
+            </button>
+          </form>
         </div>
+      </div>
 
-        <!-- Chat Input Form -->
-        <form class="mt-space-md flex items-center gap-2 border-t border-outline-variant/30 pt-3" onsubmit="handleRecruiterSubmit(event)">
-          <div class="relative flex-1">
-            <input autocomplete="off" class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded-xl px-4 py-2.5 text-on-surface font-code-md text-[13px] placeholder:text-outline/60 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" id="recruiter-input" placeholder="Ask a question (e.g., 'CAAR internship', 'Flutter', 'Contact')..." type="text"/>
-          </div>
-          <button type="submit" class="px-4 py-2.5 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary-fixed transition-all flex items-center gap-1 shadow-[0_0_15px_rgba(242,202,80,0.3)] hover:scale-105 active:scale-95 shrink-0">
-            <span class="material-symbols-outlined text-[18px]">send</span>
-          </button>
-        </form>
-
+      <!-- Bottom Quiet Pond Cue -->
+      <div class="flex justify-center">
+        <span class="px-3 py-1 rounded-full bg-surface-container-lowest/75 border border-secondary/25 font-label-sm text-[11px] text-secondary-fixed backdrop-blur-sm" data-i18n="qa_pond_hint">
+          Tip: Click anywhere on the water to attract the koi, or switch to Pond View
+        </span>
       </div>
     </div>
-
   </div>
+
+  <!-- Nagomi Creator Attribution & License Notice -->
+  <p class="mt-3 font-label-sm text-[11px] text-outline flex flex-wrap items-center justify-between gap-2">
+    <span>Interactive Three.js koi pond powered by <a href="https://github.com/msk1039/nagomi" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-primary underline">Nagomi</a> (Copyright 2026 Mayank Kadam).</span>
+    <span>Used strictly for noncommercial portfolio purposes under <a href="assets/nagomi/LICENSE" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">PolyForm Noncommercial License 1.0.0</a>.</span>
+  </p>
+
 </div>
 </section>
 
 <!-- ========================================================================= -->
-<!-- SAKURA BONSAI CONTACT SECTION -->
+<!-- SAKURA BONSAI CONTACT SECTION                                             -->
 <!-- ========================================================================= -->
-<section class="w-full px-gutter lg:px-margin py-space-xl relative z-10" id="contact-portal">
-  <!-- Ambient Sakura Pink & Gold Halo Sprinkles -->
-  <div class="pointer-events-none absolute -top-20 left-1/3 w-[520px] h-[520px] rounded-full bg-[#ffb7c5]/10 blur-[140px]"></div>
-  <div class="pointer-events-none absolute -bottom-20 right-1/4 w-[460px] h-[460px] rounded-full bg-primary/10 blur-[130px]"></div>
-
-  <div class="max-w-7xl mx-auto rounded-2xl sakura-sanctuary-card border border-[#ffb7c5]/40 p-space-lg lg:p-space-xl relative overflow-hidden transition-all duration-500">
-    <!-- Top Sakura & Gold Seam Detail with Shimmer -->
-    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#ffb7c5]/30 via-[#ffb7c5] to-primary sakura-shimmer-bar"></div>
+<section class="w-full px-gutter lg:px-margin py-16 relative z-10 border-t border-outline-variant/20" id="contact-portal">
+  <div class="max-w-7xl mx-auto rounded-2xl sakura-sanctuary-card border border-[#ffb7c5]/35 p-space-lg lg:p-space-xl relative overflow-hidden">
+    <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#ffb7c5]/40 via-[#ffb7c5] to-primary"></div>
 
     <!-- Section Header -->
     <div class="text-center max-w-3xl mx-auto mb-space-xl">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#2a1824]/80 border border-[#ffb7c5]/40 shadow-[0_0_20px_rgba(255,183,197,0.18)] mb-space-sm">
-        <span class="w-2 h-2 rounded-full bg-[#ffb7c5] animate-ping"></span>
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#2a1824]/85 border border-[#ffb7c5]/35 mb-space-sm">
+        <span class="w-2 h-2 rounded-full bg-[#ffb7c5]"></span>
         <span class="font-label-sm text-label-sm text-[#ffb7c5] tracking-widest uppercase font-semibold" data-i18n="contact_tag">
           Get in Touch
         </span>
@@ -857,62 +791,56 @@ body::after {
       </p>
     </div>
 
-    <!-- Main 2-Column Split: Left = Unboxed Sakura Bonsai & Direct Info, Right = Contact Form -->
+    <!-- Main 2-Column Split: Left = Unboxed Sakura Bonsai & Direct Info, Right = Functional Contact Form -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-stretch">
       
       <!-- Left Column: Unboxed Sakura Bonsai + Contact Details -->
       <div class="lg:col-span-5 flex flex-col justify-between gap-space-md">
         
-        <!-- Unboxed Realistic Sakura Bonsai Stage with Chill Breeze & Exact Foliage Hit-Mask -->
-        <div id="bonsai-unboxed-stage" class="relative w-full h-[380px] sm:h-[420px] flex items-center justify-center overflow-visible select-none">
+        <div id="bonsai-unboxed-stage" class="relative w-full h-[350px] sm:h-[410px] flex items-center justify-center overflow-visible select-none">
+          <div class="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] h-[230px] rounded-full bg-[#ffb7c5]/10 blur-[56px]"></div>
+          <div class="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 w-[230px] h-5 rounded-full bg-black/70 blur-md"></div>
 
-          <!-- Soft Ambient Sakura Glow & Ground Shadow under the Kintsugi Pot -->
-          <div class="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[250px] rounded-full bg-[#ffb7c5]/12 blur-[60px]"></div>
-          <div class="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 w-[250px] h-6 rounded-full bg-black/75 blur-md"></div>
-
-          <!-- Single Crisp Realistic Sakura Bonsai Cutout + Exact-Bounds Canvas Overlay -->
-          <div id="bonsai-tree-wrapper" class="relative w-[330px] sm:w-[375px] h-[362px] sm:h-[411px] flex items-center justify-center">
-            <img id="bonsai-single-img" src="assets/sakura_bonsai.png" decoding="async" alt="Realistic Sakura Bonsai in Kintsugi Ceramic Pot" class="bonsai-single-img w-full h-full object-contain select-none pointer-events-none"/>
-            <canvas id="sakura-bonsai-canvas" class="absolute inset-0 w-full h-full z-20 block"></canvas>
+          <div id="bonsai-tree-wrapper" class="relative w-[300px] sm:w-[370px] h-[330px] sm:h-[405px] flex items-center justify-center">
+            <img id="bonsai-single-img" src="assets/sakura_bonsai.png" decoding="async" alt="Sakura Bonsai tree in a ceramic pot; hovering its foliage gently sheds petals" class="bonsai-single-img w-full h-full object-contain select-none pointer-events-none"/>
+            <canvas id="sakura-bonsai-canvas" aria-hidden="true" class="absolute inset-0 w-full h-full z-20 block"></canvas>
           </div>
         </div>
 
         <!-- Direct Contact Cards -->
         <div class="space-y-2.5">
-          <!-- Email Card -->
-          <div class="p-3.5 rounded-xl bg-[#181326]/90 border border-[#ffb7c5]/25 hover:border-[#ffb7c5]/60 transition-all flex items-center justify-between gap-2 group">
+          <div class="p-3.5 rounded-xl bg-[#181326]/95 border border-[#ffb7c5]/25 hover:border-[#ffb7c5]/55 transition-colors flex items-center justify-between gap-2">
             <div class="flex items-center gap-3 min-w-0">
-              <div class="w-9 h-9 rounded-lg bg-[#ffb7c5]/15 border border-[#ffb7c5]/30 flex items-center justify-center text-[#ffb7c5] shrink-0 group-hover:scale-110 transition-transform">
+              <div class="w-9 h-9 rounded-lg bg-[#ffb7c5]/15 border border-[#ffb7c5]/30 flex items-center justify-center text-[#ffb7c5] shrink-0">
                 <span class="material-symbols-outlined text-[20px]">mail</span>
               </div>
               <div class="min-w-0">
-                <span class="font-label-sm text-[10px] text-[#ffb7c5]/80 uppercase tracking-wider block" data-i18n="contact_email_label">EMAIL</span>
+                <span class="font-label-sm text-[10px] text-[#ffb7c5]/85 uppercase tracking-wider block" data-i18n="contact_email_label">EMAIL</span>
                 <a href="mailto:malak.yasmine.mezigheche@ensia.edu.dz" class="font-code-md text-[13px] text-on-surface hover:text-[#ffb7c5] truncate block transition-colors">
                   malak.yasmine.mezigheche@ensia.edu.dz
                 </a>
               </div>
             </div>
-            <button type="button" onclick="copyEmailAddress()" id="copy-email-btn" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-all shrink-0">
+            <button type="button" onclick="copyEmailAddress()" id="copy-email-btn" class="px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-colors shrink-0">
               Copy
             </button>
           </div>
 
-          <!-- Phone & CV Row -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            <div class="p-3.5 rounded-xl bg-[#181326]/90 border border-primary/25 hover:border-primary/60 transition-all flex items-center gap-3">
+            <div class="p-3.5 rounded-xl bg-[#181326]/95 border border-primary/25 hover:border-primary/55 transition-colors flex items-center gap-3">
               <div class="w-9 h-9 rounded-lg bg-primary/15 border border-primary/30 flex items-center justify-center text-primary shrink-0">
                 <span class="material-symbols-outlined text-[20px]">call</span>
               </div>
               <div>
-                <span class="font-label-sm text-[10px] text-primary/80 uppercase tracking-wider block" data-i18n="contact_phone_label">PHONE</span>
+                <span class="font-label-sm text-[10px] text-primary/85 uppercase tracking-wider block" data-i18n="contact_phone_label">PHONE</span>
                 <span class="font-code-md text-xs text-on-surface block">+213 551 37 75 47</span>
                 <span class="font-label-sm text-[10px] text-outline block">ENSIA · Algeria</span>
               </div>
             </div>
 
-            <a href="Malak Yasmine Mezigheche CV.pdf" target="_blank" download class="p-3.5 rounded-xl bg-gradient-to-br from-[#ffb7c5]/20 via-primary/15 to-[#181326] border border-[#ffb7c5]/40 hover:border-[#ffb7c5] transition-all flex items-center justify-between group shadow-[0_0_20px_rgba(255,183,197,0.12)] hover:shadow-[0_0_25px_rgba(255,183,197,0.3)]">
+            <a href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download class="p-3.5 rounded-xl bg-gradient-to-br from-[#ffb7c5]/20 via-primary/15 to-[#181326] border border-[#ffb7c5]/40 hover:border-[#ffb7c5] transition-colors flex items-center justify-between group">
               <div class="flex items-center gap-2.5">
-                <div class="w-9 h-9 rounded-lg bg-[#ffb7c5] text-[#1a0f18] flex items-center justify-center font-bold shrink-0 group-hover:rotate-6 transition-transform">
+                <div class="w-9 h-9 rounded-lg bg-[#ffb7c5] text-[#1a0f18] flex items-center justify-center font-bold shrink-0">
                   <span class="material-symbols-outlined text-[20px]">download</span>
                 </div>
                 <div>
@@ -920,18 +848,16 @@ body::after {
                   <span class="font-code-md text-xs text-on-surface block" data-i18n="contact_cv_btn">Download CV (PDF)</span>
                 </div>
               </div>
-              <span class="material-symbols-outlined text-[#ffb7c5] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_outward</span>
+              <span class="material-symbols-outlined text-[#ffb7c5] text-[18px]">arrow_outward</span>
             </a>
           </div>
         </div>
 
       </div>
 
-      <!-- Right Column: Simple Contact Form -->
-      <div class="lg:col-span-7 flex flex-col justify-between rounded-2xl bg-[#131020]/85 border border-[#ffb7c5]/25 p-space-lg backdrop-blur-md relative overflow-hidden">
+      <!-- Right Column: Accessible Functional Contact Form -->
+      <div class="lg:col-span-7 flex flex-col justify-between rounded-2xl bg-[#131020]/90 border border-[#ffb7c5]/25 p-space-lg backdrop-blur-md relative overflow-hidden">
         
-        <div class="pointer-events-none absolute -top-10 -right-10 w-36 h-36 rounded-full bg-[#ffb7c5]/10 blur-2xl"></div>
-
         <div>
           <div class="flex items-center justify-between border-b border-[#ffb7c5]/20 pb-3 mb-space-md">
             <div class="flex items-center gap-2">
@@ -940,30 +866,31 @@ body::after {
             </div>
           </div>
 
-          <form class="space-y-space-md" id="portal-form" onsubmit="handleInquirySubmit(event)">
+          <form class="space-y-space-md" id="portal-form" novalidate>
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true"/>
             <input type="hidden" name="_subject" value="Portfolio contact inquiry"/>
+            <input type="hidden" name="_captcha" value="false"/>
             
             <!-- Topic Pills -->
-            <div>
-              <label class="font-label-sm text-label-sm text-[#ffb7c5] block mb-2 uppercase tracking-wider" data-i18n="form_intent_label">
+            <fieldset>
+              <legend class="font-label-sm text-label-sm text-[#ffb7c5] block mb-2 uppercase tracking-wider" data-i18n="form_intent_label">
                 Topic
-              </label>
+              </legend>
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="intent-pills">
-                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-[#241726] border border-[#ffb7c5]/70 shadow-[0_0_15px_rgba(255,183,197,0.18)] cursor-pointer transition-all duration-300">
+                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-[#241726] border border-[#ffb7c5]/70 shadow-[0_0_12px_rgba(255,183,197,0.16)] cursor-pointer transition-colors duration-200">
                   <input checked="" class="accent-[#ffb7c5]" name="intent" onchange="updatePillStyles()" type="radio" value="Internship"/>
                   <span class="font-label-sm text-xs text-[#ffb7c5] font-semibold" data-i18n="intent_research">Internship</span>
                 </label>
-                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-all duration-300">
+                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-colors duration-200">
                   <input class="accent-[#ffb7c5]" name="intent" onchange="updatePillStyles()" type="radio" value="Research / Project"/>
                   <span class="font-label-sm text-xs text-on-surface" data-i18n="intent_eng">Research / Project</span>
                 </label>
-                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-all duration-300">
+                <label class="intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-colors duration-200">
                   <input class="accent-[#ffb7c5]" name="intent" onchange="updatePillStyles()" type="radio" value="General"/>
                   <span class="font-label-sm text-xs text-on-surface" data-i18n="intent_startup">General</span>
                 </label>
               </div>
-            </div>
+            </fieldset>
 
             <!-- Name & Email -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
@@ -971,13 +898,15 @@ body::after {
                 <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_name_label" for="sender-name">
                   Your Name
                 </label>
-                <input id="sender-name" name="name" type="text" required placeholder="Your name or organization" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/50"/>
+                <input id="sender-name" name="name" type="text" required autocomplete="name" aria-describedby="error-name" placeholder="Your name or organization" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55"/>
+                <p id="error-name" class="field-error hidden" role="alert"></p>
               </div>
               <div>
                 <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_email_label" for="sender-email">
                   Your Email
                 </label>
-                <input id="sender-email" name="email" type="email" required placeholder="name@company.com" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/50"/>
+                <input id="sender-email" name="email" type="email" required autocomplete="email" aria-describedby="error-email" placeholder="name@company.com" class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55"/>
+                <p id="error-email" class="field-error hidden" role="alert"></p>
               </div>
             </div>
 
@@ -986,21 +915,21 @@ body::after {
               <label class="font-label-sm text-xs text-on-surface-variant block mb-1.5 uppercase tracking-wider" data-i18n="form_msg_label" for="sender-message">
                 Message
               </label>
-              <textarea id="sender-message" name="message" rows="4" required placeholder="Write your message here..." class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/50 resize-y"></textarea>
+              <textarea id="sender-message" name="message" rows="4" required minlength="10" aria-describedby="error-message" placeholder="Write your message here (at least 10 characters)..." class="sakura-input w-full rounded-xl px-3.5 py-2.5 text-on-surface font-body-sm text-sm placeholder:text-outline/55 resize-y"></textarea>
+              <p id="error-message" class="field-error hidden" role="alert"></p>
             </div>
 
-            <!-- Submit Button & Feedback -->
-            <div class="pt-1 flex flex-col sm:flex-row items-center justify-between gap-3">
-              <button id="portal-submit-btn" type="submit" class="ripple-surface w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-[#ffb7c5] via-[#ff9eb5] to-primary text-[#1a0f18] font-label-lg text-label-lg font-bold tracking-wider uppercase shadow-[0_0_25px_rgba(255,183,197,0.35)] hover:shadow-[0_0_35px_rgba(255,183,197,0.6)] transition-all duration-300 flex items-center justify-center gap-2 hover:-translate-y-0.5 active:translate-y-0">
+            <!-- Submit Button -->
+            <div class="pt-1 flex flex-wrap items-center justify-between gap-3">
+              <button id="portal-submit-btn" type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-[#ffb7c5] via-[#ff9eb5] to-primary text-[#1a0f18] font-label-lg text-label-lg font-bold tracking-wider uppercase hover:opacity-95 transition-opacity flex items-center justify-center gap-2">
                 <span class="material-symbols-outlined text-[18px]">send</span>
                 <span data-i18n="form_submit_btn">Send Message</span>
               </button>
-
-              <span class="font-code-md text-xs text-secondary-fixed hidden items-center gap-1.5" id="portal-feedback">
-                <span class="material-symbols-outlined text-[16px] text-[#ffb7c5]">local_florist</span>
-                <span data-i18n="form_success_msg">Opening your email client...</span>
-              </span>
+              <span class="font-label-sm text-[11px] text-outline" data-i18n="form_petal_note">Direct delivery via FormSubmit with email fallback</span>
             </div>
+
+            <!-- Accessible Submission Status & Graceful Fallback Area -->
+            <div id="portal-status" class="portal-status hidden" role="status" aria-live="polite"></div>
           </form>
         </div>
 
@@ -1008,13 +937,13 @@ body::after {
         <div class="mt-space-lg pt-space-md border-t border-[#ffb7c5]/20 flex flex-wrap items-center justify-between gap-4">
           <span class="font-label-sm text-[11px] text-outline uppercase tracking-widest">Links</span>
           <div class="flex flex-wrap items-center gap-space-md">
-            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-[#ffb7c5] transition-all duration-300 hover:scale-105" href="https://github.com/malakneedshelp" rel="noreferrer" target="_blank">
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-[#ffb7c5] transition-colors" href="https://github.com/malakneedshelp" rel="noopener noreferrer" target="_blank">
               <span class="material-symbols-outlined text-[16px]">code</span> GitHub (malakneedshelp)
             </a>
-            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all duration-300 hover:scale-105" href="mailto:malak.yasmine.mezigheche@ensia.edu.dz">
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:malak.yasmine.mezigheche@ensia.edu.dz">
               <span class="material-symbols-outlined text-[16px]">alternate_email</span> Email
             </a>
-            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-all duration-300 hover:scale-105" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" download>
+            <a class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="Malak Yasmine Mezigheche CV.pdf" target="_blank" rel="noopener noreferrer" download>
               <span class="material-symbols-outlined text-[16px]">description</span> CV (PDF)
             </a>
           </div>
@@ -1035,17 +964,18 @@ body::after {
       const radio = pill.querySelector('input[type="radio"]');
       const text = pill.querySelector('span');
       if (radio && radio.checked) {
-        pill.className = "intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-[#241726] border border-[#ffb7c5]/70 shadow-[0_0_15px_rgba(255,183,197,0.18)] cursor-pointer transition-all duration-300";
+        pill.className = "intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-[#241726] border border-[#ffb7c5]/70 shadow-[0_0_12px_rgba(255,183,197,0.16)] cursor-pointer transition-colors duration-200";
         if (text) text.className = "font-label-sm text-xs text-[#ffb7c5] font-semibold";
       } else {
-        pill.className = "intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-all duration-300";
+        pill.className = "intent-pill flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-high/70 border border-outline-variant/30 hover:border-[#ffb7c5]/40 cursor-pointer transition-colors duration-200";
         if (text) text.className = "font-label-sm text-xs text-on-surface";
       }
     });
     if (typeof triggerSakuraBloomBurst === 'function') {
-      triggerSakuraBloomBurst(8);
+      triggerSakuraBloomBurst(4);
     }
   }
+  window.updatePillStyles = updatePillStyles;
 
   function copyEmailAddress() {
     const email = "malak.yasmine.mezigheche@ensia.edu.dz";
@@ -1055,152 +985,220 @@ body::after {
     const btn = document.getElementById('copy-email-btn');
     if (btn) {
       const oldText = btn.textContent;
-      btn.textContent = "🌸 Copied!";
-      btn.className = "px-2.5 py-1 rounded-lg bg-[#ffb7c5] text-[#1a0f18] font-label-sm text-[11px] font-bold transition-all shrink-0";
-      if (typeof triggerSakuraBloomBurst === 'function') triggerSakuraBloomBurst(12);
+      btn.textContent = "Copied!";
+      btn.className = "px-2.5 py-1 rounded-lg bg-[#ffb7c5] text-[#1a0f18] font-label-sm text-[11px] font-bold transition-colors shrink-0";
+      if (typeof triggerSakuraBloomBurst === 'function') triggerSakuraBloomBurst(4);
       setTimeout(() => {
         btn.textContent = oldText;
-        btn.className = "px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-all shrink-0";
+        btn.className = "px-2.5 py-1 rounded-lg bg-surface-container-high border border-[#ffb7c5]/30 text-[#ffb7c5] hover:bg-[#ffb7c5] hover:text-[#1a0f18] font-label-sm text-[11px] transition-colors shrink-0";
       }, 2200);
     }
   }
 
-  async function handleInquirySubmit(e) {
-    e.preventDefault();
-    const form = e.currentTarget;
-    const btn = document.getElementById('portal-submit-btn');
-    const feedback = document.getElementById('portal-feedback');
-    const original = btn ? btn.innerHTML : '';
-    const intent = form.querySelector('input[name="intent"]:checked')?.value || 'General';
-    const subject = '[Portfolio · ' + intent + ']';
-    const payload = new FormData(form);
-    payload.set('_subject', subject);
-    if (btn) { btn.disabled = true; btn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span> Sending…'; }
-    if (feedback) feedback.classList.add('hidden');
-    try {
-      const response = await fetch('https://formsubmit.co/ajax/malak.yasmine.mezigheche@ensia.edu.dz', {
-        method: 'POST', headers: { 'Accept': 'application/json' }, body: payload
-      });
-      const result = await response.json();
-      if (!response.ok || result.success !== 'true') throw new Error(result.message || 'Submission failed');
-      if (btn) btn.innerHTML = '<span class="material-symbols-outlined">check_circle</span> Message sent';
-      if (feedback) { feedback.classList.remove('hidden'); feedback.classList.add('inline-flex'); }
-      form.reset(); updatePillStyles();
-    } catch (error) {
-      if (btn) btn.innerHTML = '<span class="material-symbols-outlined">mail</span> Email instead';
-      const name = form.querySelector('[name="name"]')?.value || '';
-      const email = form.querySelector('[name="email"]')?.value || '';
-      const message = form.querySelector('[name="message"]')?.value || '';
-      const mailSubject = encodeURIComponent(subject + ' from ' + name);
-      const body = encodeURIComponent(message + '\\n\\nFrom: ' + name + '\\nEmail: ' + email + '\\nTopic: ' + intent);
-      window.location.href = 'mailto:malak.yasmine.mezigheche@ensia.edu.dz?subject=' + mailSubject + '&body=' + body;
-      if (feedback) { feedback.classList.remove('hidden'); feedback.classList.add('inline-flex'); }
-    } finally {
-      setTimeout(() => { if (btn) { btn.disabled = false; btn.innerHTML = original; } }, 3500);
-    }
-  }
-
-  // Golden Button Ripple Effect
-  document.addEventListener('click', function(e) {
-    const target = e.target.closest('.ripple-surface');
-    if (!target) return;
-    const rect = target.getBoundingClientRect();
-    const circle = document.createElement('span');
-    const diameter = Math.max(rect.width, rect.height);
-    const radius = diameter / 2;
-    circle.style.width = circle.style.height = `${diameter}px`;
-    circle.style.left = `${e.clientX - rect.left - radius}px`;
-    circle.style.top = `${e.clientY - rect.top - radius}px`;
-    circle.classList.add('gold-ripple');
-
-    const prevRipple = target.querySelector('.gold-ripple');
-    if (prevRipple) prevRipple.remove();
-    target.appendChild(circle);
-  });
-
-  // 5. Ambient Interactive Jasmine Canvas Particle System
-  
   // =========================================================================
-  // KINTSUGI PLATE INTERACTIVE SKILL MATRIX
+  // KINTSUGI PLATE INTERACTIVE SKILL MATRIX (Multilingual CV-Accurate)
   // =========================================================================
+  let currentPlatePieceId = 1;
+
   const PLATE_SKILLS_DATA = {
-    1: {
-      shard: "1 OF 6 · AI & MACHINE LEARNING",
-      level: "Core AI Skills",
-      title: "AI & Machine Learning",
-      desc: "Building smart models that detect risks, forecast demand, and assist users with everyday decisions.",
-      tags: ["Python", "Machine Learning", "Deep Learning (PyTorch)", "NLP"],
-      proofTitle: "Used In:",
-      proofDesc: "Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day attendance forecasting."
+    en: {
+      1: {
+        shard: "1 OF 6 · AI & MACHINE LEARNING",
+        level: "Core AI Skills",
+        title: "AI & Machine Learning",
+        desc: "Building smart models that detect risks, forecast demand, and assist users with everyday decisions.",
+        tags: ["Python", "Machine Learning", "Deep Learning (PyTorch)", "NLP"],
+        proofTitle: "Used In:",
+        proofDesc: "Phishing Email Detector (98.5% accuracy), Network Anomaly Detection, and IntelliCanteen 7-day attendance forecasting."
+      },
+      2: {
+        shard: "2 OF 6 · OPTIMISATION & DATA",
+        level: "Decision & Analytics",
+        title: "Optimisation & Data Analysis",
+        desc: "Solving route planning and resource problems under real-world constraints, paired with clear visual dashboards.",
+        tags: ["Optimisation", "Data Visualisation", "Data Mining", "Python"],
+        proofTitle: "Used In:",
+        proofDesc: "Drone Delivery Route Optimisation tested on 4,000+ real GPS points, coming within 8% of the ideal solution in a fraction of the time."
+      },
+      3: {
+        shard: "3 OF 6 · WEB & DATABASES",
+        level: "Web Development",
+        title: "Web Apps, Databases & Tools",
+        desc: "Designing and shipping practical web platforms from database structure to user interface and deployment.",
+        tags: ["Django", "React", "SQL", "Docker", "Git"],
+        proofTitle: "Used In:",
+        proofDesc: "CAAR IT Support Platform (built in 23 working days with an AI fix assistant) and Atidal Travel Agency booking interface."
+      },
+      4: {
+        shard: "4 OF 6 · MOBILE APPS",
+        level: "Product & Mobile",
+        title: "Mobile App Design & Development",
+        desc: "Taking a mobile product from early concept and user flows to a working cross-platform app.",
+        tags: ["Flutter", "App Design", "Smart Matching", "Mobile UI"],
+        proofTitle: "Used In:",
+        proofDesc: "Navigui (Co-founder & CEO, 2025 – present), connecting users through profiles and smart matching."
+      },
+      5: {
+        shard: "5 OF 6 · PEOPLE & LEADERSHIP",
+        level: "Collaboration & Writing",
+        title: "Leadership & Communication",
+        desc: "Leading teams, coordinating closely with stakeholders, and translating technical work clearly for non-technical users.",
+        tags: ["Leadership", "Teamwork", "Explaining Technical Work", "Documentation"],
+        proofTitle: "Used In:",
+        proofDesc: "Daily check-ins, final demo, and user/deployment guides at CAAR, plus leading Navigui from idea to working product."
+      },
+      6: {
+        shard: "6 OF 6 · EDUCATION & LANGUAGES",
+        level: "ENSIA · Algeria",
+        title: "Education & Languages",
+        desc: "Engineering Cycle in Artificial Intelligence (Bac+5) at ENSIA (2022 – present), following a Baccalauréat in Mathematics (Very Good, 2022).",
+        tags: ["Arabic (Native)", "English (Fluent)", "French (B2)", "HCI", "Mobile Robotics", "Software Engineering"],
+        proofTitle: "ENSIA Coursework:",
+        proofDesc: "Machine Learning, Deep Learning, NLP, Optimisation, Mobile Robotics, Human-Computer Interaction, Wireless Networks, Data Mining, Software Engineering."
+      }
     },
-    2: {
-      shard: "2 OF 6 · OPTIMISATION & DATA",
-      level: "Decision & Analytics",
-      title: "Optimisation & Data Analysis",
-      desc: "Solving route planning and resource problems under real-world constraints, paired with clear visual dashboards.",
-      tags: ["Optimisation", "Data Visualisation", "Data Mining", "Python"],
-      proofTitle: "Used In:",
-      proofDesc: "Drone Delivery Route Optimisation tested on 4,000+ real GPS points, coming within 8% of the ideal solution in a fraction of the time."
+    fr: {
+      1: {
+        shard: "1 SUR 6 · IA & MACHINE LEARNING",
+        level: "Compétences IA",
+        title: "Intelligence Artificielle & Machine Learning",
+        desc: "Conception de modèles intelligents pour détecter les risques, anticiper la demande et assister les utilisateurs.",
+        tags: ["Python", "Machine Learning", "Deep Learning (PyTorch)", "NLP"],
+        proofTitle: "Appliqué dans :",
+        proofDesc: "Détecteur de phishing (98,5% de précision), Détection d'anomalies réseau et prévisions à 7 jours IntelliCanteen."
+      },
+      2: {
+        shard: "2 SUR 6 · OPTIMISATION & DONNÉES",
+        level: "Décision & Analyse",
+        title: "Optimisation & Analyse de Données",
+        desc: "Résolution de problèmes de tournées et d'allocation sous contraintes réelles avec tableaux de bord visuels.",
+        tags: ["Optimisation", "Visualisation de données", "Data Mining", "Python"],
+        proofTitle: "Appliqué dans :",
+        proofDesc: "Optimisation de tournées de drones testée sur 4 000+ points GPS réels, à moins de 8% de la solution idéale."
+      },
+      3: {
+        shard: "3 SUR 6 · WEB & BASES DE DONNÉES",
+        level: "Développement Web",
+        title: "Applications Web, SQL & Outils",
+        desc: "Conception et déploiement complet de plateformes web pratiques, de la base de données à l'interface.",
+        tags: ["Django", "React", "SQL", "Docker", "Git"],
+        proofTitle: "Appliqué dans :",
+        proofDesc: "Plateforme de support IT chez CAAR (réalisée en 23 jours ouvrables avec assistant IA) et site de réservation Atidal."
+      },
+      4: {
+        shard: "4 SUR 6 · APPLICATIONS MOBILES",
+        level: "Produit & Mobile",
+        title: "Conception & Développement Mobile",
+        desc: "Pilotage d'un produit mobile depuis l'idée initiale et les parcours utilisateurs jusqu'à une version fonctionnelle.",
+        tags: ["Flutter", "Conception d'app", "Mise en relation intelligente", "UI Mobile"],
+        proofTitle: "Appliqué dans :",
+        proofDesc: "Navigui (Co-fondatrice & CEO, 2025 – présent), connectant les utilisateurs via profils et matching intelligent."
+      },
+      5: {
+        shard: "5 SUR 6 · LEADERSHIP & COMMUNICATION",
+        level: "Collaboration & Rédaction",
+        title: "Leadership & Communication",
+        desc: "Animation d'équipes, suivi quotidien et vulgarisation claire de sujets techniques pour des utilisateurs non-techniques.",
+        tags: ["Leadership", "Travail d'équipe", "Vulgarisation technique", "Documentation"],
+        proofTitle: "Appliqué dans :",
+        proofDesc: "Points quotidiens, démo finale et guides utilisateur/déploiement chez CAAR ; direction de Navigui."
+      },
+      6: {
+        shard: "6 SUR 6 · FORMATION & LANGUES",
+        level: "ENSIA · Algérie",
+        title: "Formation & Langues",
+        desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5) à l'ENSIA (2022 – présent), après un Baccalauréat Mathématiques (Mention Très Bien, 2022).",
+        tags: ["Arabe (Natif)", "Anglais (Courant)", "Français (B2)", "IHM", "Robotique Mobile", "Génie Logiciel"],
+        proofTitle: "Cours ENSIA :",
+        proofDesc: "Machine Learning, Deep Learning, NLP, Optimisation, Robotique Mobile, IHM, Réseaux sans fil, Data Mining, Génie Logiciel."
+      }
     },
-    3: {
-      shard: "3 OF 6 · WEB & DATABASES",
-      level: "Web Development",
-      title: "Web Apps, Databases & Tools",
-      desc: "Designing and shipping practical web platforms from database structure to user interface and deployment.",
-      tags: ["Django", "React", "SQL", "Docker", "Git"],
-      proofTitle: "Used In:",
-      proofDesc: "CAAR IT Support Platform (built in 23 working days with an AI fix assistant) and Atidal Travel Agency booking interface."
-    },
-    4: {
-      shard: "4 OF 6 · MOBILE APPS",
-      level: "Product & Mobile",
-      title: "Mobile App Design & Development",
-      desc: "Taking a mobile product from early concept and user flows to a working cross-platform app.",
-      tags: ["Flutter", "App Design", "Smart Matching", "Mobile UI"],
-      proofTitle: "Used In:",
-      proofDesc: "Navigui (Co-founder & CEO, 2025 – present), connecting users through profiles and smart matching."
-    },
-    5: {
-      shard: "5 OF 6 · PEOPLE & LEADERSHIP",
-      level: "Collaboration & Writing",
-      title: "Leadership & Communication",
-      desc: "Leading teams, coordinating closely with stakeholders, and translating technical work clearly for non-technical users.",
-      tags: ["Leadership", "Teamwork", "Explaining Technical Work", "Documentation"],
-      proofTitle: "Used In:",
-      proofDesc: "Daily check-ins, final demo, and user/deployment guides at CAAR, plus leading Navigui from idea to working product."
-    },
-    6: {
-      shard: "6 OF 6 · EDUCATION & LANGUAGES",
-      level: "ENSIA · Algeria",
-      title: "Education & Languages",
-      desc: "Engineering Cycle in Artificial Intelligence (Bac+5) at ENSIA (2022 – present), following a Baccalauréat in Mathematics (Very Good, 2022).",
-      tags: ["Arabic (Native)", "English (Fluent)", "French (B2)", "Human-Computer Interaction", "Mobile Robotics", "Software Engineering"],
-      proofTitle: "ENSIA Coursework:",
-      proofDesc: "Machine Learning, Deep Learning, NLP, Optimisation, Mobile Robotics, Human-Computer Interaction, Wireless Networks, Data Mining, Software Engineering."
+    ar: {
+      1: {
+        shard: "1 من 6 · الذكاء الاصطناعي والتعلم الآلي",
+        level: "مهارات أساسية",
+        title: "الذكاء الاصطناعي والتعلم الآلي",
+        desc: "بناء نماذج ذكية لاكتشاف المخاطر والتنبؤ بالطلب ومساعدة المستخدمين في القرارات اليومية.",
+        tags: ["Python", "التعلم الآلي", "التعلم العميق (PyTorch)", "معالجة اللغة"],
+        proofTitle: "مُطبق في:",
+        proofDesc: "كاشف رسائل التصيد (دقة 98.5%)، كشف شذوذ الشبكة، والتنبؤ بحضور المطعم الجامعي لمدة 7 أيام."
+      },
+      2: {
+        shard: "2 من 6 · الاستمثال والبيانات",
+        level: "تحليل واتخاذ القرار",
+        title: "الاستمثال وتحليل البيانات",
+        desc: "حل مسائل التخطيط وتوزيع الموارد تحت القيود الواقعية مع لوحات عرض بصرية واضحة.",
+        tags: ["الاستمثال", "تصوير البيانات", "التنقيب في البيانات", "Python"],
+        proofTitle: "مُطبق في:",
+        proofDesc: "تحسين مسارات طائرات التوصيل على أكثر من 4000 نقطة GPS حقيقية بدقة ضمن 8% من الحل المثالي."
+      },
+      3: {
+        shard: "3 من 6 · الويب وقواعد البيانات",
+        level: "تطوير الويب",
+        title: "تطبيقات الويب وقواعد البيانات",
+        desc: "تصميم وتنفيذ منصات ويب عملية من هيكل قاعدة البيانات إلى واجهة المستخدم والنشر.",
+        tags: ["Django", "React", "SQL", "Docker", "Git"],
+        proofTitle: "مُطبق في:",
+        proofDesc: "منصة الدعم التقني في CAAR خلال 23 يوم عمل مع مساعد ذكاء اصطناعي، وواجهة حجز وكالة Atidal."
+      },
+      4: {
+        shard: "4 من 6 · تطبيقات الهاتف",
+        level: "المنتج والهاتف",
+        title: "تصميم وتطوير تطبيقات الهاتف",
+        desc: "قيادة منتج هاتف من الفكرة الأولية وتدفقات المستخدمين إلى نسخة عملية متعددة المنصات.",
+        tags: ["Flutter", "تصميم التطبيقات", "المطابقة الذكية", "واجهة الهاتف"],
+        proofTitle: "مُطبق في:",
+        proofDesc: "Navigui (شريكة مؤسسة ومديرة تنفيذية، 2025 – الآن) لربط المستخدمين عبر الملفات والمطابقة الذكية."
+      },
+      5: {
+        shard: "5 من 6 · القيادة والتواصل",
+        level: "التعاون والتوثيق",
+        title: "القيادة والتواصل",
+        desc: "قيادة الفرق، التنسيق المستمر، وشرح الأعمال التقنية بوضوح للمستخدمين غير التقنيين.",
+        tags: ["القيادة", "العمل الجماعي", "تبسيط الجوانب التقنية", "التوثيق"],
+        proofTitle: "مُطبق في:",
+        proofDesc: "المتابعة اليومية والعرض النهائي وأدلة الاستخدام والنشر في CAAR، وقيادة مشروع Navigui."
+      },
+      6: {
+        shard: "6 من 6 · التكوين واللغات",
+        level: "ENSIA · الجزائر",
+        title: "التكوين واللغات",
+        desc: "تكوين مهندس في الذكاء الاصطناعي (باكالوريا+5) في ENSIA (2022 – الآن)، بعد بكالوريا رياضيات بتقدير جيد جدًا (2022).",
+        tags: ["العربية (أم)", "الإنجليزية (بطلاقة)", "الفرنسية (B2)", "التفاعل إنسان-حاسوب", "الروبوتات", "هندسة البرمجيات"],
+        proofTitle: "مواد ENSIA:",
+        proofDesc: "التعلم الآلي، التعلم العميق، معالجة اللغات، الاستمثال، الروبوتات المتنقلة، التفاعل مع الحاسوب، الشبكات، التنقيب وهندسة البرمجيات."
+      }
     }
   };
 
   function selectPlatePiece(id) {
-    const data = PLATE_SKILLS_DATA[id];
+    currentPlatePieceId = id;
+    const langSet = PLATE_SKILLS_DATA[currentLang] || PLATE_SKILLS_DATA.en;
+    const data = langSet[id];
     if (!data) return;
 
-    // Update active shard button styles
+    document.querySelectorAll('.plate-shard-btn').forEach(btn => {
+      const active = Number(btn.getAttribute('data-shard')) === id;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+
     for (let i = 1; i <= 6; i++) {
       const btn = document.getElementById('btn-shard-' + i);
       if (btn) {
-        if (i === id) {
-          btn.className = "px-3 py-1 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold shadow-[0_0_12px_rgba(242,202,80,0.4)] transition-all";
+        const active = i === id;
+        btn.setAttribute('aria-pressed', String(active));
+        if (active) {
+          btn.className = "px-3 py-1 rounded-full bg-primary text-on-primary text-[12px] font-label-sm font-semibold transition-colors";
         } else {
-          btn.className = "px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-all";
+          btn.className = "px-3 py-1 rounded-full bg-surface-container border border-outline-variant/30 text-on-surface-variant text-[12px] font-label-sm hover:border-primary hover:text-primary transition-colors";
         }
       }
     }
 
-    // Update Card Contents with smooth fade
     const card = document.getElementById('skill-display-card');
     if (card) {
-      card.style.opacity = '0.7';
-      card.style.transform = 'translateY(2px)';
+      card.style.opacity = '0.82';
       setTimeout(() => {
         document.getElementById('skill-shard-id').textContent = data.shard;
         document.getElementById('skill-level').textContent = data.level;
@@ -1208,220 +1206,243 @@ body::after {
         document.getElementById('skill-desc').textContent = data.desc;
         document.getElementById('skill-proof-title').textContent = data.proofTitle;
         document.getElementById('skill-proof-desc').textContent = data.proofDesc;
-        
-        // Render tags
+
         const tagsContainer = document.getElementById('skill-tags');
         if (tagsContainer) {
-          tagsContainer.innerHTML = data.tags.map(t => 
-            `<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary border border-primary/20 text-label-sm font-label-sm font-mono shadow-sm">${t}</span>`
+          tagsContainer.innerHTML = data.tags.map(t =>
+            `<span class="px-2.5 py-1 rounded bg-surface-container-high text-primary border border-primary/20 text-label-sm font-label-sm font-mono">${t}</span>`
           ).join('');
         }
-        
         card.style.opacity = '1';
-        card.style.transform = 'translateY(0)';
-      }, 120);
+      }, 80);
     }
   }
 
-
-  
   // =========================================================================
   // MULTI-LANGUAGE TRANSLATION SYSTEM (ENGLISH / FRANÇAIS / العربية)
   // =========================================================================
   let currentLang = 'en';
+  window.getPortfolioLang = () => currentLang;
 
   const I18N_DICT = {
     en: {
       header_sub: "AI Engineering Student · ENSIA",
       nav_tech: "Skills",
       nav_lab: "AI Projects",
-      nav_sys: "Experience & Apps",
-      nav_recruiter: "Quick Q&amp;A",
+      nav_sys: "Experience &amp; Apps",
+      nav_recruiter: "Ask About Me",
       nav_contact: "Contact",
       hero_badge: "MALAK YASMINE MEZIGHECHE · 4th-Year AI Engineering Student · ENSIA",
       hero_title: "Turning Real Problems Into <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>Working Solutions.</span>",
-      hero_prose: "Fourth-year AI engineering student at <span class='text-primary font-medium'>ENSIA</span> with a strong interest in human-centered AI, interdisciplinary research, and socially impactful technology — building everything from smart prediction tools to mobile and web apps.",
+      hero_prose: "Fourth-year AI engineering student at <span class='text-primary font-medium'>ENSIA</span> interested in human-centered AI, interdisciplinary research, and socially impactful technology. I turn real problems into working solutions, from smart prediction tools to mobile and web apps. Currently seeking an internship.",
       hero_btn_explore: "View Projects",
-      hero_btn_qa: "Ask Quick Q&amp;A",
-      hero_btn_plate: "Explore Skills",
-      card1_label: "Education",
-      card1_sub: "ENSIA · 2022 – Present",
-      card1_desc: "Engineering Cycle in Artificial Intelligence (Bac+5), following a Baccalauréat in Mathematics (Very Good, 2022).",
-      card2_label: "Internship",
+      hero_btn_qa: "Ask About Me",
+      hero_btn_plate: "Skills &amp; Education",
+      card1_label: "EDUCATION",
+      card1_sub: "ENSIA · 2022–present",
+      card1_desc: "Engineering Cycle in Artificial Intelligence (Bac+5), Algeria. Baccalauréat in Mathematics (Very Good distinction).",
+      card2_label: "INTERNSHIP",
       card2_sub: "CAAR · Sept – Oct 2026",
-      card2_desc: "Built an internal IT support web platform with an AI fix-suggestion assistant in 23 working days.",
-      card3_label: "Leadership",
+      card2_desc: "Built an IT support web platform with an AI assistant for staff and technicians in 23 working days.",
+      card3_label: "LEADERSHIP",
       card3_sub: "Navigui · Co-founder &amp; CEO",
       card3_desc: "Leading the design and development of a mobile app connecting users through profiles and smart matching.",
-      skills_tag: "Interactive Skill Plate",
-      skills_title: "Skills, Education &amp; Tools",
-      skills_hint: "Hover or click any piece on the plate (or choose a category below) to view details from my CV.",
-      projects_tag: "Academic &amp; AI Projects",
-      projects_title: "AI &amp; Data Projects",
-      projects_sub: "Practical machine learning, optimisation, and forecasting projects built at ENSIA.",
-      exp_tag: "Work Experience &amp; Software Apps",
-      exp_title: "Real-World Experience &amp; Apps",
-      exp_badge: "Internship · Startup · Freelance",
-      recruiter_tag: "Quick Answers",
+      skills_tag: "Skills &amp; Background",
+      skills_title: "Skills, Tools &amp; Education",
+      skills_hint: "Select any shard on the plate or category below to inspect details.",
+      skills_card_tools_label: "Skills &amp; Tools",
+      skills_see_projects: "See Projects",
+      skills_summary_ai_title: "AI &amp; Data",
+      skills_summary_ai_body: "Python, Machine Learning, Deep Learning (PyTorch), optimisation, data visualisation, data mining.",
+      skills_summary_sw_title: "Software &amp; Systems",
+      skills_summary_sw_body: "Mobile apps (Flutter), web development (React, Django), databases (SQL), Docker, Git.",
+      skills_summary_soft_title: "People &amp; Languages",
+      skills_summary_soft_body: "Leadership, teamwork, explaining technical work to non-technical users, documentation · Arabic (native), English (fluent), French (B2).",
+      projects_tag: "AI &amp; Data Projects",
+      projects_title: "Turning Data Into Useful Tools",
+      projects_sub: "Scroll, swipe, or use the controls to browse ENSIA AI projects.",
+      exp_tag: "// Experience &amp; Apps",
+      exp_title: "Real-World Products &amp; Internships",
+      exp_badge: "Internships, Startup &amp; Freelance",
+      recruiter_tag: "Quick Q&amp;A · Interactive Koi Pond",
       recruiter_title: "Ask About My Background",
-      recruiter_status: "Answers Based on My CV",
-      qa_header: "Quick CV Assistant",
-      qa_quick_prompts: "Common Questions (Click to Ask):",
-      q_why_hire: "Profile Summary",
+      recruiter_status: "Click or tap the pond around the console to create ripples and call the koi",
+      qa_pond_scatter: "Scatter",
+      qa_pond_pause: "Pause",
+      qa_pond_toggle_view: "Pond View",
+      qa_pond_hint: "Tip: Click anywhere on the water to attract the koi, or switch to Pond View",
+      qa_header: "Portfolio Q&amp;A",
+      qa_quick_prompts: "Popular Questions (Click to Ask):",
+      q_why_hire: "About Malak",
       q_caar: "CAAR Internship",
-      q_navigui: "Navigui Mobile App",
-      q_drone: "Drone Route Optimisation",
+      q_navigui: "Navigui App",
+      q_drone: "Drone Routing Project",
       q_stack: "Skills &amp; Languages",
-      q_contact: "Contact &amp; CV",
-      bot_greeting_title: "Hello! Ask me anything about Malak's CV.",
-      bot_greeting_body: "Choose a topic above or type a question below about Malak's education at ENSIA, her CAAR IT internship, Navigui, AI projects, skills, or availability.",
+      q_contact: "Internship &amp; Contact",
+      bot_greeting_title: "Hi! Ask me anything about Malak's CV.",
+      bot_greeting_body: "Click one of the topics above or type a question below about her ENSIA education, CAAR internship, Navigui app, or AI projects.",
       contact_tag: "Get in Touch",
       contact_title: "Open to Meaningful Internships &amp; Collaborations.",
-      contact_subtitle: "Looking for an internship where I can apply my AI and software skills, collaborate across disciplines, and grow through impactful work.",
-      bonsai_bloom_btn: "Rustle Petals",
-      bonsai_hint: "✨ Hover or click canopy to shed sakura blossoms",
+      contact_subtitle: "Seeking an internship to apply my AI and software skills, collaborate across disciplines, and contribute to meaningful projects.",
       contact_email_label: "EMAIL",
-      contact_phone_label: "PHONE &amp; LINKS",
+      contact_phone_label: "PHONE",
       contact_cv_btn: "Download CV (PDF)",
       form_header: "Send a Message",
-      form_intent_label: "1. Topic",
+      form_intent_label: "Topic",
       intent_research: "Internship",
-      intent_eng: "Project / Collaboration",
-      intent_startup: "Navigui / General",
+      intent_eng: "Research / Project",
+      intent_startup: "General",
       form_name_label: "Your Name",
       form_email_label: "Your Email",
       form_msg_label: "Message",
-      form_petal_note: "🌸 Typing rustles the sakura leaves",
-      form_submit_btn: "Send Message",
-      form_success_msg: "Message prepared — opening your email app..."
+      form_petal_note: "Direct delivery via FormSubmit with email fallback",
+      form_submit_btn: "Send Message"
     },
     fr: {
       header_sub: "Étudiante Ingénieure en IA · ENSIA",
       nav_tech: "Compétences",
       nav_lab: "Projets IA",
       nav_sys: "Expérience &amp; Apps",
-      nav_recruiter: "Questions Rapides",
+      nav_recruiter: "Questions",
       nav_contact: "Contact",
       hero_badge: "MALAK YASMINE MEZIGHECHE · 4ème Année Génie IA · ENSIA",
       hero_title: "Transformer des Problèmes Réels en <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>Solutions Concrètes.</span>",
       hero_prose: "Étudiante en 4ème année d'ingénierie en intelligence artificielle à l'<span class='text-primary font-medium'>ENSIA</span>, passionnée par l'IA centrée sur l'humain, la recherche interdisciplinaire et la technologie à impact social — des outils de prédiction aux applications mobiles et web.",
       hero_btn_explore: "Voir les Projets",
       hero_btn_qa: "Questions Rapides",
-      hero_btn_plate: "Explorer les Compétences",
-      card1_label: "Formation",
-      card1_sub: "ENSIA · 2022 – Présent",
-      card1_desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5), après un Baccalauréat Mathématiques (Mention Très Bien, 2022).",
-      card2_label: "Stage",
+      hero_btn_plate: "Compétences &amp; Formation",
+      card1_label: "FORMATION",
+      card1_sub: "ENSIA · 2022–présent",
+      card1_desc: "Cycle Ingénieur en Intelligence Artificielle (Bac+5), après un Baccalauréat Mathématiques (Mention Très Bien).",
+      card2_label: "STAGE",
       card2_sub: "CAAR · Sept – Oct 2026",
       card2_desc: "Création d'une plateforme web de support IT avec assistant IA de suggestions en 23 jours ouvrables.",
-      card3_label: "Leadership",
+      card3_label: "LEADERSHIP",
       card3_sub: "Navigui · Co-fondatrice &amp; CEO",
       card3_desc: "Direction de la conception et du développement d'une application mobile de mise en relation intelligente.",
-      skills_tag: "Assiette Interactive des Compétences",
+      skills_tag: "Compétences &amp; Parcours",
       skills_title: "Compétences, Formation &amp; Outils",
-      skills_hint: "Survolez ou cliquez sur une pièce de l'assiette (ou choisissez une catégorie ci-dessous) pour voir les détails du CV.",
-      projects_tag: "Projets Académiques &amp; IA",
-      projects_title: "Projets IA &amp; Données",
-      projects_sub: "Projets concrets en apprentissage automatique, optimisation et prévision réalisés à l'ENSIA.",
-      exp_tag: "Expérience &amp; Applications",
-      exp_title: "Expérience Terrain &amp; Applications",
-      exp_badge: "Stage · Startup · Freelance",
-      recruiter_tag: "Réponses Rapides",
+      skills_hint: "Sélectionnez un fragment de l'assiette ou une catégorie ci-dessous pour voir les détails.",
+      skills_card_tools_label: "Compétences &amp; Outils",
+      skills_see_projects: "Voir les Projets",
+      skills_summary_ai_title: "IA &amp; Données",
+      skills_summary_ai_body: "Python, Machine Learning, Deep Learning (PyTorch), optimisation, visualisation de données, data mining.",
+      skills_summary_sw_title: "Logiciel &amp; Systèmes",
+      skills_summary_sw_body: "Applications mobiles (Flutter), web (React, Django), bases de données (SQL), Docker, Git.",
+      skills_summary_soft_title: "Humain &amp; Langues",
+      skills_summary_soft_body: "Leadership, travail d'équipe, vulgarisation technique, documentation · Arabe (natif), Anglais (courant), Français (B2).",
+      projects_tag: "Projets IA &amp; Données",
+      projects_title: "Transformer les Données en Outils Utiles",
+      projects_sub: "Faites défiler, glissez ou utilisez les boutons pour parcourir les projets ENSIA.",
+      exp_tag: "// Expérience &amp; Applications",
+      exp_title: "Produits Réels &amp; Stages",
+      exp_badge: "Stages, Startup &amp; Freelance",
+      recruiter_tag: "Questions Rapides · Bassin Koï Interactif",
       recruiter_title: "Questions sur Mon Parcours",
-      recruiter_status: "Réponses Basées sur Mon CV",
+      recruiter_status: "Cliquez dans l'eau autour de la console pour créer des ondes et attirer les carpes koï",
+      qa_pond_scatter: "Disperser",
+      qa_pond_pause: "Pause",
+      qa_pond_toggle_view: "Vue Bassin",
+      qa_pond_hint: "Astuce : cliquez sur l'eau pour attirer les koï ou passez en Vue Bassin",
       qa_header: "Assistant CV Rapide",
-      qa_quick_prompts: "Questions Fréquentes (Cliquez pour demander) :",
-      q_why_hire: "Résumé du Profil",
+      qa_quick_prompts: "Questions fréquentes (Cliquez pour demander) :",
+      q_why_hire: "À propos de Malak",
       q_caar: "Stage chez CAAR",
       q_navigui: "Application Navigui",
-      q_drone: "Optimisation de Drones",
+      q_drone: "Tournées de Drones",
       q_stack: "Compétences &amp; Langues",
-      q_contact: "Contact &amp; CV",
+      q_contact: "Stage &amp; Contact",
       bot_greeting_title: "Bonjour ! Posez-moi vos questions sur le CV de Malak.",
-      bot_greeting_body: "Choisissez un sujet ci-dessus ou posez une question ci-dessous concernant sa formation à l'ENSIA, son stage chez CAAR, Navigui, ses projets IA ou sa disponibilité.",
+      bot_greeting_body: "Choisissez un sujet ci-dessus ou tapez une question ci-dessous sur l'ENSIA, CAAR, Navigui ou ses projets IA.",
       contact_tag: "Contact",
       contact_title: "Ouverte aux Stages &amp; Collaborations Utiles.",
-      contact_subtitle: "À la recherche d'un stage pour mettre en pratique mes compétences en IA et développement, collaborer entre disciplines et contribuer à des projets utiles.",
-      bonsai_bloom_btn: "Effleurer le Bonsaï",
-      bonsai_hint: "✨ Survolez ou cliquez sur le feuillage pour faire tomber des pétales",
+      contact_subtitle: "À la recherche d'un stage pour appliquer mes compétences en IA et développement, collaborer entre disciplines et contribuer à des projets utiles.",
       contact_email_label: "EMAIL",
-      contact_phone_label: "TÉLÉPHONE &amp; LIENS",
+      contact_phone_label: "TÉLÉPHONE",
       contact_cv_btn: "Télécharger le CV (PDF)",
       form_header: "Envoyer un Message",
-      form_intent_label: "1. Sujet",
+      form_intent_label: "Sujet",
       intent_research: "Stage",
       intent_eng: "Projet / Collaboration",
-      intent_startup: "Navigui / Général",
+      intent_startup: "Général",
       form_name_label: "Votre Nom",
       form_email_label: "Votre Email",
       form_msg_label: "Message",
-      form_petal_note: "🌸 Écrire fait doucement bruisser le bonsaï",
-      form_submit_btn: "Envoyer le Message",
-      form_success_msg: "Message prêt — ouverture de votre messagerie..."
+      form_petal_note: "Envoi direct via FormSubmit avec solution email de secours",
+      form_submit_btn: "Envoyer le Message"
     },
     ar: {
       header_sub: "طالبة هندسة ذكاء اصطناعي · ENSIA",
       nav_tech: "المهارات",
       nav_lab: "مشاريع الذكاء الاصطناعي",
       nav_sys: "الخبرة والتطبيقات",
-      nav_recruiter: "أسئلة سريعة",
+      nav_recruiter: "اسأل عني",
       nav_contact: "تواصل",
       hero_badge: "ملاك ياسمين مزيغش · السنة الرابعة هندسة ذكاء اصطناعي · ENSIA",
       hero_title: "تحويل المشكلات الواقعية إلى <br class='hidden sm:inline'/><span class='bg-gradient-to-r from-primary via-tertiary to-primary-container bg-clip-text text-transparent italic'>حلول عملية فعالة.</span>",
       hero_prose: "طالبة في السنة الرابعة في هندسة الذكاء الاصطناعي بالمدرسة الوطنية العليا (<span class='text-primary font-medium'>ENSIA</span>)، مهتمة بالذكاء الاصطناعي المتمحور حول الإنسان، البحث متعدد التخصصات، والتقنية ذات الأثر الاجتماعي — من أدوات التنبؤ إلى تطبيقات الهاتف والويب.",
       hero_btn_explore: "عرض المشاريع",
-      hero_btn_qa: "أسئلة سريعة",
-      hero_btn_plate: "استكشاف المهارات",
+      hero_btn_qa: "اسأل عني",
+      hero_btn_plate: "المهارات والتكوين",
       card1_label: "التكوين",
-      card1_sub: "ENSIA · 2022 – الآن",
-      card1_desc: "تكوين مهندس دولة في الذكاء الاصطناعي (باكالوريا+5)، بعد بكالوريا رياضيات بتقدير جيد جدًا (2022).",
+      card1_sub: "ENSIA · 2022–الآن",
+      card1_desc: "تكوين مهندس دولة في الذكاء الاصطناعي (باكالوريا+5)، بعد بكالوريا رياضيات بتقدير جيد جدًا.",
       card2_label: "التربص",
       card2_sub: "CAAR · سبتمبر – أكتوبر 2026",
       card2_desc: "بناء منصة ويب للدعم التقني مزودة بمساعد ذكاء اصطناعي يقترح الحلول خلال 23 يوم عمل.",
       card3_label: "القيادة",
       card3_sub: "Navigui · شريكة مؤسسة ومديرة",
       card3_desc: "قيادة تصميم وتطوير تطبيق هاتف يربط المستخدمين عبر الملفات الشخصية والمطابقة الذكية.",
-      skills_tag: "لوحة المهارات التفاعلية",
-      skills_title: "المهارات، التكوين والأدوات",
-      skills_hint: "مرّر المؤشر أو اضغط على أي قطعة من اللوحة (أو اختر فئة أدناه) لعرض تفاصيل السيرة الذاتية.",
-      projects_tag: "المشاريع الأكاديمية والذكاء الاصطناعي",
-      projects_title: "مشاريع الذكاء الاصطناعي والبيانات",
-      projects_sub: "مشاريع تطبيقية في التعلم الآلي، الاستمثال والتنبؤ تم إنجازها في ENSIA.",
-      exp_tag: "الخبرة العملية والتطبيقات",
-      exp_title: "الخبرة المهنية وتطبيقات الويب والهاتف",
+      skills_tag: "المهارات والخلفية",
+      skills_title: "المهارات، الأدوات والتكوين",
+      skills_hint: "اختر أي قطعة من اللوحة أو فئة أدناه لعرض التفاصيل.",
+      skills_card_tools_label: "المهارات والأدوات",
+      skills_see_projects: "عرض المشاريع",
+      skills_summary_ai_title: "الذكاء الاصطناعي والبيانات",
+      skills_summary_ai_body: "Python، التعلم الآلي، التعلم العميق (PyTorch)، الاستمثال، تصوير البيانات، التنقيب.",
+      skills_summary_sw_title: "البرمجيات والأنظمة",
+      skills_summary_sw_body: "تطبيقات الهاتف (Flutter)، تطوير الويب (React، Django)، قواعد البيانات (SQL)، Docker، Git.",
+      skills_summary_soft_title: "المهارات الشخصية واللغات",
+      skills_summary_soft_body: "القيادة، العمل الجماعي، تبسيط الجوانب التقنية، التوثيق · العربية (أم)، الإنجليزية (بطلاقة)، الفرنسية (B2).",
+      projects_tag: "مشاريع الذكاء الاصطناعي والبيانات",
+      projects_title: "تحويل البيانات إلى أدوات مفيدة",
+      projects_sub: "مرّر أو اسحب أو استخدم الأزرار لتصفح مشاريع ENSIA.",
+      exp_tag: "// الخبرة والتطبيقات",
+      exp_title: "الخبرة المهنية والتطبيقات",
       exp_badge: "تربص · شركة ناشئة · عمل حر",
-      recruiter_tag: "إجابات سريعة",
+      recruiter_tag: "إجابات سريعة · بركة الكوي التفاعلية",
       recruiter_title: "اسأل عن مساري المهني",
-      recruiter_status: "إجابات مستمدة من السيرة الذاتية",
+      recruiter_status: "انقر على الماء حول الصندوق لإحداث تموجات وجذب أسماك الكوي",
+      qa_pond_scatter: "تفريق",
+      qa_pond_pause: "إيقاف",
+      qa_pond_toggle_view: "عرض البركة",
+      qa_pond_hint: "نصيحة: انقر على الماء لجذب الأسماك أو بدّل إلى عرض البركة",
       qa_header: "مساعد السيرة الذاتية",
       qa_quick_prompts: "أسئلة شائعة (اضغط للسؤال):",
-      q_why_hire: "ملخص الملف",
+      q_why_hire: "نبذة عن ملاك",
       q_caar: "تربص شركة CAAR",
       q_navigui: "تطبيق Navigui",
       q_drone: "توجيه طائرات التوصيل",
       q_stack: "المهارات واللغات",
-      q_contact: "التواصل والسيرة الذاتية",
+      q_contact: "التربص والتواصل",
       bot_greeting_title: "مرحبًا! اسألني أي شيء عن السيرة الذاتية لملاك.",
-      bot_greeting_body: "اختر سؤالًا أعلاه أو اكتب سؤالك أدناه حول الدراسة في ENSIA، التربص في CAAR، مشروع Navigui، مشاريع الذكاء الاصطناعي أو المهارات.",
+      bot_greeting_body: "اختر سؤالًا أعلاه أو اكتب سؤالك أدناه حول الدراسة في ENSIA، التربص في CAAR، مشروع Navigui، أو مشاريع الذكاء الاصطناعي.",
       contact_tag: "تواصل معي",
       contact_title: "منفتحة لفرص التربص والتعاون الهادف.",
-      contact_subtitle: "أبحث عن تربص لتطبيق مهاراتي في الذكاء الاصطناعي والبرمجة، والتعاون عبر التخصصات، والمساهمة في مشاريع ذات قيمة حقيقية.",
-      bonsai_bloom_btn: "تحريك البتلات",
-      bonsai_hint: "✨ مرّر المؤشر على الأغصان لتساقط بتلات الساكورا",
+      contact_subtitle: "أبحث عن تربص لتطبيق مهاراتي في الذكاء الاصطناعي والبرمجة، والتعاون عبر التخصصات، والمساهمة في مشاريع هادفة.",
       contact_email_label: "البريد الإلكتروني",
-      contact_phone_label: "الهاتف والروابط",
+      contact_phone_label: "الهاتف",
       contact_cv_btn: "تحميل السيرة الذاتية (PDF)",
       form_header: "إرسال رسالة",
-      form_intent_label: "1. الموضوع",
+      form_intent_label: "الموضوع",
       intent_research: "فرصة تربص",
       intent_eng: "مشروع / تعاون",
-      intent_startup: "Navigui / عام",
+      intent_startup: "عام",
       form_name_label: "الاسم",
       form_email_label: "البريد الإلكتروني",
       form_msg_label: "الرسالة",
-      form_petal_note: "🌸 الكتابة تحرك أوراق الساكورا بلطف",
-      form_submit_btn: "إرسال الرسالة",
-      form_success_msg: "تم تجهيز الرسالة — جاري فتح البريد..."
+      form_petal_note: "إرسال مباشر عبر FormSubmit مع خيار البريد البديل",
+      form_submit_btn: "إرسال الرسالة"
     }
   };
 
@@ -1430,19 +1451,19 @@ body::after {
     currentLang = lang;
     localStorage.setItem('malak_portfolio_lang', lang);
 
-    // Update active button classes in language switch group
     ['en', 'fr', 'ar'].forEach(l => {
       const btn = document.getElementById('btn-lang-' + l);
       if (btn) {
-        if (l === lang) {
-          btn.className = "px-2 py-0.5 rounded text-[11px] font-semibold bg-primary text-on-primary shadow-sm transition-all";
+        const isCurrent = l === lang;
+        btn.setAttribute('aria-pressed', String(isCurrent));
+        if (isCurrent) {
+          btn.className = "px-2 py-0.5 rounded text-[11px] font-semibold bg-primary text-on-primary shadow-sm transition-colors";
         } else {
-          btn.className = "px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-all";
+          btn.className = "px-2 py-0.5 rounded text-[11px] font-semibold text-on-surface-variant hover:text-primary transition-colors";
         }
       }
     });
 
-    // Update RTL/LTR
     const mainEl = document.querySelector('main');
     if (lang === 'ar') {
       if (mainEl) mainEl.setAttribute('dir', 'rtl');
@@ -1452,7 +1473,6 @@ body::after {
       document.documentElement.lang = lang;
     }
 
-    // Update i18n data elements
     const dict = I18N_DICT[lang];
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
@@ -1460,6 +1480,8 @@ body::after {
         el.innerHTML = dict[key];
       }
     });
+
+    selectPlatePiece(currentPlatePieceId);
   }
 
   // =========================================================================
@@ -1609,12 +1631,15 @@ body::after {
 
     const userBubble = document.createElement('div');
     userBubble.className = "flex items-start justify-end gap-2 text-right";
-    userBubble.innerHTML = `
-      <div class="bg-primary/20 border border-primary/40 rounded-xl p-2.5 text-primary font-code-md text-[13px] max-w-[85%]">
-        ${question}
-      </div>
-      <div class="w-6 h-6 rounded-full bg-secondary/30 text-secondary flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">👤</div>
-    `;
+    const userMsgBox = document.createElement('div');
+    userMsgBox.className = "bg-primary/20 border border-primary/40 rounded-xl p-2.5 text-primary font-code-md text-[13px] max-w-[85%]";
+    userMsgBox.textContent = question;
+    const userAvatar = document.createElement('div');
+    userAvatar.className = "w-6 h-6 rounded-full bg-secondary/30 text-secondary flex items-center justify-center text-xs font-bold shrink-0 mt-0.5";
+    userAvatar.setAttribute('aria-hidden', 'true');
+    userAvatar.textContent = 'U';
+    userBubble.appendChild(userMsgBox);
+    userBubble.appendChild(userAvatar);
     history.appendChild(userBubble);
 
     setTimeout(() => {
@@ -1635,30 +1660,30 @@ body::after {
 
 
   function initJasmineAmbientCanvas() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const canvas = document.getElementById('petal-ambient-canvas');
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
     let width = canvas.width = window.innerWidth;
     let height = canvas.height = window.innerHeight;
+    let rafId = null;
 
-    window.addEventListener('resize', () => {
+    const handleResize = () => {
       width = canvas.width = window.innerWidth;
       height = canvas.height = window.innerHeight;
-    });
+    };
+    window.addEventListener('resize', handleResize, { passive: true });
 
-    let mouse = { x: -1000, y: -1000, speedX: 0, speedY: 0 };
-    let lastMouse = { x: 0, y: 0 };
-
-    window.addEventListener('mousemove', (e) => {
-      mouse.speedX = (e.clientX - lastMouse.x) * 0.1;
-      mouse.speedY = (e.clientY - lastMouse.y) * 0.1;
+    const mouse = { x: -1000, y: -1000 };
+    const handleMouseMove = (e) => {
       mouse.x = e.clientX;
       mouse.y = e.clientY;
-      lastMouse.x = e.clientX;
-      lastMouse.y = e.clientY;
-    });
+    };
+    window.addEventListener('mousemove', handleMouseMove, { passive: true });
 
-    const numPetals = 38;
+    const numPetals = 20;
     const petals = [];
 
     class JasminePetal {
@@ -1667,22 +1692,21 @@ body::after {
       }
 
       reset(initial = false) {
-        // Spawn petals preferentially along the margins & gutters (around text)
-        const spawnOnMargin = Math.random() < 0.75;
+        const spawnOnMargin = Math.random() < 0.85;
         if (spawnOnMargin) {
-          this.x = Math.random() < 0.5 ? Math.random() * (width * 0.22) : (width * 0.78) + Math.random() * (width * 0.22);
+          this.x = Math.random() < 0.5 ? Math.random() * (width * 0.16) : (width * 0.84) + Math.random() * (width * 0.16);
         } else {
           this.x = Math.random() * width;
         }
         this.y = initial ? Math.random() * height : -20;
-        this.size = 5 + Math.random() * 8;
-        this.speedY = 0.4 + Math.random() * 0.7;
-        this.speedX = -0.2 + Math.random() * 0.4;
+        this.size = 4.5 + Math.random() * 6.5;
+        this.speedY = 0.35 + Math.random() * 0.55;
+        this.speedX = -0.15 + Math.random() * 0.3;
         this.rotation = Math.random() * Math.PI * 2;
-        this.rotSpeed = (Math.random() - 0.5) * 0.025;
+        this.rotSpeed = (Math.random() - 0.5) * 0.02;
         this.swayAngle = Math.random() * Math.PI * 2;
-        this.swaySpeed = 0.015 + Math.random() * 0.02;
-        this.opacity = 0.12 + Math.random() * 0.35; // Soft delicate transparency
+        this.swaySpeed = 0.012 + Math.random() * 0.016;
+        this.opacity = 0.08 + Math.random() * 0.16;
         const colors = [
           'rgba(255, 255, 250, ',
           'rgba(242, 248, 245, ',
@@ -1694,19 +1718,17 @@ body::after {
 
       update() {
         this.swayAngle += this.swaySpeed;
-        this.x += this.speedX + Math.sin(this.swayAngle) * 0.6;
+        this.x += this.speedX + Math.sin(this.swayAngle) * 0.5;
         this.y += this.speedY;
         this.rotation += this.rotSpeed;
 
-        // Interactive cursor breeze reaction
         const dx = this.x - mouse.x;
         const dy = this.y - mouse.y;
-        const dist = Math.sqrt(dx * dx + dy * dy);
-        if (dist < 120) {
-          const force = (120 - dist) / 120;
-          this.x += (dx / dist) * force * 3;
-          this.y += (dy / dist) * force * 3;
-          this.rotation += force * 0.1;
+        const dist = Math.hypot(dx, dy);
+        if (dist > 0 && dist < 110) {
+          const force = (110 - dist) / 110;
+          this.x += (dx / dist) * force * 2.2;
+          this.y += (dy / dist) * force * 2.2;
         }
 
         if (this.y > height + 20 || this.x < -30 || this.x > width + 30) {
@@ -1719,10 +1741,6 @@ body::after {
         ctx.translate(this.x, this.y);
         ctx.rotate(this.rotation);
         ctx.fillStyle = this.colorBase + this.opacity + ')';
-        ctx.shadowColor = 'rgba(242, 202, 80, 0.25)';
-        ctx.shadowBlur = 4;
-
-        // Draw delicate curved jasmine petal geometry
         ctx.beginPath();
         ctx.moveTo(0, -this.size);
         ctx.quadraticCurveTo(this.size * 0.6, -this.size * 0.3, this.size * 0.35, this.size * 0.6);
@@ -1730,7 +1748,6 @@ body::after {
         ctx.quadraticCurveTo(-this.size * 0.6, -this.size * 0.3, 0, -this.size);
         ctx.closePath();
         ctx.fill();
-
         ctx.restore();
       }
     }
@@ -1740,36 +1757,35 @@ body::after {
     }
 
     function animate() {
+      if (document.hidden) {
+        rafId = null;
+        return;
+      }
       ctx.clearRect(0, 0, width, height);
       for (let i = 0; i < petals.length; i++) {
         petals[i].update();
         petals[i].draw();
       }
-      requestAnimationFrame(animate);
+      rafId = requestAnimationFrame(animate);
     }
-    animate();
+
+    const handleVisibility = () => {
+      if (!document.hidden && !rafId) {
+        rafId = requestAnimationFrame(animate);
+      }
+    };
+    document.addEventListener('visibilitychange', handleVisibility);
+    window.addEventListener('pagehide', () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      window.removeEventListener('resize', handleResize);
+      window.removeEventListener('mousemove', handleMouseMove);
+      document.removeEventListener('visibilitychange', handleVisibility);
+    }, { once: true });
+
+    rafId = requestAnimationFrame(animate);
   }
 
-  // 6. Magnetic Card Tilt Physics
-  function initMagneticCards() {
-    const cards = document.querySelectorAll('.interactive-tilt-card');
-    cards.forEach(card => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left - rect.width / 2;
-        const y = e.clientY - rect.top - rect.height / 2;
-        const tiltX = (y / (rect.height / 2)) * -4;
-        const tiltY = (x / (rect.width / 2)) * 4;
-        card.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-2px)`;
-      });
-
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)';
-      });
-    });
-  }
-
-  // 7. Chill, Pixel-Accurate Unboxed Sakura Bonsai Engine
+  // Chill, Pixel-Accurate Unboxed Sakura Bonsai Engine
   let sakuraBonsaiState = {
     spawnBurst: null,
     rustleDeg: 0,
@@ -1783,38 +1799,37 @@ body::after {
     sakuraBonsaiState.targetDeg = (Math.random() - 0.5) * 0.7;
   }
 
-  function rustleBonsaiOnType() {
-    // Kept calm and non-distracting while typing in the form
-  }
-
   function initSakuraBonsaiCanvas() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const canvas = document.getElementById('sakura-bonsai-canvas');
     const singleImg = document.getElementById('bonsai-single-img');
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
+    if (!ctx) return;
 
-    let w = 375, h = 411;
+    let w = 370, h = 405;
+    let rafId = null;
+    let isVisible = true;
+
     function resizeBonsai() {
       const rect = canvas.getBoundingClientRect();
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      w = Math.max(260, rect.width || 375);
-      h = Math.max(280, rect.height || 411);
+      w = Math.max(260, rect.width || 370);
+      h = Math.max(280, rect.height || 405);
       canvas.width = w * dpr;
       canvas.height = h * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
     resizeBonsai();
-    window.addEventListener('resize', resizeBonsai);
+    window.addEventListener('resize', resizeBonsai, { passive: true });
 
     // Exact 24x24 pixel-derived bitmask of actual foliage/blossoms in assets/sakura_bonsai.png
-    // (Excludes empty background air, bare lower trunk, and ceramic pot!)
     const FOLIAGE_MASK = [
       10240, 65280, 130816, 262112, 524272, 1048544, 1048560, 2097144,
       2097144, 4194256, 8384560, 16777214, 8388606, 57342, 63486, 32526,
       30720, 0, 0, 0, 0, 0, 0, 0
     ];
 
-    // Precompute valid foliage cells for natural ambient drops
     const validFoliageCells = [];
     for (let gy = 0; gy < 17; gy++) {
       for (let gx = 0; gx < 24; gx++) {
@@ -1855,7 +1870,7 @@ body::after {
         x: x,
         y: y,
         vx: (Math.random() - 0.45) * 0.45,
-        vy: 0.38 + Math.random() * 0.42, // Chill, slow, gentle descent
+        vy: 0.38 + Math.random() * 0.42,
         size: isLeaf ? (6.2 + Math.random() * 3.5) : (4.5 + Math.random() * 2.8),
         rot: Math.random() * Math.PI * 2,
         vRot: (Math.random() - 0.5) * 0.022,
@@ -1892,11 +1907,11 @@ body::after {
       const onFoliage = isPointOnActualPlantFoliage(px, py);
       canvas.style.cursor = onFoliage ? 'pointer' : 'default';
 
-      let dx = 0, dy = 0;
+      let dx = 0;
       if (lastCursorX !== null) {
         dx = px - lastCursorX;
-        dy = py - lastCursorY;
       }
+      const dy = lastCursorY !== null ? (py - lastCursorY) : 0;
       lastCursorX = px;
       lastCursorY = py;
 
@@ -1904,11 +1919,8 @@ body::after {
 
       const speed = Math.hypot(dx, dy);
       const now = performance.now();
-
-      // Gentle, chill nudge when cursor glides over actual foliage
       sakuraBonsaiState.targetDeg = Math.max(-0.65, Math.min(0.65, dx * 0.04));
 
-      // Throttle leaf spawning: max 1 leaf/petal every 190ms when moving across actual branches
       if (speed > 2.8 && (now - lastSpawnTime > 190) && fallingItems.length < 18) {
         lastSpawnTime = now;
         const item = createFallingLeafOrPetal(
@@ -1922,7 +1934,7 @@ body::after {
 
     canvas.addEventListener('mousemove', (e) => {
       handlePointerMove(e.clientX, e.clientY);
-    });
+    }, { passive: true });
 
     canvas.addEventListener('touchmove', (e) => {
       if (e.touches && e.touches[0]) {
@@ -1954,11 +1966,12 @@ body::after {
       sakuraBonsaiState.targetDeg = (Math.random() - 0.5) * 0.8;
     });
 
-    let t = 0;
     function animateBonsaiLeaves() {
-      t += 0.016;
+      if (!isVisible || document.hidden) {
+        rafId = null;
+        return;
+      }
 
-      // Smoothly relax the subtle branch rustle angle
       sakuraBonsaiState.targetDeg *= 0.92;
       sakuraBonsaiState.rustleDeg += (sakuraBonsaiState.targetDeg - sakuraBonsaiState.rustleDeg) * 0.1;
 
@@ -1966,13 +1979,11 @@ body::after {
         singleImg.style.setProperty('--rustle-deg', `${sakuraBonsaiState.rustleDeg.toFixed(3)}deg`);
       }
 
-      // Very chill ambient drop: roughly 1 solitary petal/leaf every ~4 seconds
       if (Math.random() < 0.004 && fallingItems.length < 4) {
         fallingItems.push(createFallingLeafOrPetal(null, null));
       }
 
       ctx.clearRect(0, 0, w, h);
-
       const groundY = h * 0.88;
 
       for (let i = fallingItems.length - 1; i >= 0; i--) {
@@ -2011,12 +2022,9 @@ body::after {
 
         const s = p.size;
         if (p.isLeaf) {
-          ctx.shadowColor = 'rgba(0, 0, 0, 0.28)';
-          ctx.shadowBlur = 3;
           ctx.fillStyle = p.leafStyle.fill;
           ctx.strokeStyle = p.leafStyle.edge;
           ctx.lineWidth = 0.6;
-
           ctx.beginPath();
           ctx.moveTo(-s * 1.05, 0);
           ctx.quadraticCurveTo(-s * 0.3, -s * 0.65, s * 0.4, -s * 0.4);
@@ -2034,8 +2042,6 @@ body::after {
           ctx.lineTo(s * 0.95, 0);
           ctx.stroke();
         } else {
-          ctx.shadowColor = 'rgba(255, 183, 197, 0.35)';
-          ctx.shadowBlur = 3;
           ctx.fillStyle = p.petalColor;
           ctx.beginPath();
           ctx.moveTo(0, s);
@@ -2052,21 +2058,49 @@ body::after {
         ctx.restore();
       }
 
-      requestAnimationFrame(animateBonsaiLeaves);
+      rafId = requestAnimationFrame(animateBonsaiLeaves);
     }
 
-    animateBonsaiLeaves();
+    function startBonsaiIfVisible() {
+      if (isVisible && !document.hidden && !rafId) {
+        rafId = requestAnimationFrame(animateBonsaiLeaves);
+      }
+    }
+
+    if (typeof IntersectionObserver === 'function') {
+      const io = new IntersectionObserver((entries) => {
+        isVisible = entries.some(entry => entry.isIntersecting);
+        if (isVisible) startBonsaiIfVisible();
+        else if (rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+      }, { threshold: 0.05 });
+      io.observe(canvas);
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) startBonsaiIfVisible();
+    });
+    window.addEventListener('pagehide', () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      window.removeEventListener('resize', resizeBonsai);
+    }, { once: true });
+
+    startBonsaiIfVisible();
   }
 
   // Initialization on DOM ready
   document.addEventListener('DOMContentLoaded', () => {
     initJasmineAmbientCanvas();
     initSakuraBonsaiCanvas();
-    initMagneticCards();
     selectPlatePiece(1);
     const savedLang = localStorage.getItem('malak_portfolio_lang');
-    if (savedLang) {
+    if (savedLang && I18N_DICT[savedLang]) {
       setLanguage(savedLang);
     }
   });
-</script><script src="assets/koi-pond.js" defer></script></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 py-space-xl relative"><div class="w-full px-gutter lg:px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="max-w-xl text-center md:text-left"><p class="font-headline-sm text-body-md text-tertiary italic mb-space-xs">Fourth-year AI engineering student · ENSIA</p><p class="font-label-sm text-label-sm text-outline">© 2026 Malak Yasmine Mezigheche</p></div><div class="flex flex-col sm:flex-row items-center gap-space-lg"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container border border-outline-variant/40 hover:border-secondary transition-colors"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-secondary-fixed">Open to internships</span></div><div class="flex items-center gap-space-md"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#technical-foundation">Skills</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#recruiter-chamber">Q&amp;A</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#contact-portal">Contact</a></div></div></div></footer></body></html>
+</script></main><footer class="w-full bg-surface-container-lowest/95 border-t border-outline-variant/30 py-space-xl relative z-10"><div class="w-full px-gutter lg:px-margin flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="max-w-xl text-center md:text-left"><p class="font-headline-sm text-body-md text-tertiary italic mb-space-xs">Fourth-year AI engineering student · ENSIA</p><p class="font-label-sm text-label-sm text-outline">© 2026 Malak Yasmine Mezigheche</p></div><div class="flex flex-col sm:flex-row items-center gap-space-lg"><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container border border-outline-variant/40"><span class="w-2 h-2 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-secondary-fixed">Open to internships</span></div><nav class="flex flex-wrap items-center justify-center gap-space-md" aria-label="Footer navigation"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#technical-foundation">Skills</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#lab-projects">Projects</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#recruiter-chamber">Q&amp;A · Pond</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors nav-link-hover" href="#contact-portal">Contact</a></nav></div></div></footer>
+<script src="assets/nagomi/nagomi-pond.js" defer></script>
+<script src="assets/portfolio-ui.js" defer></script>
+</body></html>
