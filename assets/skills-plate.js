@@ -1,36 +1,16 @@
 /**
  * Interactive Kintsugi Ceramic Plate Controller
  * Coordinates 6 real sliced ceramic shard PNG layers, SVG polygon hit regions,
- * centroid floating labels, category pills, and Separate All / Assemble toggle.
+ * centroid floating labels, and category pills.
  */
 (() => {
   const stage = document.getElementById('kintsugi-plate-stage');
-  const explodeBtn = document.getElementById('btn-plate-explode');
   if (!stage) return;
 
   const hitPaths = Array.from(stage.querySelectorAll('.kintsugi-hit-path'));
   const shardLayers = Array.from(stage.querySelectorAll('.kintsugi-shard-layer'));
   const shardLabels = Array.from(stage.querySelectorAll('.kintsugi-shard-label'));
   const totalShards = shardLayers.length || 6;
-
-  function getLang() {
-    return typeof window.getPortfolioLang === 'function' ? window.getPortfolioLang() : 'en';
-  }
-
-  function syncExplodeButtonLabel() {
-    if (!explodeBtn) return;
-    const exploded = stage.classList.contains('is-exploded');
-    explodeBtn.setAttribute('aria-pressed', String(exploded));
-    const icon = explodeBtn.querySelector('.material-symbols-outlined');
-    const label = explodeBtn.querySelector('[data-explode-label]');
-    if (icon) icon.textContent = exploded ? 'close_fullscreen' : 'open_with';
-    if (label) {
-      const lang = getLang();
-      if (lang === 'fr') label.textContent = exploded ? 'Réassembler' : 'Séparer tout';
-      else if (lang === 'ar') label.textContent = exploded ? 'تجميع الطبق' : 'فصل القطع';
-      else label.textContent = exploded ? 'Assemble' : 'Separate All';
-    }
-  }
 
   function activateShard(id) {
     if (typeof window.selectPlatePiece === 'function') {
@@ -81,14 +61,4 @@
     if (!id) return;
     lbl.addEventListener('click', () => activateShard(id));
   });
-
-  if (explodeBtn) {
-    explodeBtn.addEventListener('click', () => {
-      stage.classList.toggle('is-exploded');
-      syncExplodeButtonLabel();
-    });
-    syncExplodeButtonLabel();
-  }
-
-  window.syncPlateExplodeLabel = syncExplodeButtonLabel;
 })();

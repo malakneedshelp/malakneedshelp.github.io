@@ -298,7 +298,7 @@ html {
 .gallery-card {
   flex: 0 0 clamp(300px, 43vw, 460px);
   scroll-snap-align: start;
-  min-height: 295px;
+  min-height: 215px;
   transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
 }
 
@@ -450,12 +450,43 @@ html {
   color: #ffe088;
 }
 
+.nagomi-hud-select {
+  pointer-events: auto;
+  min-height: 34px;
+  padding: 0.32rem 2rem 0.32rem 0.75rem;
+  border-radius: 0.6rem;
+  border: 1px solid rgba(170, 206, 191, 0.35);
+  background: rgba(12, 16, 28, 0.82);
+  color: #e1e0f9;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.nagomi-hud-select:hover,
+.nagomi-hud-select:focus-visible {
+  border-color: #f2ca50;
+  color: #f2ca50;
+  background: rgba(20, 24, 42, 0.94);
+  outline: none;
+}
+
+.nagomi-hud-select option {
+  background-color: #131426;
+  color: #e1e0f9;
+}
+
 @media (max-width: 640px) {
   .nagomi-qa-stage {
     min-height: 620px;
   }
 
-  .nagomi-hud-btn {
+  .nagomi-hud-btn,
+  .nagomi-hud-select {
     padding: 0.28rem 0.58rem;
     font-size: 0.66rem;
   }
