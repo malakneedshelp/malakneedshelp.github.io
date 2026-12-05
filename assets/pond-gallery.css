@@ -495,6 +495,48 @@ html {
 /* ========================================================================= */
 /* CONTACT FORM VALIDATION & STATUS STATES                                   */
 /* ========================================================================= */
+input.sakura-input,
+textarea.sakura-input {
+  background-color: rgba(14, 12, 24, 0.92) !important;
+  color: #f3f2ff !important;
+  caret-color: #ffb7c5;
+  border: 1px solid rgba(255, 183, 197, 0.32);
+  color-scheme: dark;
+}
+
+input.sakura-input::placeholder,
+textarea.sakura-input::placeholder {
+  color: rgba(208, 197, 175, 0.65) !important;
+  opacity: 1;
+}
+
+input.sakura-input:focus,
+textarea.sakura-input:focus {
+  background-color: rgba(18, 15, 32, 0.96) !important;
+  border-color: #ffb7c5 !important;
+  box-shadow: 0 0 0 3px rgba(255, 183, 197, 0.18) !important;
+  outline: none;
+}
+
+input.sakura-input:-webkit-autofill,
+input.sakura-input:-webkit-autofill:hover,
+input.sakura-input:-webkit-autofill:focus,
+textarea.sakura-input:-webkit-autofill,
+textarea.sakura-input:-webkit-autofill:hover,
+textarea.sakura-input:-webkit-autofill:focus,
+#recruiter-input:-webkit-autofill,
+#recruiter-input:-webkit-autofill:hover,
+#recruiter-input:-webkit-autofill:focus,
+#groq-local-key-input:-webkit-autofill,
+#groq-local-key-input:-webkit-autofill:hover,
+#groq-local-key-input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #120f20 inset !important;
+  box-shadow: 0 0 0 1000px #120f20 inset !important;
+  -webkit-text-fill-color: #f3f2ff !important;
+  caret-color: #ffb7c5;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
 .sakura-input.field-invalid {
   border-color: #ffb4ab !important;
   box-shadow: 0 0 0 2px rgba(255, 180, 171, 0.2) !important;
