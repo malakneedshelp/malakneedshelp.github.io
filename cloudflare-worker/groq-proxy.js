@@ -17,7 +17,7 @@ const ALLOWED_ORIGINS = [
 ];
 
 function corsHeaders(origin) {
-  const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : '*';
+  const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : 'https://malakneedshelp.github.io';
   return {
     'Access-Control-Allow-Origin': allowOrigin,
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
@@ -78,7 +78,7 @@ export default {
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          model: body.model || 'llama-3.3-70b-versatile',
+          model: body.model || 'openai/gpt-oss-20b',
           temperature: 0.7,
           max_tokens: 340,
           messages: [
