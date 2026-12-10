@@ -9,7 +9,7 @@
  */
 
 const ALLOWED_ORIGINS = [
-  'https://malakneedshelp.github.io',
+  'https://malakyasmineiscoding.github.io',
   'http://localhost:8000',
   'http://127.0.0.1:8000',
   'http://localhost:5500',
@@ -17,7 +17,7 @@ const ALLOWED_ORIGINS = [
 ];
 
 function corsHeaders(origin) {
-  const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : 'https://malakneedshelp.github.io';
+  const allowOrigin = ALLOWED_ORIGINS.includes(origin) ? origin : 'https://malakyasmineiscoding.github.io';
   return {
     'Access-Control-Allow-Origin': allowOrigin,
     'Access-Control-Allow-Methods': 'POST, OPTIONS',

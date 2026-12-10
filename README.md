@@ -2,7 +2,7 @@
 
 Personal portfolio website for presenting my work, technical interests, and CV.
 
-**Live site:** https://malakneedshelp.github.io/
+**Live site:** https://malakyasmineiscoding.github.io/
 
 ## Contents
 

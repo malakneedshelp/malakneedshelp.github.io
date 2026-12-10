@@ -891,7 +891,7 @@ def get_valid_domain_values(var, assignment, csp):
       id: "contact",
       category: "contact",
       title: "Contact Details",
-      content: "Malak Yasmine Mezigheche can be reached at:\n- **Email**: [malak.yasmine.mezigheche@ensia.edu.dz](mailto:malak.yasmine.mezigheche@ensia.edu.dz)\n- **GitHub**: [github.com/malakneedshelp](https://github.com/malakneedshelp)\n- **LinkedIn**: [linkedin.com](https://linkedin.com)\n\nYou can also click the Outlook Express window on this page to send a direct message!",
+      content: "Malak Yasmine Mezigheche can be reached at:\n- **Email**: [malak.yasmine.mezigheche@ensia.edu.dz](mailto:malak.yasmine.mezigheche@ensia.edu.dz)\n- **GitHub**: [github.com/malakyasmineiscoding](https://github.com/malakyasmineiscoding)\n- **LinkedIn**: [linkedin.com](https://linkedin.com)\n\nYou can also click the Outlook Express window on this page to send a direct message!",
       keywords: ["contact", "email", "mail", "github", "linkedin", "social", "message", "write", "hire", "address", "phone"]
     }
   ];
